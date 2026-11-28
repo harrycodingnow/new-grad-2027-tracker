@@ -1,46 +1,5 @@
 {
-  "generated_at": "2026-11-28T10:45:06Z",
-  "count": 1,
-  "jobs": [
-    {
-      "job_id": "amazon-10616076",
-      "source_job_id": "10616076",
-      "company": "Amazon",
-      "title": "Data Engineer I, SPIV Data Engineering",
-      "location": "Seattle, Washington, USA",
-      "country": "United States",
-      "workplace_type": "",
-      "department": "Data Science",
-      "employment_type": "full-time",
-      "description": "Selling Partner Identity Verification is working to identify and prevent fraudulent behavior through all stages of a seller's lifecycle. We are seeking a skilled Data Engineer to join our team and help us build and manage the Data for the business domains within the Selling Partner Identity Verification space. As a Data Engineer, you will play a crucial role in designing, implementing, and maintaining our data infrastructure and pipelines. You will work closely with cross-functional teams to deliver scalable and efficient data solutions that drive business value. Key job responsibilities You will design and develop scalable, high-performance data systems using medallion architecture. You are expected to collaborate with data scientists, analysts, and business stakeholders to understand data requirements and implement appropriate solutions. Optimize data storage and retrieval systems for improved performance and cost-effectiveness. Implement data quality checks and monitoring systems to ensure data integrity and reliability. A day in the life A Data Engineer I on SPIV starts their day by syncing with the team on data pipeline status, checking for any overnight failures in ETL jobs processing seller identity verification data. They collaborate with data scientists to understand new fraud detection requirements, then design and implement scalable data models using medallion architecture to support these use cases. About the team SPIV Data Engineering builds the data backbone for Selling Partner Identity Verification - preventing fraud across the seller lifecycle. Our Northstar is to build business domain datasets with data as product mental model. We're a collaborative team that values ownership, technical rigor, and shipping solutions that matter. You'll work with data scientists, analysts, and business teams. We emphasize learning, code quality, and building infrastructure that scales. - 1+ years of data engineering experience - Experience with data modeling, warehousing and building ETL pipelines - Experience with SQL - Experience with one or more query language (e.g., SQL, PL/SQL, DDL, MDX, HiveQL, SparkSQL, Scala) - Experience with one or more scripting language (e.g., Python, KornShell) - Experience with big data technologies such as: Hadoop, Hive, Spark, EMR - Experience with any ETL tool like, Informatica, ODI, SSIS, BODI, Datastage, etc. Amazon is an equal opportunity employer and does not discriminate on the basis of protected veteran status, disability, or other legally protected status. Our inclusive culture empowers Amazonians to deliver the best results for our customers. If you have a disability and need a workplace accommodation or adjustment during the application and hiring process, including support for the interview or onboarding process, please visit https://amazon.jobs/content/en/how-we-hire/accommodations for more information. If the country/region you’re applying in isn’t listed, please contact your Recruiting Partner. The base salary range for this position is listed below. Your Amazon package will include sign-on payments and restricted stock units (RSUs). Final compensation will be determined based on factors including experience, qualifications, and location. Amazon also offers comprehensive benefits including health insurance (medical, dental, vision, prescription, Basic Life & AD&D insurance and option for Supplemental life plans, EAP, Mental Health Support, Medical Advice Line, Flexible Spending Accounts, Adoption and Surrogacy Reimbursement coverage), 401(k) matching, paid time off, and parental leave. Learn more about our benefits at https://amazon.jobs/en/benefits . USA, WA, Seattle - 101,300.00 - 160,000.00 USD annually",
-      "requirements": "- 1+ years of data engineering experience - Experience with data modeling, warehousing and building ETL pipelines - Experience with SQL - Experience with one or more query language (e.g., SQL, PL/SQL, DDL, MDX, HiveQL, SparkSQL, Scala) - Experience with one or more scripting language (e.g., Python, KornShell)",
-      "application_url": "https://www.amazon.jobs/en/jobs/10616076/data-engineer-i-spiv-data-engineering",
-      "source_url": "https://www.amazon.jobs/en/jobs/10616076/data-engineer-i-spiv-data-engineering",
-      "source_type": "json",
-      "date_posted": "2026-11-28",
-      "first_seen": "2026-11-28T10:45:03Z",
-      "last_seen": "2026-11-28T10:45:03Z",
-      "status": "active",
-      "graduation_match": "unspecified",
-      "role_match_score": 80,
-      "sponsorship_classification": "unclear",
-      "sponsorship_evidence": "",
-      "international_student_risk_flags": [],
-      "overall_score": 71,
-      "matched_keywords": [
-        "data engineer",
-        "data pipeline",
-        "engineer i",
-        "etl",
-        "python",
-        "sql"
-      ],
-      "excluded_keywords": [],
-      "score_explanation": "role 28/35 (primary role match (Data Engineer); skills: python, sql, data pipeline, etl) · graduation 12/20 (unspecified) · sponsorship 11/25 (unclear) · location 10/10 (Seattle, Washington, USA) · recency 10/10 (posted 0d ago) · graduation note: no graduation year stated; assumed open to upcoming grads",
-      "disqualified": false,
-      "disqualify_reason": "",
-      "consecutive_missing": 0,
-      "announced": true
-    }
-  ]
+  "generated_at": "2026-11-28T17:02:54Z",
+  "count": 0,
+  "jobs": []
 }
