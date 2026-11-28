@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-28T17:02:54Z",
-  "count": 2047,
+  "generated_at": "2026-11-28T21:52:15Z",
+  "count": 2048,
   "jobs": [
     {
       "job_id": "adobe-R160133",
@@ -54204,6 +54204,41 @@
       "score_explanation": "role 33/35 (title matched filter terms; skills: python, typescript, c#, sql, cloud, aws) · graduation 20/20 (compatible_2027) · sponsorship 0/25 (ineligible) · location 10/10 (Redmond, Washington, USA) · recency 9/10 (posted 14d ago) · graduation note: posting targets 2027 grads — matches May 2027 graduation",
       "disqualified": true,
       "disqualify_reason": "sponsorship classification 'ineligible': Applicants will be considered at all locations in the United States including but not limited to: - WA (Redmond) Export Control Requirement: Due to applicable e",
+      "consecutive_missing": 3,
+      "announced": false
+    },
+    {
+      "job_id": "amazon-10597835",
+      "source_job_id": "10597835",
+      "company": "Amazon",
+      "title": "Software Development Engineer, Kinesis Data Streams",
+      "location": "Seattle, Washington, USA",
+      "country": "United States",
+      "workplace_type": "",
+      "department": "Software Development",
+      "employment_type": "full-time",
+      "description": "Leading brands like Epic Games, Lyft, AirBnB, and Vanguard use Amazon Kinesis Data Streams as their foundation for real-time streaming data. With Amazon Kinesis Data Streams, customers process Gigabytes per second of real-time user engagement data for gaming and marketing analytics, build real-time IoT sensor data analytics solutions, analyze millions of financial transactions in real time, perform network intrusion detection for security analytics, transform and load logs into data lakes, and much more. These customers choose Kinesis Data Streams because it is a fully-managed service that makes real-time streaming data ingestion and processing, reliable, easy, and at low cost. Tens of thousands of customers worldwide, ranging from large commercial enterprises, federal and state governments, regulated industries like healthcare and finance, to small start-ups have moved from batch to streaming with Amazon Kinesis Data Streams, and we are just getting started. As a member of our team, you'll work alongside other engineers and leaders, refine product requirements with product and program managers, define architecture, and be a leader in the implementation and launch of software. All team members actively participate in product definition, technical architecture review, iterative development, code review, and operations. As part of this, you'll find knowledge-sharing, mentorship and other career-advancing resources. You will also have the opportunity to interact with customers to ensure their needs are met -- clear, professional communication with teammates and customers is an important part of the job. Key job responsibilities Key job responsibilities - You solve difficult problems, applying appropriate technologies and best practices. - You work with your team to invent, design and build software that is stable and performant. - You are proficient in a broad range of design approaches and know when it is appropriate to use them (and when it is not). Your solutions are pragmatic. - You consider the legacy of the code you produce and write code that an SDE unfamiliar with the system can understand. - You limit the use of short-term workarounds. You do things with the proper level of complexity the first time (or at least minimize incidental complexity). - You create flexible software without over-engineering. You make appropriate trade-offs, re-use where possible, and are judicious about introducing dependencies. - You are efficient with resource usage (e.g., system hardware, database, memory/CPU, etc.) - You work on project ideas with customers, stakeholders, and peers - 3+ years of non-internship professional software development experience - 2+ years of non-internship design or architecture (design patterns, reliability and scaling) of new and existing systems experience - 3+ years of full software development life cycle, including coding standards, code reviews, source control management, build processes, testing, and operations experience - Bachelor's degree in computer science or equivalent Amazon is an equal opportunity employer and does not discriminate on the basis of protected veteran status, disability, or other legally protected status. Our inclusive culture empowers Amazonians to deliver the best results for our customers. If you have a disability and need a workplace accommodation or adjustment during the application and hiring process, including support for the interview or onboarding process, please visit https://amazon.jobs/content/en/how-we-hire/accommodations for more information. If the country/region you’re applying in isn’t listed, please contact your Recruiting Partner. The base salary range for this position is listed below. Your Amazon package will include sign-on payments and restricted stock units (RSUs). Final compensation will be determined based on factors including experience, qualifications, and location. Amazon also offers comprehensive benefits including health insurance (medical, dental, vision, prescription, Basic Life & AD&D insurance and option for Supplemental life plans, EAP, Mental Health Support, Medical Advice Line, Flexible Spending Accounts, Adoption and Surrogacy Reimbursement coverage), 401(k) matching, paid time off, and parental leave. Learn more about our benefits at https://amazon.jobs/en/benefits . USA, WA, Seattle - 143,700.00 - 194,400.00 USD annually",
+      "requirements": "- 3+ years of non-internship professional software development experience - 2+ years of non-internship design or architecture (design patterns, reliability and scaling) of new and existing systems experience",
+      "application_url": "https://www.amazon.jobs/en/jobs/10597835/software-development-engineer-kinesis-data-streams",
+      "source_url": "https://www.amazon.jobs/en/jobs/10597835/software-development-engineer-kinesis-data-streams",
+      "source_type": "json",
+      "date_posted": "2026-11-05",
+      "first_seen": "2026-11-05T21:13:11Z",
+      "last_seen": "2026-11-28T02:56:29Z",
+      "status": "closed",
+      "graduation_match": "unspecified",
+      "role_match_score": 60,
+      "sponsorship_classification": "unclear",
+      "sponsorship_evidence": "",
+      "international_student_risk_flags": [],
+      "overall_score": 57,
+      "matched_keywords": [
+        "software development engineer"
+      ],
+      "excluded_keywords": [],
+      "score_explanation": "role 21/35 (title matched filter terms) · graduation 8/20 (unspecified) · sponsorship 11/25 (unclear) · location 10/10 (Seattle, Washington, USA) · recency 7/10 (posted 23d ago) · graduation note: no graduation year stated; assumed open to upcoming grads",
+      "disqualified": false,
+      "disqualify_reason": "",
       "consecutive_missing": 3,
       "announced": false
     },
