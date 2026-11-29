@@ -1,6 +1,6 @@
 # Active Job Matches
 
-_Last updated: **2026-11-29 01:32 UTC** (2026-11-29 09:32 Asia/Taipei) — auto-generated, do not edit._
+_Last updated: **2026-11-29 10:47 UTC** (2026-11-29 18:47 Asia/Taipei) — auto-generated, do not edit._
 
 > ⚠️ **Disclaimer:** sponsorship classification is an automated screening aid based on posting text. It is **not legal advice** and **not a guarantee of eligibility**. Always verify work-authorization requirements with the employer before applying.
 
@@ -275,8 +275,8 @@ _Last updated: **2026-11-29 01:32 UTC** (2026-11-29 09:32 Asia/Taipei) — auto-
 
 - **Active jobs tracked:** 308
 - **Recommended (not disqualified):** 252
-- **Companies checked successfully:** 18
-- **Failed sources:** 13
+- **Companies checked successfully:** 19
+- **Failed sources:** 12
 - **Unresolved/disabled sources:** 18
 - Matches — excellent: 3, strong: 141, possible: 108, low priority: 0
 
@@ -291,7 +291,6 @@ _Last updated: **2026-11-29 01:32 UTC** (2026-11-29 09:32 Asia/Taipei) — auto-
 | Workday | failed | network_error | request failed after 3 attempts: https://workday.wd5.myworkdayjobs.com/wday/cxs/workday/Workday/jobs (HTTP 429 for https://workday.wd5.mywo… |
 | Intel | failed | network_error | request failed after 3 attempts: https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/External/jobs (HTTP 429 for https://intel.wd1.myworkday… |
 | Broadcom | failed | network_error | request failed after 3 attempts: https://broadcom.wd1.myworkdayjobs.com/wday/cxs/broadcom/External_Career/jobs (HTTP 429 for https://broadc… |
-| Marvell | failed | network_error | request failed after 3 attempts: https://marvell.wd1.myworkdayjobs.com/wday/cxs/marvell/MarvellCareers/jobs (HTTP 429 for https://marvell.w… |
 | Micron | failed | network_error | request failed after 3 attempts: https://micron.wd1.myworkdayjobs.com/wday/cxs/micron/External/jobs (HTTP 429 for https://micron.wd1.mywork… |
 | Applied Materials | failed | network_error | request failed after 3 attempts: https://amat.wd1.myworkdayjobs.com/wday/cxs/amat/External/jobs (HTTP 429 for https://amat.wd1.myworkdayjob… |
 | KLA | failed | network_error | request failed after 3 attempts: https://kla.wd1.myworkdayjobs.com/wday/cxs/kla/Search/jobs (HTTP 429 for https://kla.wd1.myworkdayjobs.com… |
