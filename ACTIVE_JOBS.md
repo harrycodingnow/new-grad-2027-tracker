@@ -1,6 +1,6 @@
 # Active Job Matches
 
-_Last updated: **2026-11-29 17:05 UTC** (2026-11-30 01:05 Asia/Taipei) — auto-generated, do not edit._
+_Last updated: **2026-11-29 21:54 UTC** (2026-11-30 05:54 Asia/Taipei) — auto-generated, do not edit._
 
 > ⚠️ **Disclaimer:** sponsorship classification is an automated screening aid based on posting text. It is **not legal advice** and **not a guarantee of eligibility**. Always verify work-authorization requirements with the employer before applying.
 
@@ -188,7 +188,6 @@ _Last updated: **2026-11-29 17:05 UTC** (2026-11-30 01:05 Asia/Taipei) — auto-
 | [Apply](https://www.amazon.jobs/en/jobs/10604977/software-development-engineer-core-shopping) | Amazon | Software Development Engineer, Core Shopping | Seattle, Washington, USA | ⚪ unclear | 2026-11-13 |
 | [Apply](https://www.amazon.jobs/en/jobs/10605040/software-engineer-amazon-foundational-security-services-identity) | Amazon | Software Engineer, Amazon Foundational Security Services - Identity | Seattle, Washington, USA | ⚪ unclear | 2026-11-13 |
 | [Apply](https://www.amazon.jobs/en/jobs/10603380/software-development-engineer-frontier-core-platform-team) | Amazon | Software Development Engineer, Frontier Core Platform Team | Seattle, Washington, USA | ⚪ unclear | 2026-11-12 |
-| [Apply](https://www.amazon.jobs/en/jobs/10600458/software-development-engineer-amazon-customer-service) | Amazon | Software Development Engineer, Amazon Customer Service | Seattle, Washington, USA | ⚪ unclear | 2026-11-09 |
 | [Apply](https://stripe.com/jobs/search?gh_jid=8144196) | Stripe | AI Engineer | Chicago | ⚪ unclear | 2026-10-07 |
 | [Apply](https://job-boards.eu.greenhouse.io/imc/jobs/4823805101) | IMC | Graduate Hardware Engineer | Chicago, United States | ⚪ unclear | 2026-07-01 |
 | [Apply](https://job-boards.eu.greenhouse.io/imc/jobs/4907368101) | IMC | Graduate Quantitative Researcher (BS/MS) | Chicago, United States | ⚪ unclear | 2026-07-01 |
@@ -273,12 +272,12 @@ _Last updated: **2026-11-29 17:05 UTC** (2026-11-30 01:05 Asia/Taipei) — auto-
 
 ## Summary
 
-- **Active jobs tracked:** 308
-- **Recommended (not disqualified):** 252
+- **Active jobs tracked:** 307
+- **Recommended (not disqualified):** 251
 - **Companies checked successfully:** 18
 - **Failed sources:** 13
 - **Unresolved/disabled sources:** 18
-- Matches — excellent: 3, strong: 141, possible: 108, low priority: 0
+- Matches — excellent: 3, strong: 141, possible: 107, low priority: 0
 
 ## Source problems
 
