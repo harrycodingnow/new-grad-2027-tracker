@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T16:44:37Z",
+  "generated_at": "2026-12-03T20:42:56Z",
   "count": 2086,
   "jobs": [
     {
@@ -57486,6 +57486,46 @@
       "announced": false
     },
     {
+      "job_id": "amazon-10603879",
+      "source_job_id": "10603879",
+      "company": "Amazon",
+      "title": "Software Development Engineer, Leo Commerce Financial Systems and Data (Bestia, Triton, Lucid)",
+      "location": "Redmond, Washington, USA",
+      "country": "United States",
+      "workplace_type": "",
+      "department": "Software Development",
+      "employment_type": "full-time",
+      "description": "Are you passionate about building software that makes a meaningful difference for millions of customers? We are looking for a Software Development Engineer II to join our team at Amazon and help design, build, and operate systems that solve real-world problems at scale. In this role, you will own features end-to-end—from understanding customer needs through design, implementation, testing, deployment, and ongoing operations. You will write high-quality, maintainable code while collaborating with talented engineers and stakeholders to deliver solutions that balance technical excellence with customer value. If you are a self-starter who thrives on tackling complex problems with simple, well-crafted solutions, we would love to hear from you. Export Control Requirement: Due to applicable export control laws and regulations, candidates must be a U.S. citizen or national, U.S. permanent resident (i.e., current Green Card holder), or lawfully admitted into the U.S. as a refugee or granted asylum. Key job responsibilities - Design and implement software solutions across the full development lifecycle, including scoping, architecture, coding, testing, deployment, and maintenance, ensuring high standards of quality and maintainability. - Collaborate with customers, stakeholders, and cross-functional peers to understand business requirements and translate them into reliable, scalable systems that deliver measurable customer impact. - Identify opportunities to improve existing systems through refactoring, performance optimization, and operational improvements, while balancing short-term priorities with long-term technical goals. - Mentor and coach fellow engineers through code reviews and technical discussions, raising the bar on code quality and engineering practices across the team. - Evaluate and integrate generative AI tools and modern technologies where appropriate to improve productivity, solution quality, and team efficiency. A day in the life You will start your day reviewing operational metrics and addressing any issues from overnight deployments. From there, you might jump into a design discussion for an upcoming feature, pair with a teammate on a tricky implementation challenge, or lead a code review session. You will regularly connect with product and engineering partners to refine requirements and ensure your work aligns with customer needs. Expect a mix of heads-down coding, collaborative problem-solving, and mentoring conversations that keep your day engaging and impactful. About the team Our team is focused on building and operating software that directly impacts Amazon's customers at scale. We value collaboration, technical rigor, and a commitment to continuous improvement. Every engineer on the team has a voice in shaping our technical direction, and we invest in each other's growth through mentorship and knowledge sharing. We are excited about the road ahead and are looking for engineers who want to help us push boundaries, simplify complex systems, and deliver great experiences for our customers. - 3+ years of non-internship professional software development experience - 2+ years of non-internship design or architecture (design patterns, reliability and scaling) of new and existing systems experience - 1+ years of software development engineer or related occupational experience - 1+ years of designing and developing large-scale, multi-tiered, multi-threaded, embedded or distributed software applications, tools, systems, and services using: C#, C++, Java, or Perl experience - 1+ years of Object Oriented Design experience - Bachelor's degree or foreign equivalent in Computer Science, Engineering, Mathematics, or a related field - Experience programming with at least one software programming language - 3+ years of full software development life cycle, including coding standards, code reviews, source control management, build processes, testing, and operations experience - Bachelor's degree in computer science or equivalent Amazon is an equal opportunity employer and does not discriminate on the basis of protected veteran status, disability, or other legally protected status. Our inclusive culture empowers Amazonians to deliver the best results for our customers. If you have a disability and need a workplace accommodation or adjustment during the application and hiring process, including support for the interview or onboarding process, please visit https://amazon.jobs/content/en/how-we-hire/accommodations for more information. If the country/region you’re applying in isn’t listed, please contact your Recruiting Partner. The base salary range for this position is listed below. Your Amazon package will include sign-on payments and restricted stock units (RSUs). Final compensation will be determined based on factors including experience, qualifications, and location. Amazon also offers comprehensive benefits including health insurance (medical, dental, vision, prescription, Basic Life & AD&D insurance and option for Supplemental life plans, EAP, Mental Health Support, Medical Advice Line, Flexible Spending Accounts, Adoption and Surrogacy Reimbursement coverage), 401(k) matching, paid time off, and parental leave. Learn more about our benefits at https://amazon.jobs/en/benefits . USA, WA, Redmond - 143,700.00 - 194,400.00 USD annually",
+      "requirements": "- 3+ years of non-internship professional software development experience - 2+ years of non-internship design or architecture (design patterns, reliability and scaling) of new and existing systems experience - 1+ years of software development engineer or related occupational experience - 1+ years of designing and developing large-scale, multi-tiered, multi-threaded, embedded or distributed software applications, tools, systems, and services using: C#, C++, Java, or Perl experience - 1+ years of Object Oriented Design experience - Bachelor's degree or foreign equivalent in Computer Science, Engineering, Mathematics, or a related field - Experience programming with at least one software programming language",
+      "application_url": "https://www.amazon.jobs/en/jobs/10603879/software-development-engineer-leo-commerce-financial-systems-and-data-bestia-triton-lucid",
+      "source_url": "https://www.amazon.jobs/en/jobs/10603879/software-development-engineer-leo-commerce-financial-systems-and-data-bestia-triton-lucid",
+      "source_type": "json",
+      "date_posted": "2026-11-12",
+      "first_seen": "2026-11-13T01:22:01Z",
+      "last_seen": "2026-12-03T00:49:31Z",
+      "status": "closed",
+      "graduation_match": "unspecified",
+      "role_match_score": 70,
+      "sponsorship_classification": "ineligible",
+      "sponsorship_evidence": "Export Control Requirement: Due to applicable export control laws and regulations, candidates must be a U.S. citizen or national, U.",
+      "international_student_risk_flags": [
+        "must be a u.s. citizen",
+        "green card holder"
+      ],
+      "overall_score": 49,
+      "matched_keywords": [
+        "ai",
+        "c#",
+        "software development engineer"
+      ],
+      "excluded_keywords": [],
+      "score_explanation": "role 24/35 (title matched filter terms; skills: c#, ai) · graduation 8/20 (unspecified) · sponsorship 0/25 (ineligible) · location 10/10 (Redmond, Washington, USA) · recency 7/10 (posted 21d ago) · graduation note: no graduation year stated; assumed open to upcoming grads",
+      "disqualified": true,
+      "disqualify_reason": "sponsorship classification 'ineligible': Export Control Requirement: Due to applicable export control laws and regulations, candidates must be a U.S. citizen or national, U.",
+      "consecutive_missing": 3,
+      "announced": false
+    },
+    {
       "job_id": "amazon-10603880",
       "source_job_id": "10603880",
       "company": "Amazon",
@@ -66322,46 +66362,6 @@
       ],
       "excluded_keywords": [],
       "score_explanation": "role 35/35 (primary role match (Software Engineer); skills: python, javascript, c#, backend, cloud, azure) · graduation 8/20 (unspecified) · sponsorship 0/25 (ineligible) · location 10/10 (United States, Washington, Redmond) · recency 10/10 (posted 5d ago) · graduation note: no graduation year stated; assumed open to upcoming grads",
-      "disqualified": true,
-      "disqualify_reason": "sponsorship classification 'ineligible': ormation, immigration status, marital status, medical condition, national origin, physical or mental disability, political affiliation, protected veteran or mil",
-      "consecutive_missing": 3,
-      "announced": false
-    },
-    {
-      "job_id": "microsoft-200053606",
-      "source_job_id": "200053606",
-      "company": "Microsoft",
-      "title": "Data Scientist, Product Analytics, XBOX Growth",
-      "location": "United States, Multiple Locations, Multiple Locations",
-      "country": "United States",
-      "workplace_type": "onsite",
-      "department": "Data Science",
-      "employment_type": "Full-Time",
-      "description": "Overview XBOX Growth Intelligence is seeking a Data Scientist, Product Analytics to partner with Product, Engineering, and cross-functional business owners to improve XBOX experiences through data-driven decision making. This role helps teams understand player behavior, measure product performance, identify growth opportunities, and evaluate product investments. You will work on high-impact product challenges across XBOX and help teams make better decisions through experimentation, measurement, forecasting, and behavioral analytics. The Data Scientist enables product teams to make more data-driven investment decisions, delivering actionable insights that contribute to measurable improvements in DAU, retention, engagement, and other business outcomes, and building reusable analytical solutions that accelerate decision-making across XBOX. Responsibilities Embed with Product Managers, Engineers, and cross-functional business owners to understand product challenges. Identify and size opportunities to improve player experience and business outcomes. Influence Product roadmap and set up operating metrics and targets to measure impact. Analyze player acquisition, engagement, retention, monetization, and lifecycle behavior patterns. Translate business questions into structured analysis and actionable recommendations to inform hypotheses. Design and interpret A/B test learnings. Recommend next iterations. Build reusable analytical assets and contribute to self-service measurement capabilities. Partner with data engineering teams to improve telemetry, data quality, and measurement infrastructure. Qualifications Required Qualifications Doctorate in Data Science, Mathematics, Statistics, Econometrics, Economics, Operations Research, Computer Science, or related field OR Master's Degree in Data Science, Mathematics, Statistics, Econometrics, Economics, Operations Research, Computer Science, or related field AND 1+ year(s) data-science experience (e.g., managing structured and unstructured data, applying statistical techniques and reporting results) or consulting experience OR Bachelor's Degree in Data Science, Mathematics, Statistics, Econometrics, Economics, Operations Research, Computer Science, or related field AND 2+ years data-science experience (e.g., managing structured and unstructured data, applying statistical techniques and reporting results) OR equivalent experience. Preferred Qualifications Experience using SQL and Python, R and agentic AI tools. Experience applying experimentation, statistical analysis, forecasting, or product analytics techniques to business problems. Written and verbal communication skills. Ability to work effectively in cross-functional environments. #GamingJobs Data Science IC3 - The typical base pay range for this role across the U.S. is USD $102,100 - $202,200 per year. There is a different range applicable to specific work locations, within the San Francisco Bay area and New York City metropolitan area, and the base pay range for this role in those locations is USD $133,800 - $219,200 per year. Certain roles may be eligible for benefits and other compensation. Find additional benefits and pay information here: https://careers.microsoft.com/us/en/us-corporate-pay This position will be open for a minimum of 5 days, with applications accepted on an ongoing basis until the position is filled. Microsoft is an equal opportunity employer. All qualified applicants will receive consideration for employment without regard to age, ancestry, citizenship, color, family or medical care leave, gender identity or expression, genetic information, immigration status, marital status, medical condition, national origin, physical or mental disability, political affiliation, protected veteran or military status, race, ethnicity, religion, sex (including pregnancy), sexual orientation, or any other characteristic protected by applicable local laws, regulations and ordinances. If you need assistance with religious accommodations and/or a reasonable accommodation due to a disability during the application process, read more about requesting accommodations.",
-      "requirements": "",
-      "application_url": "https://apply.careers.microsoft.com/careers/job/1970393556988108",
-      "source_url": "https://apply.careers.microsoft.com/careers/job/1970393556988108",
-      "source_type": "eightfold",
-      "date_posted": "2026-11-19",
-      "first_seen": "2026-09-08T22:54:25Z",
-      "last_seen": "2026-11-26T03:02:48Z",
-      "status": "closed",
-      "graduation_match": "unspecified",
-      "role_match_score": 75,
-      "sponsorship_classification": "ineligible",
-      "sponsorship_evidence": "ormation, immigration status, marital status, medical condition, national origin, physical or mental disability, political affiliation, protected veteran or military status, race, ethnicity, religion, sex (including pregnancy), sexual orientation, or any other characteristic protected by applicable local laws, regulations",
-      "international_student_risk_flags": [
-        "itar"
-      ],
-      "overall_score": 54,
-      "matched_keywords": [
-        "ai",
-        "data scientist",
-        "python",
-        "sql"
-      ],
-      "excluded_keywords": [],
-      "score_explanation": "role 26/35 (primary role match (Data Scientist); skills: python, sql, ai) · graduation 8/20 (unspecified) · sponsorship 0/25 (ineligible) · location 10/10 (United States, Multiple Locations, Multi) · recency 10/10 (posted 7d ago) · graduation note: no graduation year stated; assumed open to upcoming grads",
       "disqualified": true,
       "disqualify_reason": "sponsorship classification 'ineligible': ormation, immigration status, marital status, medical condition, national origin, physical or mental disability, political affiliation, protected veteran or mil",
       "consecutive_missing": 3,
