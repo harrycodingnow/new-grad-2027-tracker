@@ -1,6 +1,6 @@
 # Active Job Matches
 
-_Last updated: **2026-12-06 17:21 UTC** (2026-12-07 01:21 Asia/Taipei) — auto-generated, do not edit._
+_Last updated: **2026-12-06 22:01 UTC** (2026-12-07 06:01 Asia/Taipei) — auto-generated, do not edit._
 
 > ⚠️ **Disclaimer:** sponsorship classification is an automated screening aid based on posting text. It is **not legal advice** and **not a guarantee of eligibility**. Always verify work-authorization requirements with the employer before applying.
 
@@ -276,10 +276,10 @@ _Last updated: **2026-12-06 17:21 UTC** (2026-12-07 01:21 Asia/Taipei) — auto-
 
 ## Summary
 
-- **Active jobs tracked:** 311
+- **Active jobs tracked:** 310
 - **Recommended (not disqualified):** 255
-- **Companies checked successfully:** 20
-- **Failed sources:** 11
+- **Companies checked successfully:** 19
+- **Failed sources:** 12
 - **Unresolved/disabled sources:** 18
 - Matches — excellent: 6, strong: 137, possible: 112, low priority: 0
 
@@ -289,6 +289,7 @@ _Last updated: **2026-12-06 17:21 UTC** (2026-12-07 01:21 Asia/Taipei) — auto-
 | --- | --- | --- | --- |
 | NVIDIA | failed | network_error | request failed after 3 attempts: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs (HTTP 429 for https://n… |
 | Uber | failed | network_error | HTTP 404 for https://www.uber.com/api/loadSearchJobsResults?localeCode=en |
+| Adobe | failed | network_error | request failed after 3 attempts: https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/external_experienced/jobs (HTTP 429 for https://adobe.w… |
 | Workday | failed | network_error | request failed after 3 attempts: https://workday.wd5.myworkdayjobs.com/wday/cxs/workday/Workday/jobs (HTTP 429 for https://workday.wd5.mywo… |
 | Intel | failed | network_error | request failed after 3 attempts: https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/External/jobs (HTTP 429 for https://intel.wd1.myworkday… |
 | Broadcom | failed | network_error | request failed after 3 attempts: https://broadcom.wd1.myworkdayjobs.com/wday/cxs/broadcom/External_Career/jobs (HTTP 429 for https://broadc… |
