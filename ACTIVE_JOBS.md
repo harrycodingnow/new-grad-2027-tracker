@@ -1,6 +1,6 @@
 # Active Job Matches
 
-_Last updated: **2026-12-08 06:57 UTC** (2026-12-08 14:57 Asia/Taipei) — auto-generated, do not edit._
+_Last updated: **2026-12-08 13:34 UTC** (2026-12-08 21:34 Asia/Taipei) — auto-generated, do not edit._
 
 > ⚠️ **Disclaimer:** sponsorship classification is an automated screening aid based on posting text. It is **not legal advice** and **not a guarantee of eligibility**. Always verify work-authorization requirements with the employer before applying.
 
@@ -10,12 +10,9 @@ _Last updated: **2026-12-08 06:57 UTC** (2026-12-08 14:57 Asia/Taipei) — auto-
 | --- | --- | --- | --- | --- | --- |
 | [Apply](https://paypal.eightfold.ai/careers/job/274923791064) | PayPal | Machine Learning Engineer | San Jose, California, United States of America | 🟡 possibly supported | 2026-12-03 |
 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Applied-AI-Engineer--Hardware-Infrastructure---New-College-Grad-2027_JR2030766) | NVIDIA | Applied AI Engineer, Hardware Infrastructure - New College Grad 2027 | US, CA, Santa Clara | ⚪ unclear | 2026-12-04 |
-| [Apply](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Research-Scientist_R173587) | Adobe | 2027 University Graduate - Research Scientist | San Jose | ⚪ unclear | 2026-12-08 |
 | [Apply](https://paypal.eightfold.ai/careers/job/274923558958) | PayPal | Software Engineer, Backend Python | New York City, New York, United States of America | 🟡 possibly supported | 2026-12-07 |
 | [Apply](https://paypal.eightfold.ai/careers/job/274923559065) | PayPal | Software Engineer, Backend Python | Austin, Texas, United States of America | 🟡 possibly supported | 2026-12-04 |
 | [Apply](https://paypal.eightfold.ai/careers/job/274923559018) | PayPal | Software Engineer, Backend Python | Austin, Texas, United States of America | 🟡 possibly supported | 2026-12-04 |
-| [Apply](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Research-Scientist-Engineer_R173589) | Adobe | 2027 University Graduate - Research Scientist/Engineer | San Jose | ⚪ unclear | 2026-12-03 |
-| [Apply](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Francisco/XMLNAME-2027-University-Graduate---Research-Scientist-Engineer_R173600) | Adobe | 2027 University Graduate - Research Scientist/Engineer | San Francisco | ⚪ unclear | 2026-12-03 |
 | [Apply](https://job-boards.eu.greenhouse.io/imc/jobs/5039502101) | IMC | 2027 Launchpad Software Engineer Program | Chicago, United States | 🟡 possibly supported | 2026-12-01 |
 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Applied-Systems-Engineering-Rotation-Engineer---New-College-Graduate-2026_JR2024713) | NVIDIA | Applied Systems Engineering Rotation Engineer - New College Graduate 2026 | US, CA, Santa Clara | ⚪ unclear | 2026-11-25 |
 
@@ -23,10 +20,8 @@ _Last updated: **2026-12-08 06:57 UTC** (2026-12-08 14:57 Asia/Taipei) — auto-
 
 | Apply | Company | Title | Location | Sponsorship | Posted |
 | --- | --- | --- | --- | --- | --- |
-| [Apply](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Seattle/XMLNAME-2027-University-Graduate---Research-Scientist-Engineerr_R173582) | Adobe | 2027 University Graduate - Research Scientist/Engineerr | Seattle | ⚪ unclear | 2026-12-08 |
 | [Apply](https://www.optiver.com/join-us/jobs/8948242002/?gh_jid=8948242002) | Optiver | QuantFocus: Performance Research (2027) | Chicago, Illinois, United States | 🟡 possibly supported | 2026-12-04 |
 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Software-Engineer--DL-Kernel-Libraries---New-College-Grad-2027_JR2027337) | NVIDIA | Software Engineer, DL Kernel Libraries - New College Grad 2027 | US, CA, Santa Clara | ⚪ unclear | 2026-11-26 |
-| [Apply](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Research-Scientist-Engineer_R173575) | Adobe | 2027 University Graduate - Machine Learning Engineer | San Jose | ⚪ unclear | 2026-12-03 |
 | [Apply](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/Software-Firmware-Engineer---Early-Career_2604933) | Marvell | Software/Firmware Engineer - Early Career (Dec 2026/Jan 2027 Start) | Santa Clara, CA | ⚪ unclear | 2026-12-01 |
 | [Apply](https://www.amazon.jobs/en/jobs/10607764/software-development-engineer-robotics-2027) | Amazon | Software Development Engineer, ROBOTICS -  2027 | Austin, Texas, USA | ⚪ unclear | 2026-11-18 |
 | [Apply](https://careers.qualcomm.com/careers/job/446722449905) | Qualcomm | #Software Engineer | Santa Clara, California, United States of America | 🟡 possibly supported | 2026-12-01 |
@@ -37,12 +32,12 @@ _Last updated: **2026-12-08 06:57 UTC** (2026-12-08 14:57 Asia/Taipei) — auto-
 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Research-Scientist--Autonomous-Systems-and-Physical-AI-Research---PhD-New-College-Grad-2026_JR2027551) | NVIDIA | Research Scientist, Autonomous Systems and Physical AI Research - PhD New College Grad 2026 | US, CA, Santa Clara | ⚪ unclear | 2026-11-26 |
 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/C---Software-Engineer--Chip-Design-Tools---New-College-Grad-2027_JR2027661) | NVIDIA | C++ Software Engineer, Chip Design Tools - New College Grad 2027 | US, CA, Santa Clara | ⚪ unclear | 2026-12-04 |
 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Developer-Technology-Engineer--Compute-Compression-and-Data-Processing---New-College-Grad-2027_JR2030999) | NVIDIA | Developer Technology Engineer, Compute Compression and Data Processing – New College Grad 2027 | US, CA, Santa Clara | ⚪ unclear | 2026-12-04 |
-| [Apply](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---User-Researcher_R173576) | Adobe | 2027 University Graduate - User Researcher | San Jose | ⚪ unclear | 2026-12-03 |
 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Optical-Package-Test-Engineer---New-College-Grad-2027_JR2029525) | NVIDIA | Optical Package Test Engineer - New College Grad 2027 | US, CA, Santa Clara | ⚪ unclear | 2026-12-01 |
 | [Apply](https://job-boards.eu.greenhouse.io/imc/jobs/5040483101) | IMC | 2027 Launchpad Quant Trading Program | Chicago, United States | ⚪ unclear | 2026-12-01 |
 | [Apply](https://careers.qualcomm.com/careers/job/446722098332) | Qualcomm | Multiple roles in Machine Learning & Deep Learning NeurIPS 2026 | San Diego, California, United States of America | ⚪ unclear | 2026-11-12 |
 | [Apply](https://careers.qualcomm.com/careers/job/446722333246) | Qualcomm | #Engineer, Full-Stack Platform Development | San Diego, California, United States of America | 🟡 possibly supported | 2026-12-07 |
 | [Apply](https://www.amazon.jobs/en/jobs/10621439/software-development-engineer-aws-neuron-graph-compiler) | Amazon | Software Development Engineer, AWS Neuron Graph Compiler | Cupertino, California, USA | ⚪ unclear | 2026-12-04 |
+| [Apply](https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Research-Scientist-Engineer_R173575) | Adobe | 2027 University Graduate - Machine Learning Engineer | San Jose | ⚪ unclear | 2026-12-02 |
 | [Apply](https://job-boards.eu.greenhouse.io/imc/jobs/5036172101) | IMC | 2027 IMC PhD Fellowship | Amsterdam, Netherlands; Chicago, United States; Hong Kong,… | ⚪ unclear | 2026-11-30 |
 | [Apply](https://morganstanley.eightfold.ai/careers/job/549801076340) | Morgan Stanley | Platform & Cloud - Site Reliability Engineer (SRE) | Alpharetta, Georgia, United States of America | ⚪ unclear | 2026-11-30 |
 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Research-Scientist--Fundamental-Generative-AI---New-College-Grad-2026_JR2012698) | NVIDIA | Research Scientist, Fundamental Generative AI - New College Grad 2026 | US, CA, Santa Clara | ⚪ unclear | 2026-11-26 |
@@ -58,17 +53,22 @@ _Last updated: **2026-12-08 06:57 UTC** (2026-12-08 14:57 Asia/Taipei) — auto-
 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/PCIe-Post-Silicon-Validation-Engineer---New-College-Grad-2027_JR2029108) | NVIDIA | PCIe Post-Silicon Validation Engineer - New College Grad 2027 | US, CA, Santa Clara | ⚪ unclear | 2026-11-26 |
 | [Apply](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/New-College-Grad---Software-Engineer_JR109692) | Micron | New College Grad - Software Engineer | Boise, ID - Main Site | ⚪ unclear | 2026-11-18 |
 | [Apply](https://micron.wd1.myworkdayjobs.com/External/job/Hyderabad---Phoenix-Aquila-India/Associate-Engineer--IT-Eng-System-Mgr_JR112672) | Micron | Associate Engineer, IT Eng System Mgr | Hyderabad - Phoenix Aquila, India | ⚪ unclear | 2026-11-11 |
-| [Apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Illinois---Chicago/Business-Development-Associate_JR347430-1) | Salesforce | Business Development Associate, Early Career | Illinois - Chicago | 🟡 possibly supported | 2026-12-05 |
-| [Apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Business-Development-Associate--Early-Career-_JR340479-1) | Salesforce | Business Development Associate (Early Career) | California - San Francisco | 🟡 possibly supported | 2026-12-03 |
+| [Apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Illinois---Chicago/Business-Development-Associate_JR347430-1) | Salesforce | Business Development Associate, Early Career | Illinois - Chicago | 🟡 possibly supported | 2026-12-04 |
 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-TX-Austin/Verification-and-Validation-Engineer---New-College-Grad-2026_JR2030676) | NVIDIA | Verification and Validation Engineer - New College Grad 2026 | US, TX, Austin | ⚪ unclear | 2026-12-02 |
+| [Apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Business-Development-Associate--Early-Career-_JR340479-1) | Salesforce | Business Development Associate (Early Career) | California - San Francisco | 🟡 possibly supported | 2026-12-02 |
 | [Apply](https://www.amazon.jobs/en/jobs/10615936/software-development-engineer-aws-security-aws-field-security-aws-security-aws-field-security) | Amazon | Software Development Engineer, AWS Security: AWS Field Security, AWS Security: AWS Field Security | Herndon, Virginia, USA | ⚪ unclear | 2026-11-27 |
 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Formal-Verification-Engineer---New-College-Grad-2027_JR2028554) | NVIDIA | Formal Verification Engineer - New College Grad 2027 | US, CA, Santa Clara | ⚪ unclear | 2026-11-26 |
 | [Apply](https://www.amazon.jobs/en/jobs/10622252/software-development-engineer-aws-training-certification-lab-maker) | Amazon | Software Development Engineer, AWS Training & Certification, Lab Maker | Herndon, Virginia, USA | ⚪ unclear | 2026-12-07 |
 | [Apply](https://www.amazon.jobs/en/jobs/10622255/software-development-engineer-aws-training-certification-lab-maker) | Amazon | Software Development Engineer, AWS Training & Certification, Lab Maker | Herndon, Virginia, USA | ⚪ unclear | 2026-12-07 |
+| [Apply](https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Seattle/XMLNAME-2027-University-Graduate---Research-Scientist-Engineerr_R173582) | Adobe | 2027 University Graduate - Research Scientist/Engineerr | Seattle | ⚪ unclear | 2026-12-07 |
+| [Apply](https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Research-Scientist_R173587) | Adobe | 2027 University Graduate - Research Scientist | San Jose | ⚪ unclear | 2026-12-07 |
 | [Apply](https://paypal.eightfold.ai/careers/job/274923558945) | PayPal | Software Engineer | San Jose, California, United States of America | ⚪ unclear | 2026-12-07 |
 | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-2027-Summer-Internships--PhD-Engineering_JR2023856) | NVIDIA | NVIDIA 2027 Summer Internships: Ph.D. Engineering | US, CA, Santa Clara | ⚪ unclear | 2026-12-04 |
 | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Backend-Compiler-Engineer---New-College-Grad-2026_JR2021242) | NVIDIA | Backend Compiler Engineer - New College Grad 2026 | US, CA, Santa Clara | ⚪ unclear | 2026-12-03 |
-| [Apply](https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Seattle/XMLNAME-2027-University-Graduate---Applied-Scientist_R173577) | Adobe | 2027 University Graduate - Applied Scientist | Seattle | ⚪ unclear | 2026-12-03 |
+| [Apply](https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---User-Researcher_R173576) | Adobe | 2027 University Graduate - User Researcher | San Jose | ⚪ unclear | 2026-12-02 |
+| [Apply](https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Seattle/XMLNAME-2027-University-Graduate---Applied-Scientist_R173577) | Adobe | 2027 University Graduate - Applied Scientist | Seattle | ⚪ unclear | 2026-12-02 |
+| [Apply](https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Research-Scientist-Engineer_R173589) | Adobe | 2027 University Graduate - Research Scientist/Engineer | San Jose | ⚪ unclear | 2026-12-02 |
+| [Apply](https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Francisco/XMLNAME-2027-University-Graduate---Research-Scientist-Engineer_R173600) | Adobe | 2027 University Graduate - Research Scientist/Engineer | San Francisco | ⚪ unclear | 2026-12-02 |
 | [Apply](https://careers.qualcomm.com/careers/job/446722250929) | Qualcomm | AI Software Engineer, CPU CAD & Engineering Productivity | Santa Clara, California, United States of America | ⚪ unclear | 2026-12-01 |
 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Cell-Modelling-and-Verification-Engineer---New-College-Grad-2026_JR2011631) | NVIDIA | Cell Modeling and Verification Engineer - New College Grad 2026 | US, CA, Santa Clara | ⚪ unclear | 2026-11-26 |
 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/ASIC-Design-Engineer---New-College-Grad-2026_JR2020309) | NVIDIA | ASIC Design Engineer - New College Grad 2026 | US, CA, Santa Clara | ⚪ unclear | 2026-11-26 |
@@ -101,7 +101,6 @@ _Last updated: **2026-12-08 06:57 UTC** (2026-12-08 14:57 Asia/Taipei) — auto-
 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/SRAM-Circuit-Design-Engineer---New-College-Grad-2026_JR2027839) | NVIDIA | SRAM Circuit Design Engineer - New College Grad 2026 | US, CA, Santa Clara | ⚪ unclear | 2026-11-26 |
 | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Low-Power-ASIC-Engineer---New-College-Grad-2027_JR2027850) | NVIDIA | Low Power ASIC Engineer - New College Grad 2027 | US, CA, Santa Clara | ⚪ unclear | 2026-11-26 |
 | [Apply](https://www.amazon.jobs/en/jobs/10606199/software-development-engineer-aws) | Amazon | Software Development Engineer, AWS | Seattle, Washington, USA | ⚪ unclear | 2026-11-16 |
-| [Apply](https://www.amazon.jobs/en/jobs/10605142/software-development-engineer-aws) | Amazon | Software Development Engineer, AWS | Seattle, Washington, USA | ⚪ unclear | 2026-11-14 |
 | [Apply](https://careers.qualcomm.com/careers/job/446721429496) | Qualcomm | #Machine Learning Engineer - Generative AI | San Diego, California, United States of America | 🟡 possibly supported | 2026-10-08 |
 | [Apply](https://careers.qualcomm.com/careers/job/446721159438) | Qualcomm | #Machine Learning Engineer – Agentic AI | San Diego, California, United States of America | 🟡 possibly supported | 2026-09-23 |
 | [Apply](https://www.optiver.com/join-us/jobs/8402079002/?gh_jid=8402079002) | Optiver | Graduate FPGA Engineer (2027 Start - Chicago) | Chicago, Illinois, United States | 🟡 possibly supported | 2026-07-21 |
@@ -200,7 +199,6 @@ _Last updated: **2026-12-08 06:57 UTC** (2026-12-08 14:57 Asia/Taipei) — auto-
 | [Apply](https://www.amazon.jobs/en/jobs/10622826/software-development-engineer-fintech-ledger-technology) | Amazon | Software Development Engineer, FinTech Ledger Technology | Bellevue, Washington, USA | ⚪ unclear | 2026-12-08 |
 | [Apply](https://www.amazon.jobs/en/jobs/10621285/software-development-engineer-flex-offer-journey) | Amazon | Software Development Engineer, Flex Offer Journey | Austin, Texas, USA | ⚪ unclear | 2026-12-04 |
 | [Apply](https://www.amazon.jobs/en/jobs/10617773/software-development-engineer-amazon-leo-for-government) | Amazon | Software Development Engineer, Amazon Leo for Government | Redmond, Washington, USA | ⚪ unclear | 2026-12-01 |
-| [Apply](https://www.amazon.jobs/en/jobs/10610676/software-development-engineer-leo-manufacturing-software-systems) | Amazon | Software Development Engineer, Leo Manufacturing Software Systems | Bellevue, Washington, USA | ⚪ unclear | 2026-11-30 |
 | [Apply](https://www.amazon.jobs/en/jobs/10617055/software-development-engineer-enterprise-foundational-ai) | Amazon | Software Development Engineer, Enterprise Foundational AI | Seattle, Washington, USA | ⚪ unclear | 2026-11-30 |
 | [Apply](https://www.amazon.jobs/en/jobs/10610906/embedded-software-engineer-amazon-leo-government-alg-software) | Amazon | Embedded Software Engineer, Amazon Leo Government, ALG Software | Redmond, Washington, USA | ⚪ unclear | 2026-11-26 |
 | [Apply](https://www.amazon.jobs/en/jobs/10614043/software-development-engineer-annapurna-labs-libnvme) | Amazon | Software Development Engineer, Annapurna Labs - LibNVMe | Cupertino, California, USA | ⚪ unclear | 2026-11-25 |
@@ -280,7 +278,6 @@ _Last updated: **2026-12-08 06:57 UTC** (2026-12-08 14:57 Asia/Taipei) — auto-
 | [Apply](https://stripe.com/jobs/search?gh_jid=7982720) | Stripe | Software Engineer, Secure Devices | New York, New York | ⚪ unclear | 2026-06-05 |
 | [Apply](https://www.janestreet.com/join-jane-street/position/7604415002/) | Jane Street | Software Engineer / Writer | NYC | ⚪ unclear | — |
 | [Apply](https://www.amazon.jobs/en/jobs/10577327/software-development-engineer-fintech-entity-data-service) | Amazon | Software Development Engineer , FinTech Entity Data Service | Bellevue, Washington, USA | ⚪ unclear | 2026-10-13 |
-| [Apply](https://www.hudsonrivertrading.com/careers/job/?gh_jid=8214550) | Hudson River Trading | Middle Office DevOps Engineer - FX | New York, NY, United States | ⚪ unclear | 2026-10-12 |
 | [Apply](https://careers.qualcomm.com/careers/job/446719164923) | Qualcomm | Speech & Audio Research Engineer | San Diego, California, United States of America | ⚪ unclear | 2026-09-17 |
 | [Apply](https://stripe.com/jobs/search?gh_jid=8197135) | Stripe | Software Engineer, High Availability and Disaster Recovery | Seattle, WA | ⚪ unclear | 2026-09-14 |
 | [Apply](https://job-boards.greenhouse.io/drweng/jobs/8191392) | DRW | Cloud Engineer | Chicago | ⚪ unclear | 2026-09-10 |
@@ -290,22 +287,27 @@ _Last updated: **2026-12-08 06:57 UTC** (2026-12-08 14:57 Asia/Taipei) — auto-
 
 ## Summary
 
-- **Active jobs tracked:** 327
-- **Recommended (not disqualified):** 269
-- **Companies checked successfully:** 25
-- **Failed sources:** 6
+- **Active jobs tracked:** 324
+- **Recommended (not disqualified):** 266
+- **Companies checked successfully:** 20
+- **Failed sources:** 11
 - **Unresolved/disabled sources:** 18
-- Matches — excellent: 10, strong: 139, possible: 120, low priority: 0
+- Matches — excellent: 7, strong: 141, possible: 118, low priority: 0
 
 ## Source problems
 
 | Company | Status | Category | Detail |
 | --- | --- | --- | --- |
+| NVIDIA | failed | network_error | request failed after 3 attempts: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs (HTTP 429 for https://n… |
 | Uber | failed | network_error | HTTP 404 for https://www.uber.com/api/loadSearchJobsResults?localeCode=en |
 | Workday | failed | network_error | request failed after 3 attempts: https://workday.wd5.myworkdayjobs.com/wday/cxs/workday/Workday/jobs (HTTP 429 for https://workday.wd5.mywo… |
+| Intel | failed | network_error | request failed after 3 attempts: https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/External/jobs (HTTP 429 for https://intel.wd1.myworkday… |
 | Broadcom | failed | network_error | request failed after 3 attempts: https://broadcom.wd1.myworkdayjobs.com/wday/cxs/broadcom/External_Career/jobs (HTTP 429 for https://broadc… |
+| Marvell | failed | network_error | request failed after 3 attempts: https://marvell.wd1.myworkdayjobs.com/wday/cxs/marvell/MarvellCareers/jobs (HTTP 429 for https://marvell.w… |
 | Micron | failed | network_error | request failed after 3 attempts: https://micron.wd1.myworkdayjobs.com/wday/cxs/micron/External/jobs (HTTP 429 for https://micron.wd1.mywork… |
 | Applied Materials | failed | network_error | request failed after 3 attempts: https://amat.wd1.myworkdayjobs.com/wday/cxs/amat/External/jobs (HTTP 429 for https://amat.wd1.myworkdayjob… |
+| KLA | failed | network_error | request failed after 3 attempts: https://kla.wd1.myworkdayjobs.com/wday/cxs/kla/Search/jobs (HTTP 429 for https://kla.wd1.myworkdayjobs.com… |
+| Cadence | failed | network_error | request failed after 3 attempts: https://cadence.wd1.myworkdayjobs.com/wday/cxs/cadence/External_Careers/jobs (HTTP 429 for https://cadence… |
 | Mastercard | failed | network_error | request failed after 3 attempts: https://mastercard.wd1.myworkdayjobs.com/wday/cxs/mastercard/CorporateCareers/jobs (HTTP 429 for https://m… |
 | Google | skipped | unsupported | UNRESOLVED (2026-07-12): the former careers.google.com/api/v3/search API returns 404; current site has no public JSON API. Check manually. |
 | Meta | skipped | unsupported | UNRESOLVED: metacareers.com uses an authenticated GraphQL endpoint; no stable public JSON source. Check manually. |
