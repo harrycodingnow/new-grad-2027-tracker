@@ -1,5 +1,48 @@
 {
-  "generated_at": "2026-12-10T09:02:07Z",
-  "count": 0,
-  "jobs": []
+  "generated_at": "2026-12-10T17:06:04Z",
+  "count": 1,
+  "jobs": [
+    {
+      "job_id": "qualcomm-3100457",
+      "source_job_id": "3100457",
+      "company": "Qualcomm",
+      "title": "Associate Data Scientist",
+      "location": "San Diego, California, United States of America",
+      "country": "United States",
+      "workplace_type": "onsite",
+      "department": "Data Science",
+      "employment_type": "",
+      "description": "Company: Qualcomm Technologies, Inc. Job Area: Information Technology Group, Information Technology Group > Data Science General Summary: ***This position is NOT eligible for Qualcomm immigration sponsorship.*** Job Summary Qualcomm's Supply Chain organization is seeking a motivated and analytical Associate Data Scientist to join our Supply Chain Analytics and Transformation team. In this role, you will help transform complex data into actionable business insights, develop data-driven solutions, and support automation initiatives that improve operational efficiency and decision-making across our global supply chain. We are looking for someone who enjoys solving real-world business problems through data analysis, programming, and process improvement. This position primarily focuses on data analytics, data integration, and automation rather than advanced machine learning model development. You will collaborate with cross-functional teams, including Supply Chain, Engineering, and Technology, to identify opportunities, analyze business challenges, and implement scalable analytical solutions. Candidates with backgrounds in Data Analytics, Data Science, Data Engineering, or related quantitative disciplines are encouraged to apply. Key Responsibilities Data Analytics & Business Insights Analyze complex datasets to identify trends, patterns, operational inefficiencies, and opportunities for improvement. Translate business questions into analytical approaches and deliver actionable, data-driven recommendations. Perform quantitative analysis to support supply chain planning, forecasting, inventory management, and operational decision-making. Communicate analytical findings and measurable business outcomes to technical and non-technical stakeholders. Data Integration & Automation Develop and maintain data processing, integration, and automation solutions using Python, SQL, PySpark, or similar technologies. Extract, transform, and integrate data from multiple sources to support analytical and operational requirements. Identify opportunities to automate manual processes, improve data quality, and streamline existing workflows. Support the development of scalable data solutions using modern cloud-based data platforms. Cross-Functional Collaboration & Continuous Improvement Partner with Supply Chain, Data Engineering, and Technology teams to understand business requirements and implement effective solutions. Contribute to analytics and process improvement initiatives across supply chain planning and operations. Support the evaluation and implementation of new analytical tools and technologies. Document analytical methodologies, technical solutions, and measurable project outcomes. Minimum Qualifications: • Bachelor's degree in Computer Science, Data Science, Machine Learning, Statistics, Mathematics, or related field. Minimum Qualifications Bachelor's degree in Data Science, Computer Science, Information Systems, Industrial Engineering, Mathematics, Statistics, Finance, or a related quantitative field. Foundational knowledge of data analytics, statistical analysis, and quantitative problem-solving. Experience using Python and/or SQL for data manipulation, querying, analysis, or automation. Familiarity with data integration concepts, data processing, or working with multiple data sources. Ability to analyze complex information and translate findings into actionable business insights. Strong analytical thinking, problem-solving, and communication skills. Ability to demonstrate hands-on experience through academic projects, internships, or professional work involving data analysis, automation, or measurable process improvements. Preferred Qualifications Hands-on experience with Databricks, Snowflake, Microsoft Azure, or comparable data analytics platforms . Experience using PySpark or similar technologies for large-scale data processing. Experience developing automation solutions, data pipelines, or analytical workflows. Familiarity with supply chain operations, demand planning, supply planning, inventory management, or forecasting. Exposure to advanced supply chain planning platforms such as Kinaxis Maestro or Conexus . Understanding of fundamental Machine Learning concepts and their potential business applications. Experience applying data analytics to solve operational or business challenges. Demonstrated success improving processes, increasing efficiency, reducing manual work, or delivering measurable business value through data-driven solutions. Qualcomm is an equal opportunity employer. If you are an individual with a disability and need an accommodation during the application/hiring process, rest assured that Qualcomm is committed to providing an accessible process. You may e-mail disability-accomodations@qualcomm.com or call Qualcomm's toll-free number found here . Upon request, Qualcomm will provide reasonable accommodations to support individuals with disabilities to be able participate in the hiring process. Qualcomm is also committed to making our workplace accessible for individuals with disabilities. (Keep in mind that this email address is used to provide reasonable accommodations for individuals with disabilities. We will not respond here to requests for updates on applications or resume inquiries). To all Staffing and Recruiting Agencies : Our Careers Site is only for individuals seeking a job at Qualcomm. Staffing and recruiting agencies and individuals being represented by an agency are not authorized to use this site or to submit profiles, applications or resumes, and any such submissions will be considered unsolicited. Qualcomm does not accept unsolicited resumes or applications from agencies. Please do not forward resumes to our jobs alias, Qualcomm employees or any other company location. Qualcomm is not responsible for any fees related to unsolicited resumes/applications. EEO Employer: Qualcomm is an equal opportunity employer; all qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, disability, Veteran status, or any other protected classification. Qualcomm expects its employees to abide by all applicable policies and procedures, including but not limited to security and other requirements regarding protection of Company confidential information and other confidential and/or proprietary information, to the extent those requirements are permissible under applicable law. Pay range and Other Compensation & Benefits : $35.35 - $53.05 The above pay scale reflects the broad, minimum to maximum, pay scale for this job code for the location for which it has been posted. Even more importantly, please note that salary is only one component of total compensation at Qualcomm. We also offer a competitive annual discretionary bonus program and opportunity for annual RSU grants (employees on sales-incentive plans are not eligible for our annual bonus). In addition, our highly competitive benefits package is designed to support your success at work, at home, and at play. Your recruiter will be happy to discuss all that Qualcomm has to offer – and you can review more details about our US benefits at this link . If you would like more information about this role, please contact Qualcomm Careers .",
+      "requirements": "",
+      "application_url": "https://careers.qualcomm.com/careers/job/446722543799",
+      "source_url": "https://careers.qualcomm.com/careers/job/446722543799",
+      "source_type": "eightfold",
+      "date_posted": "2026-12-10",
+      "first_seen": "2026-12-10T17:06:01Z",
+      "last_seen": "2026-12-10T17:06:01Z",
+      "status": "active",
+      "graduation_match": "unspecified",
+      "role_match_score": 95,
+      "sponsorship_classification": "possibly_supported",
+      "sponsorship_evidence": "Job Area: Information Technology Group, Information Technology Group > Data Science General Summary: ***This position is NOT eligible for Qualcomm immigration sponsorship.",
+      "international_student_risk_flags": [],
+      "overall_score": 79,
+      "matched_keywords": [
+        "automation",
+        "azure",
+        "cloud",
+        "data scientist",
+        "evaluation",
+        "machine learning",
+        "python",
+        "sql"
+      ],
+      "excluded_keywords": [],
+      "score_explanation": "role 33/35 (primary role match (Data Scientist); skills: python, sql, cloud, azure, evaluation, automation) · graduation 8/20 (unspecified) · sponsorship 18/25 (possibly_supported) · location 10/10 (San Diego, California, United States of ) · recency 10/10 (posted 0d ago) · graduation note: no graduation year stated; assumed open to upcoming grads",
+      "disqualified": false,
+      "disqualify_reason": "",
+      "consecutive_missing": 0,
+      "announced": true
+    }
+  ]
 }
