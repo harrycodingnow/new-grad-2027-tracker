@@ -1,6 +1,6 @@
 # Active Job Matches
 
-_Last updated: **2026-12-11 10:34 UTC** (2026-12-11 18:34 Asia/Taipei) — auto-generated, do not edit._
+_Last updated: **2026-12-11 18:30 UTC** (2026-12-12 02:30 Asia/Taipei) — auto-generated, do not edit._
 
 > ⚠️ **Disclaimer:** sponsorship classification is an automated screening aid based on posting text. It is **not legal advice** and **not a guarantee of eligibility**. Always verify work-authorization requirements with the employer before applying.
 
@@ -64,6 +64,7 @@ _Last updated: **2026-12-11 10:34 UTC** (2026-12-11 18:34 Asia/Taipei) — auto-
 | [Apply](https://morganstanley.eightfold.ai/careers/job/549801076340) | Morgan Stanley | Platform & Cloud - Site Reliability Engineer (SRE) | Alpharetta, Georgia, United States of America | ⚪ unclear | 2026-11-30 |
 | [Apply](https://www.amazon.jobs/en/jobs/10615936/software-development-engineer-aws-security-aws-field-security-aws-security-aws-field-security) | Amazon | Software Development Engineer, AWS Security: AWS Field Security, AWS Security: AWS Field Security | Herndon, Virginia, USA | ⚪ unclear | 2026-11-27 |
 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Formal-Verification-Engineer---New-College-Grad-2027_JR2028554) | NVIDIA | Formal Verification Engineer - New College Grad 2027 | US, CA, Santa Clara | ⚪ unclear | 2026-11-26 |
+| [Apply](https://www.amazon.jobs/en/jobs/10627022/data-engineer) | Amazon | Data Engineer | Bellevue, Washington, USA | ⚪ unclear | 2026-12-11 |
 | [Apply](https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Technical-Support-Consultant_R172785) | Adobe | 2027 University Graduate - Technical Support Consultant | San Jose | ⚪ unclear | 2026-12-10 |
 | [Apply](https://www.hudsonrivertrading.com/careers/job/?gh_jid=8474271) | Hudson River Trading | Site Reliability Engineer - Enterprise Technology | New York, NY, United States | ⚪ unclear | 2026-12-10 |
 | [Apply](https://www.amazon.jobs/en/jobs/10622252/software-development-engineer-aws-training-certification-lab-maker) | Amazon | Software Development Engineer, AWS Training & Certification, Lab Maker | Herndon, Virginia, USA | ⚪ unclear | 2026-12-07 |
@@ -231,9 +232,6 @@ _Last updated: **2026-12-11 10:34 UTC** (2026-12-11 18:34 Asia/Taipei) — auto-
 | [Apply](https://job-boards.eu.greenhouse.io/imc/jobs/4945646101) | IMC | Data Engineer - Infrastructure | Chicago, United States | ⚪ unclear | 2026-08-05 |
 | [Apply](https://www.janestreet.com/join-jane-street/position/8229056002/) | Jane Street | Campus Recruiter, Machine Learning and Quantitative Research | NYC | ⚪ unclear | — |
 | [Apply](https://careers.oracle.com/jobs/#en/sites/jobsearch/job/351466) | Oracle | Application Software Engineer 1 | United States | ⚪ unclear | 2026-12-10 |
-| [Apply](https://careers.qualcomm.com/careers/job/446722250582?domain=qualcomm.com) | Qualcomm | GPU Research Engineer | San Diego, California, United States of America | ⚪ unclear | 2026-12-07 |
-| [Apply](https://careers.qualcomm.com/careers/job/446722548033?domain=qualcomm.com) | Qualcomm | GPU Research Engineer | San Diego, California, United States of America | ⚪ unclear | 2026-12-07 |
-| [Apply](https://www.amazon.jobs/en/jobs/10611483/software-development-engineer-device-software-vega-os) | Amazon | Software Development Engineer, Device Software, Vega OS | Irvine, California, USA | ⚪ unclear | 2026-11-24 |
 | [Apply](https://www.amazon.jobs/en/jobs/10611485/software-development-engineer-device-software-vega-os) | Amazon | Software Development Engineer, Device Software, Vega OS | Irvine, California, USA | ⚪ unclear | 2026-11-24 |
 | [Apply](https://job-boards.greenhouse.io/drweng/jobs/8414528) | DRW | Research Engineer (Options) | Chicago | ⚪ unclear | 2026-11-24 |
 | [Apply](https://careers.qualcomm.com/careers/job/446722250161) | Qualcomm | DSP Applications Software Engineer | Austin, Texas, United States of America | ⚪ unclear | 2026-11-20 |
@@ -289,12 +287,12 @@ _Last updated: **2026-12-11 10:34 UTC** (2026-12-11 18:34 Asia/Taipei) — auto-
 
 ## Summary
 
-- **Active jobs tracked:** 320
-- **Recommended (not disqualified):** 268
+- **Active jobs tracked:** 318
+- **Recommended (not disqualified):** 266
 - **Companies checked successfully:** 20
 - **Failed sources:** 11
 - **Unresolved/disabled sources:** 18
-- Matches — excellent: 9, strong: 155, possible: 104, low priority: 0
+- Matches — excellent: 9, strong: 156, possible: 101, low priority: 0
 
 ## Source problems
 
@@ -310,7 +308,7 @@ _Last updated: **2026-12-11 10:34 UTC** (2026-12-11 18:34 Asia/Taipei) — auto-
 | Micron | failed | network_error | request failed after 3 attempts: https://micron.wd1.myworkdayjobs.com/wday/cxs/micron/External/jobs (HTTP 429 for https://micron.wd1.mywork… |
 | Applied Materials | failed | network_error | request failed after 3 attempts: https://amat.wd1.myworkdayjobs.com/wday/cxs/amat/External/jobs (HTTP 429 for https://amat.wd1.myworkdayjob… |
 | KLA | failed | network_error | request failed after 3 attempts: https://kla.wd1.myworkdayjobs.com/wday/cxs/kla/Search/jobs (HTTP 429 for https://kla.wd1.myworkdayjobs.com… |
-| Mastercard | failed | network_error | request failed after 3 attempts: https://mastercard.wd1.myworkdayjobs.com/wday/cxs/mastercard/CorporateCareers/jobs (HTTP 429 for https://m… |
+| Cadence | failed | network_error | request failed after 3 attempts: https://cadence.wd1.myworkdayjobs.com/wday/cxs/cadence/External_Careers/jobs (HTTP 429 for https://cadence… |
 | Google | skipped | unsupported | UNRESOLVED (2026-07-12): the former careers.google.com/api/v3/search API returns 404; current site has no public JSON API. Check manually. |
 | Meta | skipped | unsupported | UNRESOLVED: metacareers.com uses an authenticated GraphQL endpoint; no stable public JSON source. Check manually. |
 | Apple | skipped | unsupported | UNRESOLVED: jobs.apple.com search API requires per-session CSRF tokens; not collected responsibly without a browser session. Check manually. |

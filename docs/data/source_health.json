@@ -1,24 +1,24 @@
 {
-  "generated_at": "2026-12-11T10:34:23Z",
+  "generated_at": "2026-12-11T18:30:58Z",
   "sources": [
     {
       "company": "Adobe",
       "source_type": "workday",
-      "last_attempt": "2026-12-11T10:27:15Z",
+      "last_attempt": "2026-12-11T18:24:08Z",
       "last_success": "2026-12-10T05:04:21Z",
       "status": "failed",
       "jobs_fetched": 0,
       "error_category": "network_error",
       "error_message": "request failed after 3 attempts: https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/external_experienced/jobs (HTTP 429 for https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/external_experienced/jobs)",
-      "consecutive_failures": 5
+      "consecutive_failures": 6
     },
     {
       "company": "Amazon",
       "source_type": "json",
-      "last_attempt": "2026-12-11T10:27:15Z",
-      "last_success": "2026-12-11T10:27:15Z",
+      "last_attempt": "2026-12-11T18:24:08Z",
+      "last_success": "2026-12-11T18:24:08Z",
       "status": "ok",
-      "jobs_fetched": 464,
+      "jobs_fetched": 468,
       "error_category": "ok",
       "error_message": "",
       "consecutive_failures": 0
@@ -26,7 +26,7 @@
     {
       "company": "AMD",
       "source_type": "unresolved",
-      "last_attempt": "2026-12-11T10:27:15Z",
+      "last_attempt": "2026-12-11T18:24:08Z",
       "last_success": "",
       "status": "skipped",
       "jobs_fetched": 0,
@@ -37,7 +37,7 @@
     {
       "company": "Apple",
       "source_type": "unresolved",
-      "last_attempt": "2026-12-11T10:27:15Z",
+      "last_attempt": "2026-12-11T18:24:08Z",
       "last_success": "",
       "status": "skipped",
       "jobs_fetched": 0,
@@ -48,18 +48,18 @@
     {
       "company": "Applied Materials",
       "source_type": "workday",
-      "last_attempt": "2026-12-11T10:27:15Z",
+      "last_attempt": "2026-12-11T18:24:08Z",
       "last_success": "2026-11-25T18:40:45Z",
       "status": "failed",
       "jobs_fetched": 0,
       "error_category": "network_error",
       "error_message": "request failed after 3 attempts: https://amat.wd1.myworkdayjobs.com/wday/cxs/amat/External/jobs (HTTP 429 for https://amat.wd1.myworkdayjobs.com/wday/cxs/amat/External/jobs)",
-      "consecutive_failures": 58
+      "consecutive_failures": 59
     },
     {
       "company": "ASML",
       "source_type": "unresolved",
-      "last_attempt": "2026-12-11T10:27:15Z",
+      "last_attempt": "2026-12-11T18:24:08Z",
       "last_success": "",
       "status": "skipped",
       "jobs_fetched": 0,
@@ -70,7 +70,7 @@
     {
       "company": "BlackRock",
       "source_type": "unresolved",
-      "last_attempt": "2026-12-11T10:27:15Z",
+      "last_attempt": "2026-12-11T18:24:08Z",
       "last_success": "",
       "status": "skipped",
       "jobs_fetched": 0,
@@ -81,7 +81,7 @@
     {
       "company": "Bloomberg",
       "source_type": "unresolved",
-      "last_attempt": "2026-12-11T10:27:15Z",
+      "last_attempt": "2026-12-11T18:24:08Z",
       "last_success": "",
       "status": "skipped",
       "jobs_fetched": 0,
@@ -92,29 +92,29 @@
     {
       "company": "Broadcom",
       "source_type": "workday",
-      "last_attempt": "2026-12-11T10:27:15Z",
+      "last_attempt": "2026-12-11T18:24:08Z",
       "last_success": "2026-12-09T00:48:12Z",
       "status": "failed",
       "jobs_fetched": 0,
       "error_category": "network_error",
       "error_message": "request failed after 3 attempts: https://broadcom.wd1.myworkdayjobs.com/wday/cxs/broadcom/External_Career/jobs (HTTP 429 for https://broadcom.wd1.myworkdayjobs.com/wday/cxs/broadcom/External_Career/jobs)",
-      "consecutive_failures": 9
+      "consecutive_failures": 10
     },
     {
       "company": "Cadence",
       "source_type": "workday",
-      "last_attempt": "2026-12-11T10:27:15Z",
+      "last_attempt": "2026-12-11T18:24:08Z",
       "last_success": "2026-12-11T10:27:15Z",
-      "status": "ok",
-      "jobs_fetched": 41,
-      "error_category": "ok",
-      "error_message": "",
-      "consecutive_failures": 0
+      "status": "failed",
+      "jobs_fetched": 0,
+      "error_category": "network_error",
+      "error_message": "request failed after 3 attempts: https://cadence.wd1.myworkdayjobs.com/wday/cxs/cadence/External_Careers/jobs (HTTP 429 for https://cadence.wd1.myworkdayjobs.com/wday/cxs/cadence/External_Careers/jobs)",
+      "consecutive_failures": 1
     },
     {
       "company": "Cisco",
       "source_type": "unresolved",
-      "last_attempt": "2026-12-11T10:27:15Z",
+      "last_attempt": "2026-12-11T18:24:08Z",
       "last_success": "",
       "status": "skipped",
       "jobs_fetched": 0,
@@ -125,7 +125,7 @@
     {
       "company": "Citadel",
       "source_type": "unresolved",
-      "last_attempt": "2026-12-11T10:27:15Z",
+      "last_attempt": "2026-12-11T18:24:08Z",
       "last_success": "",
       "status": "skipped",
       "jobs_fetched": 0,
@@ -136,10 +136,10 @@
     {
       "company": "Cloudflare",
       "source_type": "greenhouse",
-      "last_attempt": "2026-12-11T10:27:15Z",
-      "last_success": "2026-12-11T10:27:15Z",
+      "last_attempt": "2026-12-11T18:24:08Z",
+      "last_success": "2026-12-11T18:24:08Z",
       "status": "ok",
-      "jobs_fetched": 553,
+      "jobs_fetched": 550,
       "error_category": "ok",
       "error_message": "",
       "consecutive_failures": 0
@@ -147,8 +147,8 @@
     {
       "company": "Confluent",
       "source_type": "ashby",
-      "last_attempt": "2026-12-11T10:27:15Z",
-      "last_success": "2026-12-11T10:27:15Z",
+      "last_attempt": "2026-12-11T18:24:08Z",
+      "last_success": "2026-12-11T18:24:08Z",
       "status": "ok_empty",
       "jobs_fetched": 0,
       "error_category": "ok_empty",
@@ -158,10 +158,10 @@
     {
       "company": "Databricks",
       "source_type": "greenhouse",
-      "last_attempt": "2026-12-11T10:27:15Z",
-      "last_success": "2026-12-11T10:27:15Z",
+      "last_attempt": "2026-12-11T18:24:08Z",
+      "last_success": "2026-12-11T18:24:08Z",
       "status": "ok",
-      "jobs_fetched": 812,
+      "jobs_fetched": 809,
       "error_category": "ok",
       "error_message": "",
       "consecutive_failures": 0
@@ -169,10 +169,10 @@
     {
       "company": "DRW",
       "source_type": "greenhouse",
-      "last_attempt": "2026-12-11T10:27:15Z",
-      "last_success": "2026-12-11T10:27:15Z",
+      "last_attempt": "2026-12-11T18:24:08Z",
+      "last_success": "2026-12-11T18:24:08Z",
       "status": "ok",
-      "jobs_fetched": 143,
+      "jobs_fetched": 144,
       "error_category": "ok",
       "error_message": "",
       "consecutive_failures": 0
@@ -180,7 +180,7 @@
     {
       "company": "Goldman Sachs",
       "source_type": "unresolved",
-      "last_attempt": "2026-12-11T10:27:15Z",
+      "last_attempt": "2026-12-11T18:24:08Z",
       "last_success": "",
       "status": "skipped",
       "jobs_fetched": 0,
@@ -191,7 +191,7 @@
     {
       "company": "Google",
       "source_type": "unresolved",
-      "last_attempt": "2026-12-11T10:27:15Z",
+      "last_attempt": "2026-12-11T18:24:08Z",
       "last_success": "",
       "status": "skipped",
       "jobs_fetched": 0,
@@ -202,10 +202,10 @@
     {
       "company": "Hudson River Trading",
       "source_type": "greenhouse",
-      "last_attempt": "2026-12-11T10:27:15Z",
-      "last_success": "2026-12-11T10:27:15Z",
+      "last_attempt": "2026-12-11T18:24:08Z",
+      "last_success": "2026-12-11T18:24:08Z",
       "status": "ok",
-      "jobs_fetched": 83,
+      "jobs_fetched": 84,
       "error_category": "ok",
       "error_message": "",
       "consecutive_failures": 0
@@ -213,8 +213,8 @@
     {
       "company": "IMC",
       "source_type": "greenhouse",
-      "last_attempt": "2026-12-11T10:27:15Z",
-      "last_success": "2026-12-11T10:27:15Z",
+      "last_attempt": "2026-12-11T18:24:08Z",
+      "last_success": "2026-12-11T18:24:08Z",
       "status": "ok",
       "jobs_fetched": 138,
       "error_category": "ok",
@@ -224,18 +224,18 @@
     {
       "company": "Intel",
       "source_type": "workday",
-      "last_attempt": "2026-12-11T10:27:15Z",
+      "last_attempt": "2026-12-11T18:24:08Z",
       "last_success": "2026-12-10T08:55:17Z",
       "status": "failed",
       "jobs_fetched": 0,
       "error_category": "network_error",
       "error_message": "request failed after 3 attempts: https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/External/jobs (HTTP 429 for https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/External/jobs)",
-      "consecutive_failures": 4
+      "consecutive_failures": 5
     },
     {
       "company": "Intuit",
       "source_type": "unresolved",
-      "last_attempt": "2026-12-11T10:27:15Z",
+      "last_attempt": "2026-12-11T18:24:08Z",
       "last_success": "",
       "status": "skipped",
       "jobs_fetched": 0,
@@ -246,8 +246,8 @@
     {
       "company": "Jane Street",
       "source_type": "json",
-      "last_attempt": "2026-12-11T10:27:15Z",
-      "last_success": "2026-12-11T10:27:15Z",
+      "last_attempt": "2026-12-11T18:24:08Z",
+      "last_success": "2026-12-11T18:24:08Z",
       "status": "ok",
       "jobs_fetched": 84,
       "error_category": "ok",
@@ -257,21 +257,21 @@
     {
       "company": "KLA",
       "source_type": "workday",
-      "last_attempt": "2026-12-11T10:27:15Z",
+      "last_attempt": "2026-12-11T18:24:08Z",
       "last_success": "2026-12-08T06:47:51Z",
       "status": "failed",
       "jobs_fetched": 0,
       "error_category": "network_error",
       "error_message": "request failed after 3 attempts: https://kla.wd1.myworkdayjobs.com/wday/cxs/kla/Search/jobs (HTTP 429 for https://kla.wd1.myworkdayjobs.com/wday/cxs/kla/Search/jobs)",
-      "consecutive_failures": 12
+      "consecutive_failures": 13
     },
     {
       "company": "Lam Research",
       "source_type": "eightfold",
-      "last_attempt": "2026-12-11T10:27:15Z",
-      "last_success": "2026-12-11T10:27:15Z",
+      "last_attempt": "2026-12-11T18:24:08Z",
+      "last_success": "2026-12-11T18:24:08Z",
       "status": "ok",
-      "jobs_fetched": 274,
+      "jobs_fetched": 275,
       "error_category": "ok",
       "error_message": "",
       "consecutive_failures": 0
@@ -279,7 +279,7 @@
     {
       "company": "LinkedIn",
       "source_type": "unresolved",
-      "last_attempt": "2026-12-11T10:27:15Z",
+      "last_attempt": "2026-12-11T18:24:08Z",
       "last_success": "",
       "status": "skipped",
       "jobs_fetched": 0,
@@ -290,29 +290,29 @@
     {
       "company": "Marvell",
       "source_type": "workday",
-      "last_attempt": "2026-12-11T10:27:15Z",
+      "last_attempt": "2026-12-11T18:24:08Z",
       "last_success": "2026-12-08T06:47:51Z",
       "status": "failed",
       "jobs_fetched": 0,
       "error_category": "network_error",
       "error_message": "request failed after 3 attempts: https://marvell.wd1.myworkdayjobs.com/wday/cxs/marvell/MarvellCareers/jobs (HTTP 429 for https://marvell.wd1.myworkdayjobs.com/wday/cxs/marvell/MarvellCareers/jobs)",
-      "consecutive_failures": 12
+      "consecutive_failures": 13
     },
     {
       "company": "Mastercard",
       "source_type": "workday",
-      "last_attempt": "2026-12-11T10:27:15Z",
-      "last_success": "2026-12-08T20:31:36Z",
-      "status": "failed",
-      "jobs_fetched": 0,
-      "error_category": "network_error",
-      "error_message": "request failed after 3 attempts: https://mastercard.wd1.myworkdayjobs.com/wday/cxs/mastercard/CorporateCareers/jobs (HTTP 429 for https://mastercard.wd1.myworkdayjobs.com/wday/cxs/mastercard/CorporateCareers/jobs)",
-      "consecutive_failures": 10
+      "last_attempt": "2026-12-11T18:24:08Z",
+      "last_success": "2026-12-11T18:24:08Z",
+      "status": "ok",
+      "jobs_fetched": 67,
+      "error_category": "ok",
+      "error_message": "",
+      "consecutive_failures": 0
     },
     {
       "company": "Meta",
       "source_type": "unresolved",
-      "last_attempt": "2026-12-11T10:27:15Z",
+      "last_attempt": "2026-12-11T18:24:08Z",
       "last_success": "",
       "status": "skipped",
       "jobs_fetched": 0,
@@ -323,21 +323,21 @@
     {
       "company": "Micron",
       "source_type": "workday",
-      "last_attempt": "2026-12-11T10:27:15Z",
+      "last_attempt": "2026-12-11T18:24:08Z",
       "last_success": "2026-12-09T00:48:12Z",
       "status": "failed",
       "jobs_fetched": 0,
       "error_category": "network_error",
       "error_message": "request failed after 3 attempts: https://micron.wd1.myworkdayjobs.com/wday/cxs/micron/External/jobs (HTTP 429 for https://micron.wd1.myworkdayjobs.com/wday/cxs/micron/External/jobs)",
-      "consecutive_failures": 9
+      "consecutive_failures": 10
     },
     {
       "company": "Microsoft",
       "source_type": "eightfold",
-      "last_attempt": "2026-12-11T10:27:15Z",
-      "last_success": "2026-12-11T10:27:15Z",
+      "last_attempt": "2026-12-11T18:24:08Z",
+      "last_success": "2026-12-11T18:24:08Z",
       "status": "ok",
-      "jobs_fetched": 347,
+      "jobs_fetched": 349,
       "error_category": "ok",
       "error_message": "",
       "consecutive_failures": 0
@@ -345,10 +345,10 @@
     {
       "company": "MongoDB",
       "source_type": "greenhouse",
-      "last_attempt": "2026-12-11T10:27:15Z",
-      "last_success": "2026-12-11T10:27:15Z",
+      "last_attempt": "2026-12-11T18:24:08Z",
+      "last_success": "2026-12-11T18:24:08Z",
       "status": "ok",
-      "jobs_fetched": 443,
+      "jobs_fetched": 447,
       "error_category": "ok",
       "error_message": "",
       "consecutive_failures": 0
@@ -356,8 +356,8 @@
     {
       "company": "Morgan Stanley",
       "source_type": "eightfold",
-      "last_attempt": "2026-12-11T10:27:15Z",
-      "last_success": "2026-12-11T10:27:15Z",
+      "last_attempt": "2026-12-11T18:24:08Z",
+      "last_success": "2026-12-11T18:24:08Z",
       "status": "ok",
       "jobs_fetched": 148,
       "error_category": "ok",
@@ -367,21 +367,21 @@
     {
       "company": "NVIDIA",
       "source_type": "workday",
-      "last_attempt": "2026-12-11T10:27:15Z",
+      "last_attempt": "2026-12-11T18:24:08Z",
       "last_success": "2026-12-08T06:47:51Z",
       "status": "failed",
       "jobs_fetched": 0,
       "error_category": "network_error",
       "error_message": "request failed after 3 attempts: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs (HTTP 429 for https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs)",
-      "consecutive_failures": 12
+      "consecutive_failures": 13
     },
     {
       "company": "Optiver",
       "source_type": "greenhouse",
-      "last_attempt": "2026-12-11T10:27:15Z",
-      "last_success": "2026-12-11T10:27:15Z",
+      "last_attempt": "2026-12-11T18:24:08Z",
+      "last_success": "2026-12-11T18:24:08Z",
       "status": "ok",
-      "jobs_fetched": 135,
+      "jobs_fetched": 136,
       "error_category": "ok",
       "error_message": "",
       "consecutive_failures": 0
@@ -389,10 +389,10 @@
     {
       "company": "Oracle",
       "source_type": "json",
-      "last_attempt": "2026-12-11T10:27:15Z",
-      "last_success": "2026-12-11T10:27:15Z",
+      "last_attempt": "2026-12-11T18:24:08Z",
+      "last_success": "2026-12-11T18:24:08Z",
       "status": "ok",
-      "jobs_fetched": 66,
+      "jobs_fetched": 69,
       "error_category": "ok",
       "error_message": "",
       "consecutive_failures": 0
@@ -400,10 +400,10 @@
     {
       "company": "PayPal",
       "source_type": "eightfold",
-      "last_attempt": "2026-12-11T10:27:15Z",
-      "last_success": "2026-12-11T10:27:15Z",
+      "last_attempt": "2026-12-11T18:24:08Z",
+      "last_success": "2026-12-11T18:24:08Z",
       "status": "ok",
-      "jobs_fetched": 241,
+      "jobs_fetched": 244,
       "error_category": "ok",
       "error_message": "",
       "consecutive_failures": 0
@@ -411,10 +411,10 @@
     {
       "company": "Qualcomm",
       "source_type": "eightfold",
-      "last_attempt": "2026-12-11T10:27:15Z",
-      "last_success": "2026-12-11T10:27:15Z",
+      "last_attempt": "2026-12-11T18:24:08Z",
+      "last_success": "2026-12-11T18:24:08Z",
       "status": "ok",
-      "jobs_fetched": 347,
+      "jobs_fetched": 353,
       "error_category": "ok",
       "error_message": "",
       "consecutive_failures": 0
@@ -422,10 +422,10 @@
     {
       "company": "Salesforce",
       "source_type": "workday",
-      "last_attempt": "2026-12-11T10:27:15Z",
-      "last_success": "2026-12-11T10:27:15Z",
+      "last_attempt": "2026-12-11T18:24:08Z",
+      "last_success": "2026-12-11T18:24:08Z",
       "status": "ok",
-      "jobs_fetched": 128,
+      "jobs_fetched": 127,
       "error_category": "ok",
       "error_message": "",
       "consecutive_failures": 0
@@ -433,7 +433,7 @@
     {
       "company": "SAP",
       "source_type": "unresolved",
-      "last_attempt": "2026-12-11T10:27:15Z",
+      "last_attempt": "2026-12-11T18:24:08Z",
       "last_success": "",
       "status": "skipped",
       "jobs_fetched": 0,
@@ -444,8 +444,8 @@
     {
       "company": "ServiceNow",
       "source_type": "json",
-      "last_attempt": "2026-12-11T10:27:15Z",
-      "last_success": "2026-12-11T10:27:15Z",
+      "last_attempt": "2026-12-11T18:24:08Z",
+      "last_success": "2026-12-11T18:24:08Z",
       "status": "ok",
       "jobs_fetched": 1,
       "error_category": "ok",
@@ -455,7 +455,7 @@
     {
       "company": "Snowflake",
       "source_type": "unresolved",
-      "last_attempt": "2026-12-11T10:27:15Z",
+      "last_attempt": "2026-12-11T18:24:08Z",
       "last_success": "",
       "status": "skipped",
       "jobs_fetched": 0,
@@ -466,10 +466,10 @@
     {
       "company": "Stripe",
       "source_type": "greenhouse",
-      "last_attempt": "2026-12-11T10:27:15Z",
-      "last_success": "2026-12-11T10:27:15Z",
+      "last_attempt": "2026-12-11T18:24:08Z",
+      "last_success": "2026-12-11T18:24:08Z",
       "status": "ok",
-      "jobs_fetched": 727,
+      "jobs_fetched": 728,
       "error_category": "ok",
       "error_message": "",
       "consecutive_failures": 0
@@ -477,7 +477,7 @@
     {
       "company": "Synopsys",
       "source_type": "unresolved",
-      "last_attempt": "2026-12-11T10:27:15Z",
+      "last_attempt": "2026-12-11T18:24:08Z",
       "last_success": "",
       "status": "skipped",
       "jobs_fetched": 0,
@@ -488,7 +488,7 @@
     {
       "company": "TSMC",
       "source_type": "unresolved",
-      "last_attempt": "2026-12-11T10:27:15Z",
+      "last_attempt": "2026-12-11T18:24:08Z",
       "last_success": "",
       "status": "skipped",
       "jobs_fetched": 0,
@@ -499,7 +499,7 @@
     {
       "company": "Two Sigma",
       "source_type": "unresolved",
-      "last_attempt": "2026-12-11T10:27:15Z",
+      "last_attempt": "2026-12-11T18:24:08Z",
       "last_success": "",
       "status": "skipped",
       "jobs_fetched": 0,
@@ -510,18 +510,18 @@
     {
       "company": "Uber",
       "source_type": "json",
-      "last_attempt": "2026-12-11T10:27:15Z",
+      "last_attempt": "2026-12-11T18:24:08Z",
       "last_success": "2026-08-08T03:48:11Z",
       "status": "failed",
       "jobs_fetched": 0,
       "error_category": "network_error",
       "error_message": "HTTP 404 for https://www.uber.com/api/loadSearchJobsResults?localeCode=en",
-      "consecutive_failures": 495
+      "consecutive_failures": 496
     },
     {
       "company": "Visa",
       "source_type": "unresolved",
-      "last_attempt": "2026-12-11T10:27:15Z",
+      "last_attempt": "2026-12-11T18:24:08Z",
       "last_success": "",
       "status": "skipped",
       "jobs_fetched": 0,
@@ -532,13 +532,13 @@
     {
       "company": "Workday",
       "source_type": "workday",
-      "last_attempt": "2026-12-11T10:27:15Z",
+      "last_attempt": "2026-12-11T18:24:08Z",
       "last_success": "2026-12-08T20:31:36Z",
       "status": "failed",
       "jobs_fetched": 0,
       "error_category": "network_error",
       "error_message": "request failed after 3 attempts: https://workday.wd5.myworkdayjobs.com/wday/cxs/workday/Workday/jobs (HTTP 429 for https://workday.wd5.myworkdayjobs.com/wday/cxs/workday/Workday/jobs)",
-      "consecutive_failures": 10
+      "consecutive_failures": 11
     }
   ]
 }
