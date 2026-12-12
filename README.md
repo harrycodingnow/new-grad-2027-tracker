@@ -1,6 +1,6 @@
 # Active Job Matches
 
-_Last updated: **2026-12-12 10:46 UTC** (2026-12-12 18:46 Asia/Taipei) — auto-generated, do not edit._
+_Last updated: **2026-12-12 17:08 UTC** (2026-12-13 01:08 Asia/Taipei) — auto-generated, do not edit._
 
 > ⚠️ **Disclaimer:** sponsorship classification is an automated screening aid based on posting text. It is **not legal advice** and **not a guarantee of eligibility**. Always verify work-authorization requirements with the employer before applying.
 
@@ -290,7 +290,7 @@ _Last updated: **2026-12-12 10:46 UTC** (2026-12-12 18:46 Asia/Taipei) — auto-
 
 ## Summary
 
-- **Active jobs tracked:** 322
+- **Active jobs tracked:** 321
 - **Recommended (not disqualified):** 269
 - **Companies checked successfully:** 19
 - **Failed sources:** 12
