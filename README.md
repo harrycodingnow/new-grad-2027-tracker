@@ -1,6 +1,6 @@
 # Active Job Matches
 
-_Last updated: **2026-12-13 16:21 UTC** (2026-12-14 00:21 Asia/Taipei) — auto-generated, do not edit._
+_Last updated: **2026-12-13 23:59 UTC** (2026-12-14 07:59 Asia/Taipei) — auto-generated, do not edit._
 
 > ⚠️ **Disclaimer:** sponsorship classification is an automated screening aid based on posting text. It is **not legal advice** and **not a guarantee of eligibility**. Always verify work-authorization requirements with the employer before applying.
 
@@ -163,6 +163,7 @@ _Last updated: **2026-12-13 16:21 UTC** (2026-12-14 00:21 Asia/Taipei) — auto-
 | [Apply](https://www.amazon.jobs/en/jobs/10610531/software-development-engineer-aws-identity) | Amazon | Software Development Engineer, AWS Identity | Seattle, Washington, USA | ⚪ unclear | 2026-11-30 |
 | [Apply](https://www.amazon.jobs/en/jobs/10607759/software-development-engineer-luna-sips) | Amazon | Software Development Engineer, Luna SIPS | Seattle, Washington, USA | ⚪ unclear | 2026-11-18 |
 | [Apply](https://careers.qualcomm.com/careers/job/446721614073) | Qualcomm | AI/ML Software Engineer – Gateway & Edge AI | San Diego, California, United States of America | ⚪ unclear | 2026-11-11 |
+| [Apply](https://careers.qualcomm.com/careers/job/446721046163) | Qualcomm | Embedded NPU Software Engineer | San Diego, California, United States of America | ⚪ unclear | 2026-12-13 |
 | [Apply](https://careers.qualcomm.com/careers/job/446718541124) | Qualcomm | ML Engineer | San Diego, California, United States of America | ⚪ unclear | 2026-12-11 |
 | [Apply](https://www.amazon.jobs/en/jobs/10626449/software-development-engineer-aws-simple-storage-service-s3) | Amazon | Software Development Engineer, AWS Simple Storage Service, S3 | Seattle, Washington, USA | ⚪ unclear | 2026-12-10 |
 | [Apply](https://www.amazon.jobs/en/jobs/10626512/software-development-engineer) | Amazon | Software Development Engineer | New York, New York, USA | ⚪ unclear | 2026-12-10 |
@@ -204,7 +205,6 @@ _Last updated: **2026-12-13 16:21 UTC** (2026-12-14 00:21 Asia/Taipei) — auto-
 | [Apply](https://www.amazon.jobs/en/jobs/10620685/software-development-engineer-leo-production-engineering-platfroms) | Amazon | Software Development Engineer, Leo Production Engineering Platfroms | Bellevue, Washington, USA | ⚪ unclear | 2026-12-06 |
 | [Apply](https://www.amazon.jobs/en/jobs/10621038/embedded-software-engineer-amazon-leo-government-alg-software) | Amazon | Embedded Software Engineer, Amazon Leo Government, ALG Software | Redmond, Washington, USA | ⚪ unclear | 2026-12-04 |
 | [Apply](https://www.amazon.jobs/en/jobs/10621039/embedded-software-engineer-amazon-leo-government-alg-software) | Amazon | Embedded Software Engineer, Amazon Leo Government, ALG Software | Redmond, Washington, USA | ⚪ unclear | 2026-12-04 |
-| [Apply](https://www.amazon.jobs/en/jobs/10610609/full-stack-software-engineer-aws-data-center-engineering) | Amazon | Full Stack Software Engineer, AWS Data Center Engineering | Seattle, Washington, USA | ⚪ unclear | 2026-11-26 |
 | [Apply](https://www.amazon.jobs/en/jobs/10595951/data-engineer-advertising-demand-enablement-product-ops-depo) | Amazon | Data Engineer, Advertising Demand Enablement & Product Ops (DEPO) | New York, New York, USA | ⚪ unclear | 2026-11-03 |
 | [Apply](https://job-boards.eu.greenhouse.io/imc/jobs/4907368101) | IMC | Graduate Quantitative Researcher (BS/MS) | Chicago, United States | ⚪ unclear | 2026-07-01 |
 | [Apply](https://job-boards.eu.greenhouse.io/imc/jobs/4912325101) | IMC | Graduate Quantitative Researcher (PhD) | Chicago, United States | ⚪ unclear | 2026-07-01 |
@@ -290,12 +290,12 @@ _Last updated: **2026-12-13 16:21 UTC** (2026-12-14 00:21 Asia/Taipei) — auto-
 
 ## Summary
 
-- **Active jobs tracked:** 320
+- **Active jobs tracked:** 321
 - **Recommended (not disqualified):** 269
 - **Companies checked successfully:** 19
 - **Failed sources:** 12
 - **Unresolved/disabled sources:** 18
-- Matches — excellent: 10, strong: 155, possible: 104, low priority: 0
+- Matches — excellent: 10, strong: 156, possible: 103, low priority: 0
 
 ## Source problems
 
