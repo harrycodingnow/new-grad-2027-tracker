@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-15T21:59:04Z",
-  "count": 2219,
+  "generated_at": "2026-12-16T03:53:28Z",
+  "count": 2221,
   "jobs": [
     {
       "job_id": "adobe-R160133",
@@ -60023,6 +60023,46 @@
       "announced": false
     },
     {
+      "job_id": "amazon-10608480",
+      "source_job_id": "10608480",
+      "company": "Amazon",
+      "title": "Software Development Engineer, Region Reliability Engineering",
+      "location": "Denver, Colorado, USA",
+      "country": "United States",
+      "workplace_type": "",
+      "department": "Software Development",
+      "employment_type": "full-time",
+      "description": "Application deadline: Dec 18, 2026 Are you passionate about building tools that empower teams across all of Amazon Web Services? Join us as a Software Development Engineer II where you'll own and deliver features for internal platforms that enable AWS teams to deliver exceptional customer experiences at scale. Your work will directly impact how thousands of builders across AWS develop, deploy, and operate services that millions of customers depend on daily. In this role, you'll design and implement solutions for difficult technical problems, working with a talented team of Software Development Engineers and System Development Engineers. You'll take feature requirements from concept through delivery, making design decisions and navigating trade-offs independently. Beyond your own contributions, you'll raise the bar for the team by providing meaningful code review feedback, mentoring newer engineers, and identifying opportunities to improve developer productivity and operational excellence. This is an opportunity for experienced engineers who want to own impactful work while deepening their expertise in distributed systems, cloud infrastructure, and software engineering best practices. The candidate selected must obtain and maintain a security clearance at the TS/SCI with polygraph level. Upon start, the selected candidate will be sponsored for a commensurate clearance for each government agency for which they perform AWS work. Key job responsibilities - Design, implement, and deliver features end-to-end for internal AWS tools and services, owning work from technical design through deployment and ongoing operational support - Solve difficult technical problems across the development stack, evaluating multiple implementation approaches and making sound trade-offs to arrive at solutions that balance customer needs with long-term maintainability - Provide meaningful code review feedback to teammates, including more senior engineers, raising the bar on code quality, testing practices, and engineering standards across the team - Identify and advocate for improvements to developer productivity, operational excellence, and team processes, driving changes that make the team more effective over time - Mentor newer engineers through constructive code reviews, design discussions, and knowledge sharing, helping onboard new team members and accelerating their growth - Collaborate cross-functionally throughout the software development lifecycle, contributing to design reviews, documentation, and stakeholder communication while resolving technical disagreements through constructive dialog A day in the life Your typical day involves owning and delivering features for internal tools that impact teams across AWS. You'll spend time designing solutions to technical challenges, writing code, and providing thoughtful code review feedback to teammates. You might lead a design discussion for a new capability, debug a complex issue reported by an internal customer, or identify an opportunity to improve an existing system's reliability or performance. You balance hands-on coding with the broader thinking needed to make sound technical trade-offs. You'll join a collaborative team of Software Development Engineers and System Development Engineers who are passionate about building tools that make AWS teams more effective. Our team values knowledge sharing and mentorship, with a broad mix of experience levels and tenures. As an SDE II, you'll play an active role in onboarding new team members, sharing context about our systems, and helping less experienced engineers grow through pairing and constructive feedback. We care about your career growth and provide opportunities to deepen your technical expertise through increasingly complex challenges. Our team supports an inclusive culture where different perspectives drive innovation, and we strive for flexibility that enables you to bring your best to both work and life. Together, we're creating the foundational tools that enable AWS to continue innovating for customers worldwide. About the team Why AWS Amazon Web Services (AWS) is the world’s most comprehensive and broadly adopted cloud platform. We pioneered cloud computing and never stopped innovating — that’s why customers from the most successful startups to Global 500 companies trust our robust suite of products and services to power their businesses. AWS Infrastructure Services (AIS) AWS Infrastructure Services owns the design, planning, delivery, and operation of all AWS global infrastructure. In other words, we’re the people who keep the cloud running. We support all AWS data centers and all of the servers, storage, networking, power, and cooling equipment that ensure our customers have continual access to the innovation they rely on. We work on the most challenging problems, with thousands of variables impacting the supply chain — and we’re looking for talented people who want to help. Inclusive Team Culture Here at AWS, it’s in our nature to learn and be curious. Our employee-led affinity groups foster a culture of inclusion that empower us to be proud of our differences. Ongoing events and learning experiences, including our Conversations on Race and Ethnicity (CORE) and AmazeCon conferences, inspire us to never stop embracing our uniqueness. Work/Life Balance We value work-life harmony. Achieving success at work should never come at the expense of sacrifices at home, which is why we strive for flexibility as part of our working culture. When we feel supported in the workplace and at home, there’s nothing we can’t achieve in the cloud. Mentorship and Career Growth We’re continuously raising our performance bar as we strive to become Earth’s Best Employer. That’s why you’ll find endless knowledge-sharing, mentorship and other career-advancing resources here to help you develop into a better-rounded professional. Diverse Experiences Amazon values diverse experiences. Even if you do not meet all of the preferred qualifications and skills listed in the job description, we encourage candidates to apply. If your career is just starting, hasn’t followed a traditional path, or includes alternative experiences, don’t let it stop you from applying. - Bachelor's degree, or CSSLP (Certified Secure Software Lifecycle Professional) - 3+ years of non-internship professional software development experience - 2+ years of non-internship design or architecture (design patterns, reliability and scaling) of new and existing systems experience - Experience programming with at least one software programming language - Bachelor's degree in computer science or equivalent - 3+ years of full software development life cycle, including coding standards, code reviews, source control management, build processes, testing, and operations experience Amazon is an equal opportunity employer and does not discriminate on the basis of protected veteran status, disability, or other legally protected status. Our inclusive culture empowers Amazonians to deliver the best results for our customers. If you have a disability and need a workplace accommodation or adjustment during the application and hiring process, including support for the interview or onboarding process, please visit https://amazon.jobs/content/en/how-we-hire/accommodations for more information. If the country/region you’re applying in isn’t listed, please contact your Recruiting Partner. The base salary range for this position is listed below. Your Amazon package will include sign-on payments and restricted stock units (RSUs). Final compensation will be determined based on factors including experience, qualifications, and location. Amazon also offers comprehensive benefits including health insurance (medical, dental, vision, prescription, Basic Life & AD&D insurance and option for Supplemental life plans, EAP, Mental Health Support, Medical Advice Line, Flexible Spending Accounts, Adoption and Surrogacy Reimbursement coverage), 401(k) matching, paid time off, and parental leave. Learn more about our benefits at https://amazon.jobs/en/benefits . USA, CO, Denver - 143,700.00 - 194,400.00 USD annually",
+      "requirements": "- Bachelor's degree, or CSSLP (Certified Secure Software Lifecycle Professional) - 3+ years of non-internship professional software development experience - 2+ years of non-internship design or architecture (design patterns, reliability and scaling) of new and existing systems experience - Experience programming with at least one software programming language",
+      "application_url": "https://www.amazon.jobs/en/jobs/10608480/software-development-engineer-region-reliability-engineering",
+      "source_url": "https://www.amazon.jobs/en/jobs/10608480/software-development-engineer-region-reliability-engineering",
+      "source_type": "json",
+      "date_posted": "2026-11-18",
+      "first_seen": "2026-11-18T22:07:47Z",
+      "last_seen": "2026-12-15T11:37:12Z",
+      "status": "closed",
+      "graduation_match": "unspecified",
+      "role_match_score": 75,
+      "sponsorship_classification": "ineligible",
+      "sponsorship_evidence": "The candidate selected must obtain and maintain a security clearance at the TS/SCI with polygraph level.",
+      "international_student_risk_flags": [
+        "ts/sci"
+      ],
+      "overall_score": 50,
+      "matched_keywords": [
+        "aws",
+        "cloud",
+        "distributed systems",
+        "software development engineer"
+      ],
+      "excluded_keywords": [],
+      "score_explanation": "role 26/35 (title matched filter terms; skills: cloud, aws, distributed systems) · graduation 8/20 (unspecified) · sponsorship 0/25 (ineligible) · location 10/10 (Denver, Colorado, USA) · recency 6/10 (posted 27d ago) · graduation note: no graduation year stated; assumed open to upcoming grads",
+      "disqualified": true,
+      "disqualify_reason": "sponsorship classification 'ineligible': The candidate selected must obtain and maintain a security clearance at the TS/SCI with polygraph level.",
+      "consecutive_missing": 3,
+      "announced": false
+    },
+    {
       "job_id": "amazon-10608491",
       "source_job_id": "10608491",
       "company": "Amazon",
@@ -60540,6 +60580,48 @@
       "disqualify_reason": "",
       "consecutive_missing": 3,
       "announced": true
+    },
+    {
+      "job_id": "amazon-10609629",
+      "source_job_id": "10609629",
+      "company": "Amazon",
+      "title": "Software Development Engineer, Amazon Leo, Amazon Leo Networking Software",
+      "location": "Redmond, Washington, USA",
+      "country": "United States",
+      "workplace_type": "",
+      "department": "Software Development",
+      "employment_type": "full-time",
+      "description": "Amazon Leo is Amazon's low Earth orbit satellite network, with a mission to deliver fast, reliable internet connectivity to customers beyond the reach of existing networks. From individual households to schools, hospitals, businesses, and government agencies, Amazon Leo will connect people and organizations operating in locations without reliable connectivity. The Leo NOC and Leo Incident Management (LIM) Operations Tooling team builds the products that run the Leo network day to day. Our tools are used by the Network Operations Center, Call Leaders, and service teams across Networking, Commerce, and Satellite Operations to see the health of the network, catch problems before customers do, coordinate fast when something goes wrong, and automate the work that slows operators down. We are looking for a Software Development Engineer II to design, build, and operate these tools. You will turn health signals and network telemetry into operator workflows and automation, proactive health and early warning features, NOC dashboards and runbook automation, alarm correlation and noise reduction, incident management and escalation tooling, and the post-event systems that feed every lesson back into better detection. You will work closely with the product manager, operators, and Call Leaders who use your tools every day, and you will own what you build from design through production. Export Control Requirement: Due to applicable export control laws and regulations, candidates must be a U.S. citizen or national, U.S. permanent resident (i.e., current Green Card holder), or lawfully admitted into the U.S. as a refugee or granted asylum. Key job responsibilities - Design, build, and operate scalable, highly available services and tools that power network operations and incident management for Amazon Leo. - Build proactive health capabilities, including anomaly and trend detection, early warning features, and proactive investigation workflows that help operators act before customers are affected. - Build alarm correlation and deduplication systems so responders see one problem instead of hundreds of alerts. - Build NOC dashboards and operator workflows that bring health, customer impact, affected components, and ongoing events into one view. - Build self-service tooling that lets service teams onboard and manage their own health signals, alarms, and runbooks. - Automate runbook steps, data collection, and repetitive operational tasks so operators spend their time on judgment, not mechanics. - Integrate with observability, telemetry, ticketing, paging, and communication systems across Amazon Leo, including the network observability platform. - Apply automation, machine learning, and generative AI to triage, event summarization, timeline drafting, and correlation where it measurably improves outcomes. - Design systems that stay available when the network they serve is degraded, since operators need these tools most during an outage. - Participate in the full software development lifecycle, including architecture, implementation, testing, deployment, operational readiness, and on-call support. - Mentor other engineers and contribute to a culture of high-quality, secure, and maintainable software. A day in the life You might start the day with feedback from the NOC on a dashboard you shipped last week and fix a workflow that slowed operators down during an overnight event. Midday, you could be designing a correlation service that groups alarms from many services into a single event, or building the escalation engine that pages the right leader when an event has been open too long. In the afternoon you might pair with the product manager on a self-service onboarding flow, review code, and prototype an AI-drafted event summary for Call Leaders. Your work shows up every time an issue is caught earlier, resolved faster, or never happens at all. About the team The Leo NOC and LIM Operations Tooling team builds the operational products that keep a global space and terrestrial telecom network healthy and its operations efficient. We sit next to the people who use our tools, the Network Operations Center and the Incident Management Team. We measure success by how much faster, quieter, and more automated operations become as the network scales toward and beyond general availability. - 3+ years of non-internship professional software development experience - 2+ years of non-internship design or architecture (design patterns, reliability and scaling) of new and existing systems experience - 1+ years of software development engineer or related occupational experience - 1+ years of designing and developing large-scale, multi-tiered, multi-threaded, embedded or distributed software applications, tools, systems, and services using: C#, C++, Java, or Perl experience - 1+ years of Object Oriented Design experience - Bachelor's degree or foreign equivalent in Computer Science, Engineering, Mathematics, or a related field - Experience programming with at least one software programming language - 3+ years of full software development life cycle, including coding standards, code reviews, source control management, build processes, testing, and operations experience - Bachelor's degree in computer science or equivalent Amazon is an equal opportunity employer and does not discriminate on the basis of protected veteran status, disability, or other legally protected status. Our inclusive culture empowers Amazonians to deliver the best results for our customers. If you have a disability and need a workplace accommodation or adjustment during the application and hiring process, including support for the interview or onboarding process, please visit https://amazon.jobs/content/en/how-we-hire/accommodations for more information. If the country/region you’re applying in isn’t listed, please contact your Recruiting Partner. The base salary range for this position is listed below. Your Amazon package will include sign-on payments and restricted stock units (RSUs). Final compensation will be determined based on factors including experience, qualifications, and location. Amazon also offers comprehensive benefits including health insurance (medical, dental, vision, prescription, Basic Life & AD&D insurance and option for Supplemental life plans, EAP, Mental Health Support, Medical Advice Line, Flexible Spending Accounts, Adoption and Surrogacy Reimbursement coverage), 401(k) matching, paid time off, and parental leave. Learn more about our benefits at https://amazon.jobs/en/benefits . USA, WA, Redmond - 143,700.00 - 194,400.00 USD annually",
+      "requirements": "- 3+ years of non-internship professional software development experience - 2+ years of non-internship design or architecture (design patterns, reliability and scaling) of new and existing systems experience - 1+ years of software development engineer or related occupational experience - 1+ years of designing and developing large-scale, multi-tiered, multi-threaded, embedded or distributed software applications, tools, systems, and services using: C#, C++, Java, or Perl experience - 1+ years of Object Oriented Design experience - Bachelor's degree or foreign equivalent in Computer Science, Engineering, Mathematics, or a related field - Experience programming with at least one software programming language",
+      "application_url": "https://www.amazon.jobs/en/jobs/10609629/software-development-engineer-amazon-leo-amazon-leo-networking-software",
+      "source_url": "https://www.amazon.jobs/en/jobs/10609629/software-development-engineer-amazon-leo-amazon-leo-networking-software",
+      "source_type": "json",
+      "date_posted": "2026-11-19",
+      "first_seen": "2026-11-20T01:55:35Z",
+      "last_seen": "2026-12-15T11:37:12Z",
+      "status": "closed",
+      "graduation_match": "unspecified",
+      "role_match_score": 80,
+      "sponsorship_classification": "ineligible",
+      "sponsorship_evidence": "Export Control Requirement: Due to applicable export control laws and regulations, candidates must be a U.S. citizen or national, U.",
+      "international_student_risk_flags": [
+        "must be a u.s. citizen",
+        "green card holder"
+      ],
+      "overall_score": 52,
+      "matched_keywords": [
+        "ai",
+        "automation",
+        "c#",
+        "machine learning",
+        "software development engineer"
+      ],
+      "excluded_keywords": [],
+      "score_explanation": "role 28/35 (title matched filter terms; skills: c#, ai, automation, machine learning) · graduation 8/20 (unspecified) · sponsorship 0/25 (ineligible) · location 10/10 (Redmond, Washington, USA) · recency 6/10 (posted 26d ago) · graduation note: no graduation year stated; assumed open to upcoming grads",
+      "disqualified": true,
+      "disqualify_reason": "sponsorship classification 'ineligible': Export Control Requirement: Due to applicable export control laws and regulations, candidates must be a U.S. citizen or national, U.",
+      "consecutive_missing": 3,
+      "announced": false
     },
     {
       "job_id": "amazon-10609666",
