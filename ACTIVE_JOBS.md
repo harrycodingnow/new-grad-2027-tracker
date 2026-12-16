@@ -1,6 +1,6 @@
 # Active Job Matches
 
-_Last updated: **2026-12-16 09:27 UTC** (2026-12-16 17:27 Asia/Taipei) — auto-generated, do not edit._
+_Last updated: **2026-12-16 13:42 UTC** (2026-12-16 21:42 Asia/Taipei) — auto-generated, do not edit._
 
 > ⚠️ **Disclaimer:** sponsorship classification is an automated screening aid based on posting text. It is **not legal advice** and **not a guarantee of eligibility**. Always verify work-authorization requirements with the employer before applying.
 
@@ -295,8 +295,8 @@ _Last updated: **2026-12-16 09:27 UTC** (2026-12-16 17:27 Asia/Taipei) — auto-
 
 - **Active jobs tracked:** 325
 - **Recommended (not disqualified):** 272
-- **Companies checked successfully:** 20
-- **Failed sources:** 11
+- **Companies checked successfully:** 19
+- **Failed sources:** 12
 - **Unresolved/disabled sources:** 18
 - Matches — excellent: 9, strong: 159, possible: 104, low priority: 0
 
@@ -304,6 +304,7 @@ _Last updated: **2026-12-16 09:27 UTC** (2026-12-16 17:27 Asia/Taipei) — auto-
 
 | Company | Status | Category | Detail |
 | --- | --- | --- | --- |
+| NVIDIA | failed | network_error | request failed after 3 attempts: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs (HTTP 429 for https://n… |
 | Uber | failed | network_error | HTTP 404 for https://www.uber.com/api/loadSearchJobsResults?localeCode=en |
 | Adobe | failed | network_error | request failed after 3 attempts: https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/external_experienced/jobs (HTTP 429 for https://adobe.w… |
 | Workday | failed | network_error | request failed after 3 attempts: https://workday.wd5.myworkdayjobs.com/wday/cxs/workday/Workday/jobs (HTTP 429 for https://workday.wd5.mywo… |

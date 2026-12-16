@@ -1,42 +1,5 @@
 {
-  "generated_at": "2026-12-16T09:27:22Z",
-  "count": 1,
-  "jobs": [
-    {
-      "job_id": "nvidia-JR2031336",
-      "source_job_id": "JR2031336",
-      "company": "NVIDIA",
-      "title": "Research Scientist, Autonomous Systems and Physical AI Research - PhD New College Grad 2027",
-      "location": "US, CA, Santa Clara",
-      "country": "United States",
-      "workplace_type": "",
-      "department": "",
-      "employment_type": "",
-      "description": "",
-      "requirements": "",
-      "application_url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Research-Scientist--Autonomous-Systems-and-Physical-AI-Research---PhD-New-College-Grad-2027_JR2031336-1",
-      "source_url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Research-Scientist--Autonomous-Systems-and-Physical-AI-Research---PhD-New-College-Grad-2027_JR2031336-1",
-      "source_type": "workday",
-      "date_posted": "2026-12-15",
-      "first_seen": "2026-12-16T09:27:19Z",
-      "last_seen": "2026-12-16T09:27:19Z",
-      "status": "active",
-      "graduation_match": "compatible_2027",
-      "role_match_score": 65,
-      "sponsorship_classification": "unclear",
-      "sponsorship_evidence": "",
-      "international_student_risk_flags": [],
-      "overall_score": 74,
-      "matched_keywords": [
-        "2027",
-        "ai"
-      ],
-      "excluded_keywords": [],
-      "score_explanation": "role 23/35 (title matched filter terms; skills: ai) · graduation 20/20 (compatible_2027) · sponsorship 11/25 (unclear) · location 10/10 (US, CA, Santa Clara) · recency 10/10 (posted 1d ago) · graduation note: posting targets 2027 grads — matches May 2027 graduation",
-      "disqualified": false,
-      "disqualify_reason": "",
-      "consecutive_missing": 0,
-      "announced": true
-    }
-  ]
+  "generated_at": "2026-12-16T13:42:39Z",
+  "count": 0,
+  "jobs": []
 }
