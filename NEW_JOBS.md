@@ -1,13 +1,11 @@
 # Newly Discovered Jobs
 
-_Found in the run at **2026-12-17 01:35 UTC** — auto-generated._
+_Found in the run at **2026-12-17 08:47 UTC** — auto-generated._
 
 > ⚠️ **Disclaimer:** sponsorship classification is an automated screening aid based on posting text. It is **not legal advice** and **not a guarantee of eligibility**. Always verify work-authorization requirements with the employer before applying.
 
 | Apply | Company | Title | Location | Sponsorship | Posted |
 | --- | --- | --- | --- | --- | --- |
-| [Apply](https://www.amazon.jobs/en/jobs/10631460/software-development-engineer-alexa-personal-agents) | Amazon | Software Development Engineer, Alexa Personal Agents | Seattle, Washington, USA | ⚪ unclear | 2026-12-17 |
-| [Apply](https://www.amazon.jobs/en/jobs/10631451/software-development-engineer-alexa-personal-agent) | Amazon | Software Development Engineer, Alexa Personal Agent | Irvine, California, USA | ⚪ unclear | 2026-12-17 |
-| [Apply](https://www.amazon.jobs/en/jobs/10631452/software-development-engineer-alexa-personal-agents) | Amazon | Software Development Engineer, Alexa Personal Agents | Irvine, California, USA | ⚪ unclear | 2026-12-17 |
-| [Apply](https://www.amazon.jobs/en/jobs/10631590/software-development-engineer-ads-ai-core-infra) | Amazon | Software Development Engineer, Ads AI Core Infra | New York, New York, USA | ⚪ unclear | 2026-12-17 |
-| [Apply](https://www.amazon.jobs/en/jobs/10631516/software-development-engineer-amazon-quick) | Amazon | Software Development Engineer, Amazon Quick | New York, New York, USA | ⚪ unclear | 2026-12-16 |
+| [Apply](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Research-Scientist_R173591) | Adobe | 2027 University Graduate - Research Scientist | San Jose | ⚪ unclear | 2026-12-16 |
+| [Apply](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Francisco/XMLNAME-2027-University-Graduate---Associate-Product-Designer_R173572) | Adobe | 2027 University Graduate - Associate Product Designer | San Francisco | ⚪ unclear | 2026-12-15 |
+| [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-WA-Seattle/Research-Scientist--Robotics-Research----PhD-New-College-Grad-2027_JR2031792) | NVIDIA | Research Scientist, Robotics Research -  PhD New College Grad 2027 | US, WA, Seattle | ⚪ unclear | 2026-12-16 |
