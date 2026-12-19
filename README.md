@@ -1,6 +1,6 @@
 # Active Job Matches
 
-_Last updated: **2026-12-19 08:14 UTC** (2026-12-19 16:14 Asia/Taipei) — auto-generated, do not edit._
+_Last updated: **2026-12-19 14:23 UTC** (2026-12-19 22:23 Asia/Taipei) — auto-generated, do not edit._
 
 > ⚠️ **Disclaimer:** sponsorship classification is an automated screening aid based on posting text. It is **not legal advice** and **not a guarantee of eligibility**. Always verify work-authorization requirements with the employer before applying.
 
@@ -11,7 +11,6 @@ _Last updated: **2026-12-19 08:14 UTC** (2026-12-19 16:14 Asia/Taipei) — auto-
 | [Apply](https://paypal.eightfold.ai/careers/job/274923791064) | PayPal | Machine Learning Engineer | San Jose, California, United States of America | 🟡 possibly supported | 2026-12-03 |
 | [Apply](https://www.amazon.jobs/en/jobs/10625889/software-development-engineer-robotics-manipulation-and-automation-2027) | Amazon | Software Development Engineer, Robotics Manipulation and Automation - 2027 | North Reading, Massachusetts, USA | ⚪ unclear | 2026-12-10 |
 | [Apply](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Research-Scientist_R173591) | Adobe | 2027 University Graduate - Research Scientist | San Jose | ⚪ unclear | 2026-12-17 |
-| [Apply](https://paypal.eightfold.ai/careers/job/274923558958) | PayPal | Software Engineer, Backend Python | New York City, New York, United States of America | 🟡 possibly supported | 2026-12-07 |
 
 ## ✅ Strong matches (65–79)
 
@@ -83,7 +82,6 @@ _Last updated: **2026-12-19 08:14 UTC** (2026-12-19 16:14 Asia/Taipei) — auto-
 | [Apply](https://www.amazon.jobs/en/jobs/10632516/software-development-engineer-amazon-quick) | Amazon | Software Development Engineer, Amazon Quick | Santa Clara, California, USA | ⚪ unclear | 2026-12-17 |
 | [Apply](https://www.amazon.jobs/en/jobs/10630963/software-development-engineer-knowledge-graphs-agi-information-and-multimodal-ai-experience) | Amazon | Software Development Engineer, Knowledge Graphs, AGI Information and Multimodal AI eXperience | Sunnyvale, California, USA | ⚪ unclear | 2026-12-16 |
 | [Apply](https://www.amazon.jobs/en/jobs/10631461/data-engineer-secure-third-party-tools) | Amazon | Data Engineer, Secure Third-Party Tools | Seattle, Washington, USA | ⚪ unclear | 2026-12-16 |
-| [Apply](https://www.amazon.jobs/en/jobs/10622252/software-development-engineer-aws-training-certification-lab-maker) | Amazon | Software Development Engineer, AWS Training & Certification, Lab Maker | Herndon, Virginia, USA | ⚪ unclear | 2026-12-07 |
 | [Apply](https://paypal.eightfold.ai/careers/job/274923558945) | PayPal | Software Engineer | San Jose, California, United States of America | ⚪ unclear | 2026-12-07 |
 | [Apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Business-Development-Associate--Early-Career-_JR340479-1) | Salesforce | Business Development Associate (Early Career) | California - San Francisco | 🟡 possibly supported | 2026-12-02 |
 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-TX-Austin/Verification-and-Validation-Engineer---New-College-Grad-2026_JR2030676) | NVIDIA | Verification and Validation Engineer - New College Grad 2026 | US, TX, Austin | ⚪ unclear | 2026-12-01 |
@@ -110,7 +108,6 @@ _Last updated: **2026-12-19 08:14 UTC** (2026-12-19 16:14 Asia/Taipei) — auto-
 | [Apply](https://www.amazon.jobs/en/jobs/10611635/software-development-engineer-data) | Amazon | Software Development Engineer - Data | Newark, New Jersey, USA | ⚪ unclear | 2026-11-23 |
 | [Apply](https://www.amazon.jobs/en/jobs/10633341/software-engineer-ai-ml-amazon-neuron-training) | Amazon | Software Engineer- AI/ML, Amazon Neuron Training | Seattle, Washington, USA | ⚪ unclear | 2026-12-18 |
 | [Apply](https://www.amazon.jobs/en/jobs/10633494/software-development-engineer-global-connectivity-infrastructure-development-devlabs) | Amazon | Software Development Engineer, Global Connectivity Infrastructure Development, DevLabs | Denver, Colorado, USA | ⚪ unclear | 2026-12-18 |
-| [Apply](https://www.amazon.jobs/en/jobs/10613807/software-development-engineer-soc-hal) | Amazon | Software Development Engineer, SoC HAL | Cupertino, California, USA | ⚪ unclear | 2026-12-17 |
 | [Apply](https://www.amazon.jobs/en/jobs/10632513/soc-systems-software-engineer-annapurna-labs-machine-learning-accelerators-aws) | Amazon | SoC Systems Software Engineer, Annapurna Labs Machine Learning Accelerators, AWS | Cupertino, California, USA | ⚪ unclear | 2026-12-17 |
 | [Apply](https://www.amazon.jobs/en/jobs/10626887/software-development-engineer-aws-elastic-disaster-recovery) | Amazon | Software Development Engineer, AWS Elastic Disaster Recovery | Santa Clara, California, USA | ⚪ unclear | 2026-12-16 |
 | [Apply](https://www.amazon.jobs/en/jobs/10630465/software-development-engineer-kiro) | Amazon | Software Development Engineer, Kiro | Seattle, Washington, USA | ⚪ unclear | 2026-12-16 |
@@ -122,9 +119,7 @@ _Last updated: **2026-12-19 08:14 UTC** (2026-12-19 16:14 Asia/Taipei) — auto-
 | [Apply](https://www.amazon.jobs/en/jobs/10626281/software-engineer-dynamodb-performance) | Amazon | Software Engineer, DynamoDB Performance | Seattle, Washington, USA | ⚪ unclear | 2026-12-10 |
 | [Apply](https://www.amazon.jobs/en/jobs/10626282/software-engineer-dynamodb-performance) | Amazon | Software Engineer, DynamoDB Performance | Seattle, Washington, USA | ⚪ unclear | 2026-12-10 |
 | [Apply](https://www.hudsonrivertrading.com/careers/job/?gh_jid=8474268) | Hudson River Trading | Site Reliability Engineer, Storage - Enterprise Technology | Chicago, Illinois, United States; New York, NY, United Stat… | ⚪ unclear | 2026-12-10 |
-| [Apply](https://www.amazon.jobs/en/jobs/10621279/software-engineer-i-ads) | Amazon | Software Engineer I, Ads | San Francisco, California, USA | ⚪ unclear | 2026-12-09 |
 | [Apply](https://careers.qualcomm.com/careers/job/446722445757) | Qualcomm | #Linux Device Driver Software Engineer | San Diego, California, United States of America | 🟡 possibly supported | 2026-12-08 |
-| [Apply](https://www.amazon.jobs/en/jobs/10620347/software-engineer-simulation-fauna) | Amazon | Software Engineer - Simulation, Fauna | New York, New York, USA | ⚪ unclear | 2026-12-03 |
 | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Research-Scientist--Fundamental-Generative-AI---New-College-Grad-2026_JR2012698) | NVIDIA | Research Scientist, Fundamental Generative AI - New College Grad 2026 | US, CA, Santa Clara | ⚪ unclear | 2026-11-25 |
 | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Research-Scientist--Electronic-Design-Automation---New-College-Grad-2026_JR2012979) | NVIDIA | Research Scientist, Electronic Design Automation - New College Grad 2026 | US, CA, Santa Clara | ⚪ unclear | 2026-11-25 |
 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Research-Scientist--Generative-AI-for-Physical-AI---PhD-New-College-Grad-2026_JR2016032) | NVIDIA | Research Scientist, Physical AI - Foundation Models - PhD New College Grad 2026 | US, CA, Santa Clara | ⚪ unclear | 2026-11-25 |
@@ -141,13 +136,11 @@ _Last updated: **2026-12-19 08:14 UTC** (2026-12-19 16:14 Asia/Taipei) — auto-
 | [Apply](https://www.hudsonrivertrading.com/careers/job/?gh_jid=8167807) | Hudson River Trading | Hardware Design Engineer - 2027 Grads | New York, NY, United States | ⚪ unclear | 2026-08-31 |
 | [Apply](https://www.hudsonrivertrading.com/careers/job/?gh_jid=8059845) | Hudson River Trading | Algorithm Developer (Quant Research & Trading) – 2027 PhDs | New York, NY, United States; Singapore | ⚪ unclear | 2026-07-13 |
 | [Apply](https://www.amazon.jobs/en/jobs/10624601/software-development-engineer) | Amazon | Software Development Engineer | Seattle, Washington, USA | ⚪ unclear | 2026-12-09 |
-| [Apply](https://www.amazon.jobs/en/jobs/10614480/software-development-engineer-amazon-quick) | Amazon | Software Development Engineer, Amazon Quick | Seattle, Washington, USA | ⚪ unclear | 2026-11-25 |
 | [Apply](https://www.optiver.com/join-us/jobs/8843445002/?gh_jid=8843445002) | Optiver | FutureFocus: Quants 2027 | Chicago, Illinois, United States | ⚪ unclear | 2026-11-20 |
 | [Apply](https://www.optiver.com/join-us/jobs/8843460002/?gh_jid=8843460002) | Optiver | FutureFocus: Tech 2027 | Chicago, Illinois, United States | ⚪ unclear | 2026-11-20 |
 | [Apply](https://www.amazon.jobs/en/jobs/10632154/robotics-data-engineer-frontier-ai-robotics-far) | Amazon | Robotics Data Engineer, Frontier AI & Robotics (FAR) | San Francisco, California, USA | ⚪ unclear | 2026-12-18 |
 | [Apply](https://www.amazon.jobs/en/jobs/10633721/software-development-engineer-measurement-ad-tech-and-data-science-mads) | Amazon | Software Development Engineer, Measurement, Ad Tech, and Data Science (MADS) | Austin, Texas, USA | ⚪ unclear | 2026-12-18 |
 | [Apply](https://www.amazon.jobs/en/jobs/10633790/software-development-engineer-clos-fabric-engineering) | Amazon | Software Development Engineer, CLOS Fabric Engineering | Santa Clara, California, USA | ⚪ unclear | 2026-12-18 |
-| [Apply](https://www.amazon.jobs/en/jobs/10629030/software-engineer-i-creator-monetization) | Amazon | Software Engineer I, Creator Monetization | San Francisco, California, USA | ⚪ unclear | 2026-12-17 |
 | [Apply](https://www.amazon.jobs/en/jobs/10632116/software-development-engineer-agentic-ai-velocity-labs) | Amazon | Software Development Engineer, Agentic AI, Velocity Labs | Seattle, Washington, USA | ⚪ unclear | 2026-12-17 |
 | [Apply](https://www.amazon.jobs/en/jobs/10632481/software-development-engineer-amazon-leo-trust-services-amazon-leo-trust-services) | Amazon | Software Development Engineer, Amazon Leo Trust Services, Amazon Leo Trust Services | Redmond, Washington, USA | ⚪ unclear | 2026-12-17 |
 | [Apply](https://www.amazon.jobs/en/jobs/10630479/software-development-engineer) | Amazon | Software Development Engineer | Sunnyvale, California, USA | ⚪ unclear | 2026-12-16 |
@@ -172,7 +165,6 @@ _Last updated: **2026-12-19 08:14 UTC** (2026-12-19 16:14 Asia/Taipei) — auto-
 | [Apply](https://www.hudsonrivertrading.com/careers/job/?gh_jid=8052122) | Hudson River Trading | Software Engineer (C++ or Python) – 2027 Grads | Austin, TX, United States; Chicago, Illinois, United States… | ⚪ unclear | 2026-07-13 |
 | [Apply](https://www.amazon.jobs/en/jobs/10624278/software-development-engineer) | Amazon | Software Development Engineer | New York, New York, USA | ⚪ unclear | 2026-12-09 |
 | [Apply](https://job-boards.greenhouse.io/drweng/jobs/8469580) | DRW | Platform Engineer | Chicago, London, New York City | ⚪ unclear | 2026-12-09 |
-| [Apply](https://www.amazon.jobs/en/jobs/10620626/software-development-engineer-aws-analytics-engineering) | Amazon | Software Development Engineer, AWS Analytics Engineering | Seattle, Washington, USA | ⚪ unclear | 2026-12-07 |
 | [Apply](https://www.amazon.jobs/en/jobs/10622229/software-development-engineer-fleet-telematics-and-traceability) | Amazon | Software Development Engineer, Fleet Telematics and Traceability | Bellevue, Washington, USA | ⚪ unclear | 2026-12-07 |
 | [Apply](https://job-boards.eu.greenhouse.io/imc/jobs/5058661101) | IMC | Data Engineer - Platform Architecture | Chicago, United States | ⚪ unclear | 2026-12-07 |
 | [Apply](https://www.amazon.jobs/en/jobs/10620733/software-development-engineer-trust-cx-ai-innovation-and-policies) | Amazon | Software Development Engineer, Trust CX AI Innovation and Policies | Bellevue, Washington, USA | ⚪ unclear | 2026-12-04 |
@@ -214,7 +206,6 @@ _Last updated: **2026-12-19 08:14 UTC** (2026-12-19 16:14 Asia/Taipei) — auto-
 | [Apply](https://www.amazon.jobs/en/jobs/10625105/software-development-engineer-aws-context) | Amazon | Software Development Engineer, AWS Context | Bellevue, Washington, USA | ⚪ unclear | 2026-12-09 |
 | [Apply](https://careers.qualcomm.com/careers/job/446721161408) | Qualcomm | Wireless Software Engineer | San Diego, California, United States of America | ⚪ unclear | 2026-12-09 |
 | [Apply](https://www.amazon.jobs/en/jobs/10623379/software-developer-live-events-live-events-engineering-team) | Amazon | Software Developer - Live Events, Live Events Engineering Team | Boulder, Colorado, USA | ⚪ unclear | 2026-12-08 |
-| [Apply](https://www.amazon.jobs/en/jobs/10622197/software-development-engineer-ads-agentic-targeting-experience-ads-demand-tech-products-targeting) | Amazon | Software Development Engineer, Ads Agentic Targeting Experience, Ads Demand Tech Products, Targeting | Seattle, Washington, USA | ⚪ unclear | 2026-12-07 |
 | [Apply](https://www.amazon.jobs/en/jobs/10612955/data-engineer-infra-finance-business-intelligence-transformations) | Amazon | Data Engineer, Infra-Finance Business intelligence & Transformations | Seattle, Washington, USA | ⚪ unclear | 2026-11-24 |
 | [Apply](https://job-boards.eu.greenhouse.io/imc/jobs/4960533101) | IMC | Software Engineer - AI Tooling | Chicago, United States | ⚪ unclear | 2026-11-06 |
 | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8829039002) | Databricks | Software Engineer, Infrastructure | Mountain View, California | ⚪ unclear | 2026-10-28 |
@@ -237,8 +228,6 @@ _Last updated: **2026-12-19 08:14 UTC** (2026-12-19 16:14 Asia/Taipei) — auto-
 | [Apply](https://www.amazon.jobs/en/jobs/10633911/software-development-engineer-amazonapi-infrastructure) | Amazon | Software Development Engineer, AmazonAPI Infrastructure | Seattle, Washington, USA | ⚪ unclear | 2026-12-19 |
 | [Apply](https://www.amazon.jobs/en/jobs/10633912/software-development-engineer-amazonapi-infrastructure) | Amazon | Software Development Engineer, AmazonAPI Infrastructure | Seattle, Washington, USA | ⚪ unclear | 2026-12-19 |
 | [Apply](https://www.amazon.jobs/en/jobs/10632440/embedded-software-development-engineer-hardware-compute-group-hardware-compute-group) | Amazon | Embedded Software Development Engineer, Hardware Compute Group, Hardware Compute Group | Sunnyvale, California, USA | ⚪ unclear | 2026-12-17 |
-| [Apply](https://careers.oracle.com/jobs/#en/sites/jobsearch/job/354525) | Oracle | Site Reliability Engineer | Nashville, TN, United States | ⚪ unclear | 2026-12-17 |
-| [Apply](https://www.amazon.jobs/en/jobs/10628861/software-development-engineer-account-management-ads-ai-core-infrastructure-aci) | Amazon | Software Development Engineer, Account Management, Ads AI Core Infrastructure (ACI) | New York, New York, USA | ⚪ unclear | 2026-12-15 |
 | [Apply](https://www.amazon.jobs/en/jobs/10627192/software-development-engineer-sponsored-tv-amazon-ads) | Amazon | Software Development Engineer, Sponsored TV @Amazon ads | Palo Alto, California, USA | ⚪ unclear | 2026-12-11 |
 | [Apply](https://www.amazon.jobs/en/jobs/10626522/software-development-engineer-measurement-ad-tech-and-data-science-mads) | Amazon | Software Development Engineer, Measurement, Ad Tech, and Data Science (MADS) | Austin, Texas, USA | ⚪ unclear | 2026-12-10 |
 | [Apply](https://www.amazon.jobs/en/jobs/10624803/software-development-engineer-amazon-msk) | Amazon | Software Development Engineer, Amazon MSK | Seattle, Washington, USA | ⚪ unclear | 2026-12-09 |
@@ -247,9 +236,6 @@ _Last updated: **2026-12-19 08:14 UTC** (2026-12-19 16:14 Asia/Taipei) — auto-
 | [Apply](https://careers.qualcomm.com/careers/job/446721051165) | Qualcomm | Software Engineer (San Diego, Boulder) | San Diego, California, United States of America | ⚪ unclear | 2026-12-07 |
 | [Apply](https://careers.qualcomm.com/careers/job/446721855908) | Qualcomm | Software Engineer (San Diego, Boulder) | San Diego, California, United States of America | ⚪ unclear | 2026-12-07 |
 | [Apply](https://morganstanley.eightfold.ai/careers/job/549798011139) | Morgan Stanley | Associate, Software Engineer | Alpharetta, Georgia, United States of America | ⚪ unclear | 2026-12-07 |
-| [Apply](https://www.amazon.jobs/en/jobs/10620682/software-development-engineer-leo-production-engineering-platfroms) | Amazon | Software Development Engineer, Leo Production Engineering Platfroms | Bellevue, Washington, USA | ⚪ unclear | 2026-12-06 |
-| [Apply](https://www.amazon.jobs/en/jobs/10620683/software-development-engineer-leo-manufacturing-software-systems) | Amazon | Software Development Engineer, Leo Manufacturing Software Systems | Bellevue, Washington, USA | ⚪ unclear | 2026-12-06 |
-| [Apply](https://www.amazon.jobs/en/jobs/10620685/software-development-engineer-leo-production-engineering-platfroms) | Amazon | Software Development Engineer, Leo Production Engineering Platfroms | Bellevue, Washington, USA | ⚪ unclear | 2026-12-06 |
 | [Apply](https://www.amazon.jobs/en/jobs/10606738/software-development-engineer-robot-data-platform-fauna) | Amazon | Software Development Engineer, Robot Data Platform , Fauna | New York, New York, USA | ⚪ unclear | 2026-11-18 |
 | [Apply](https://www.amazon.jobs/en/jobs/10595951/data-engineer-advertising-demand-enablement-product-ops-depo) | Amazon | Data Engineer, Advertising Demand Enablement & Product Ops (DEPO) | New York, New York, USA | ⚪ unclear | 2026-11-03 |
 | [Apply](https://stripe.com/jobs/search?gh_jid=8144196) | Stripe | AI Engineer | Chicago | ⚪ unclear | 2026-10-07 |
@@ -316,12 +302,12 @@ _Last updated: **2026-12-19 08:14 UTC** (2026-12-19 16:14 Asia/Taipei) — auto-
 
 ## Summary
 
-- **Active jobs tracked:** 349
-- **Recommended (not disqualified):** 295
+- **Active jobs tracked:** 335
+- **Recommended (not disqualified):** 281
 - **Companies checked successfully:** 19
 - **Failed sources:** 12
 - **Unresolved/disabled sources:** 18
-- Matches — excellent: 4, strong: 176, possible: 115, low priority: 0
+- Matches — excellent: 3, strong: 169, possible: 109, low priority: 0
 
 ## Source problems
 
@@ -334,11 +320,11 @@ _Last updated: **2026-12-19 08:14 UTC** (2026-12-19 16:14 Asia/Taipei) — auto-
 | Intel | failed | network_error | request failed after 3 attempts: https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/External/jobs (HTTP 429 for https://intel.wd1.myworkday… |
 | Broadcom | failed | network_error | request failed after 3 attempts: https://broadcom.wd1.myworkdayjobs.com/wday/cxs/broadcom/External_Career/jobs (HTTP 429 for https://broadc… |
 | Marvell | failed | network_error | request failed after 3 attempts: https://marvell.wd1.myworkdayjobs.com/wday/cxs/marvell/MarvellCareers/jobs (HTTP 429 for https://marvell.w… |
-| Micron | failed | parse_error | expected JSON from https://static.community.workday.com/maintenance-page.html, got: '<!DOCTYPE html> <html lang="en" dir="ltr"> <head>… |
-| Applied Materials | failed | parse_error | expected JSON from https://static.community.workday.com/maintenance-page.html, got: '<!DOCTYPE html> <html lang="en" dir="ltr"> <head>… |
-| KLA | failed | parse_error | expected JSON from https://static.community.workday.com/maintenance-page.html, got: '<!DOCTYPE html> <html lang="en" dir="ltr"> <head>… |
-| Cadence | failed | parse_error | expected JSON from https://static.community.workday.com/maintenance-page.html, got: '<!DOCTYPE html> <html lang="en" dir="ltr"> <head>… |
-| Mastercard | failed | parse_error | expected JSON from https://static.community.workday.com/maintenance-page.html, got: '<!DOCTYPE html> <html lang="en" dir="ltr"> <head>… |
+| Micron | failed | network_error | request failed after 3 attempts: https://micron.wd1.myworkdayjobs.com/wday/cxs/micron/External/jobs (HTTP 429 for https://micron.wd1.mywork… |
+| Applied Materials | failed | network_error | request failed after 3 attempts: https://amat.wd1.myworkdayjobs.com/wday/cxs/amat/External/jobs (HTTP 429 for https://amat.wd1.myworkdayjob… |
+| KLA | failed | network_error | request failed after 3 attempts: https://kla.wd1.myworkdayjobs.com/wday/cxs/kla/Search/jobs (HTTP 429 for https://kla.wd1.myworkdayjobs.com… |
+| Cadence | failed | network_error | request failed after 3 attempts: https://cadence.wd1.myworkdayjobs.com/wday/cxs/cadence/External_Careers/jobs (HTTP 429 for https://cadence… |
+| Mastercard | failed | network_error | request failed after 3 attempts: https://mastercard.wd1.myworkdayjobs.com/wday/cxs/mastercard/CorporateCareers/jobs (HTTP 429 for https://m… |
 | Google | skipped | unsupported | UNRESOLVED (2026-07-12): the former careers.google.com/api/v3/search API returns 404; current site has no public JSON API. Check manually. |
 | Meta | skipped | unsupported | UNRESOLVED: metacareers.com uses an authenticated GraphQL endpoint; no stable public JSON source. Check manually. |
 | Apple | skipped | unsupported | UNRESOLVED: jobs.apple.com search API requires per-session CSRF tokens; not collected responsibly without a browser session. Check manually. |
