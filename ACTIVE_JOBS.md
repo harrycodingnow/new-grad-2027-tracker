@@ -1,6 +1,6 @@
 # Active Job Matches
 
-_Last updated: **2026-12-21 18:07 UTC** (2026-12-22 02:07 Asia/Taipei) — auto-generated, do not edit._
+_Last updated: **2026-12-21 22:13 UTC** (2026-12-22 06:13 Asia/Taipei) — auto-generated, do not edit._
 
 > ⚠️ **Disclaimer:** sponsorship classification is an automated screening aid based on posting text. It is **not legal advice** and **not a guarantee of eligibility**. Always verify work-authorization requirements with the employer before applying.
 
@@ -204,7 +204,9 @@ _Last updated: **2026-12-21 18:07 UTC** (2026-12-22 02:07 Asia/Taipei) — auto-
 | [Apply](https://job-boards.eu.greenhouse.io/imc/jobs/4960533101) | IMC | Software Engineer - AI Tooling | Chicago, United States | ⚪ unclear | 2026-11-06 |
 | [Apply](https://job-boards.eu.greenhouse.io/imc/jobs/4796143101) | IMC | Software Engineer, Early Career | Chicago, United States | ⚪ unclear | 2026-09-30 |
 | [Apply](https://job-boards.eu.greenhouse.io/imc/jobs/4974924101) | IMC | 2027 US Chess Academy Interest Form | Chicago, United States | ⚪ unclear | 2026-09-11 |
+| [Apply](https://www.amazon.jobs/en/jobs/10630224/software-development-engineer-glacier) | Amazon | Software Development Engineer, Glacier | Seattle, Washington, USA | ⚪ unclear | 2026-12-21 |
 | [Apply](https://www.amazon.jobs/en/jobs/10634416/software-development-engineer-amazon-brand-stores) | Amazon | Software Development Engineer, Amazon Brand Stores | New York, New York, USA | ⚪ unclear | 2026-12-21 |
+| [Apply](https://www.amazon.jobs/en/jobs/10634672/software-development-engineer-amazon-msk-managed-streaming-for-kafka) | Amazon | Software Development Engineer - Amazon MSK, Managed Streaming for Kafka | Seattle, Washington, USA | ⚪ unclear | 2026-12-21 |
 | [Apply](https://www.amazon.jobs/en/jobs/10633914/software-development-engineer-amazonapi) | Amazon | Software Development Engineer, AmazonAPI | Seattle, Washington, USA | ⚪ unclear | 2026-12-19 |
 | [Apply](https://www.amazon.jobs/en/jobs/10633915/software-development-engineer-amazonapi) | Amazon | Software Development Engineer, AmazonAPI | Seattle, Washington, USA | ⚪ unclear | 2026-12-19 |
 | [Apply](https://www.amazon.jobs/en/jobs/10631489/software-development-engineer-amazon-knowledge-grap-weather-partner-integrations) | Amazon | Software Development Engineer, Amazon Knowledge Grap Weather & Partner Integrations | Sunnyvale, California, USA | ⚪ unclear | 2026-12-18 |
@@ -217,6 +219,7 @@ _Last updated: **2026-12-21 18:07 UTC** (2026-12-22 02:07 Asia/Taipei) — auto-
 | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8829039002) | Databricks | Software Engineer, Infrastructure | Mountain View, California | ⚪ unclear | 2026-10-28 |
 | [Apply](https://job-boards.eu.greenhouse.io/imc/jobs/4907368101) | IMC | Graduate Quantitative Researcher (BS/MS) | Chicago, United States | ⚪ unclear | 2026-07-01 |
 | [Apply](https://job-boards.eu.greenhouse.io/imc/jobs/4912325101) | IMC | Graduate Quantitative Researcher (PhD) | Chicago, United States | ⚪ unclear | 2026-07-01 |
+| [Apply](https://careers.oracle.com/jobs/#en/sites/jobsearch/job/345087) | Oracle | Consulting Software Developer - CCL - Oracle Health | United States | ⚪ unclear | 2026-12-21 |
 | [Apply](https://www.amazon.jobs/en/jobs/10633909/software-development-engineer-amazonapi-infrastructure) | Amazon | Software Development Engineer, AmazonAPI Infrastructure | Seattle, Washington, USA | ⚪ unclear | 2026-12-19 |
 | [Apply](https://www.amazon.jobs/en/jobs/10633910/software-development-engineer-amazonapi-infrastructure) | Amazon | Software Development Engineer, AmazonAPI Infrastructure | Seattle, Washington, USA | ⚪ unclear | 2026-12-19 |
 | [Apply](https://www.amazon.jobs/en/jobs/10633911/software-development-engineer-amazonapi-infrastructure) | Amazon | Software Development Engineer, AmazonAPI Infrastructure | Seattle, Washington, USA | ⚪ unclear | 2026-12-19 |
@@ -295,17 +298,18 @@ _Last updated: **2026-12-21 18:07 UTC** (2026-12-22 02:07 Asia/Taipei) — auto-
 
 ## Summary
 
-- **Active jobs tracked:** 325
-- **Recommended (not disqualified):** 274
-- **Companies checked successfully:** 21
-- **Failed sources:** 10
+- **Active jobs tracked:** 327
+- **Recommended (not disqualified):** 277
+- **Companies checked successfully:** 20
+- **Failed sources:** 11
 - **Unresolved/disabled sources:** 18
-- Matches — excellent: 4, strong: 162, possible: 108, low priority: 0
+- Matches — excellent: 4, strong: 162, possible: 111, low priority: 0
 
 ## Source problems
 
 | Company | Status | Category | Detail |
 | --- | --- | --- | --- |
+| NVIDIA | failed | network_error | request failed after 3 attempts: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs (HTTP 429 for https://n… |
 | Uber | failed | network_error | HTTP 404 for https://www.uber.com/api/loadSearchJobsResults?localeCode=en |
 | Adobe | failed | network_error | request failed after 3 attempts: https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/external_experienced/jobs (HTTP 429 for https://adobe.w… |
 | Workday | failed | network_error | request failed after 3 attempts: https://workday.wd5.myworkdayjobs.com/wday/cxs/workday/Workday/jobs (HTTP 429 for https://workday.wd5.mywo… |
