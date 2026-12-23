@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T09:03:48Z",
+  "generated_at": "2026-12-23T15:57:23Z",
   "count": 2317,
   "jobs": [
     {
@@ -65094,6 +65094,41 @@
       "announced": false
     },
     {
+      "job_id": "amazon-10633568",
+      "source_job_id": "10633568",
+      "company": "Amazon",
+      "title": "Embedded Software Engineer, Device OS",
+      "location": "Sunnyvale, California, USA",
+      "country": "United States",
+      "workplace_type": "",
+      "department": "Software Development",
+      "employment_type": "full-time",
+      "description": "Amazon Lab126 is an inventive research and development company that designs and engineers high-profile consumer electronics. Lab126 began in 2004 as a subsidiary of Amazon.com, Inc., originally creating the best-selling Kindle family of products. Since then, Lab126 has produced devices like Fire tablets, Fire TV, Amazon Echo, and Dash Button. The Device OS team is central to creating these innovative devices, providing the core OS, platform, features, and components. We are inventing the future of consumer electronics and are looking for a Software Development Engineer to help bring that vision to life — solving real-world challenges that transform our customers' experiences. The team builds scalable solutions that enable our partners to quickly and cost-effectively develop and launch new device experiences. If you love being hands-on designing and implementing high-quality platforms for consumer electronic devices while working alongside a world-class, highly accomplished team, we'd love to talk with you. Key job responsibilities Engage in the design and development of the device OS platform — kernel, HAL, system services, and board support components — collaborating with silicon vendors, hardware engineers, and internal product teams. Partner closely with Product Management and Program Management to detail and disambiguate platform requirements across SoC bring-up, development, and mass production milestones. Design, implement, and ship high-quality embedded Linux software for a wide range of Amazon consumer devices, from first silicon through launch. Drive design reviews and influence architecture decisions across adjacent teams. Own the quality of your own work — both code and design — and mentor junior engineers to raise the team's engineering bar through code reviews and design feedback. Diagnose and resolve complex issues across the stack — kernel, drivers, HAL, boot, memory, concurrency, and performance — in resource-constrained embedded environments. A day in the life On the Device OS team, you will build platform components from the ground up — kernel, HAL, system services, and board support — used by thousands of internal developers to ship experiences for millions of customers. You will partner with silicon vendors, hardware, kernel, and product teams to define what we are building and take it from first silicon through mass production. SDEs on this team are actively writing code, driving platform designs, debugging across the stack in resource-constrained environments, and mentoring others. As the Device OS org, you will work horizontally across many exciting new device types, from early SoC bring-up through launch. - 3+ years of non-internship professional software development experience - 2+ years of non-internship design or architecture (design patterns, reliability and scaling) of new and existing systems experience - Bachelor's degree or foreign equivalent in Computer Science, Engineering, Mathematics, or a related field - Experience programming with at least one software programming language - 3+ years of full software development life cycle, including coding standards, code reviews, source control management, build processes, testing, and operations experience - Experience in debugging, profiling, and implementing software engineering best practices in large-scale systems - Experience in embedded development in C/C++, or experience with general troubleshooting/debugging of hardware Amazon is an equal opportunity employer and does not discriminate on the basis of protected veteran status, disability, or other legally protected status. Los Angeles County applicants: Job duties for this position include: work safely and cooperatively with other employees, supervisors, and staff; adhere to standards of excellence despite stressful conditions; communicate effectively and respectfully with employees, supervisors, and staff to ensure exceptional customer service; and follow all federal, state, and local laws and Company policies. Criminal history may have a direct, adverse, and negative relationship with some of the material job duties of this position. These include the duties and responsibilities listed above, as well as the abilities to adhere to company policies, exercise sound judgment, effectively manage stress and work safely and respectfully with others, exhibit trustworthiness and professionalism, and safeguard business operations and the Company’s reputation. Pursuant to the Los Angeles County Fair Chance Ordinance, we will consider for employment qualified applicants with arrest and conviction records. Our inclusive culture empowers Amazonians to deliver the best results for our customers. If you have a disability and need a workplace accommodation or adjustment during the application and hiring process, including support for the interview or onboarding process, please visit https://amazon.jobs/content/en/how-we-hire/accommodations for more information. If the country/region you’re applying in isn’t listed, please contact your Recruiting Partner. The base salary range for this position is listed below. Your Amazon package will include sign-on payments and restricted stock units (RSUs). Final compensation will be determined based on factors including experience, qualifications, and location. Amazon also offers comprehensive benefits including health insurance (medical, dental, vision, prescription, Basic Life & AD&D insurance and option for Supplemental life plans, EAP, Mental Health Support, Medical Advice Line, Flexible Spending Accounts, Adoption and Surrogacy Reimbursement coverage), 401(k) matching, paid time off, and parental leave. Learn more about our benefits at https://amazon.jobs/en/benefits . USA, CA, Irvine - 143,700.00 - 194,400.00 USD annually USA, CA, Sunnyvale - 165,200.00 - 223,600.00 USD annually USA, WA, Bellevue - 143,700.00 - 194,400.00 USD annually",
+      "requirements": "- 3+ years of non-internship professional software development experience - 2+ years of non-internship design or architecture (design patterns, reliability and scaling) of new and existing systems experience - Bachelor's degree or foreign equivalent in Computer Science, Engineering, Mathematics, or a related field - Experience programming with at least one software programming language",
+      "application_url": "https://www.amazon.jobs/en/jobs/10633568/embedded-software-engineer-device-os",
+      "source_url": "https://www.amazon.jobs/en/jobs/10633568/embedded-software-engineer-device-os",
+      "source_type": "json",
+      "date_posted": "2026-12-18",
+      "first_seen": "2026-12-18T23:52:51Z",
+      "last_seen": "2026-12-22T20:33:33Z",
+      "status": "closed",
+      "graduation_match": "unspecified",
+      "role_match_score": 60,
+      "sponsorship_classification": "unclear",
+      "sponsorship_evidence": "",
+      "international_student_risk_flags": [],
+      "overall_score": 60,
+      "matched_keywords": [
+        "software engineer"
+      ],
+      "excluded_keywords": [],
+      "score_explanation": "role 21/35 (primary role match (Software Engineer)) · graduation 8/20 (unspecified) · sponsorship 11/25 (unclear) · location 10/10 (Sunnyvale, California, USA) · recency 10/10 (posted 4d ago) · graduation note: no graduation year stated; assumed open to upcoming grads",
+      "disqualified": false,
+      "disqualify_reason": "",
+      "consecutive_missing": 3,
+      "announced": false
+    },
+    {
       "job_id": "amazon-10633790",
       "source_job_id": "10633790",
       "company": "Amazon",
@@ -69736,44 +69771,6 @@
       "disqualify_reason": "",
       "consecutive_missing": 3,
       "announced": true
-    },
-    {
-      "job_id": "marvell-2601165",
-      "source_job_id": "2601165",
-      "company": "Marvell",
-      "title": "Accelerated Computing Solutions Analyst - Early Career",
-      "location": "Santa Clara, CA",
-      "country": "United States of America",
-      "workplace_type": "",
-      "department": "",
-      "employment_type": "Full time",
-      "description": "About Marvell Marvell’s semiconductor solutions are the essential building blocks of the data infrastructure that connects our world. Across enterprise, cloud and AI, and carrier architectures, our innovative technology is enabling new possibilities. At Marvell, you can affect the arc of individual lives, lift the trajectory of entire industries, and fuel the transformative potential of tomorrow. For those looking to make their mark on purposeful and enduring innovation, above and beyond fleeting trends, Marvell is a place to thrive, learn, and lead. Your Team, Your Impact The Technology and Solutions Architecture team is innovating at the intersection of hardware and software— Building co-optimized solutions for the most demanding AI data center challenges, reimagining the data- movement / storage / transformation / processing pipelines with purpose-built Marvell accelerators to advance next-generation AI infrastructure, and shaping open standards.. We are seeking an innovative AI Solutions Analyst to research, explore, and build co-optimized fabric-attached, shared, disaggregated, and multi-tier memory and storage solution architectures designed to meet the rapidly scaling memory and storage demands of XPU for increasingly data-centric workloads. You will work closely with architects, technologists, and product teams to influence research and development in cutting-edge forward-looking technologies in the disaggregated memory, storage, networking, and security domains. What You Can Expect Develop Next-Gen Solutions: Partner with hardware and software architects, technologists, and IC engineering teams to develop scalable, high-performance, cutting-edge AI/ML infrastructure. Foster Innovation: Spearhead advancements in accelerating AI/ML applications in heterogenous and disaggregated compute architectures, networking, storage, and security domains, focusing on emerging technologies such as CXL, UAL, UEC, low-latency transport protocols, and Post-Quantum Cryptography. Architect and Execute: Lead system architectural design and implement proof-of-concept solutions for diverse workloads, optimizing execution across distributed, heterogeneous memory, compute, and storage environments. Present innovative ideas and substantiated proof-points to senior management and CTOs. Represent in Standards Bodies: Advocate Marvell’s leadership in industry standards bodies and working groups, shaping new standards and emerging technologies aligned with Marvell's strategic interests. Analyze Performance: Conduct advanced characterization and performance analysis of complex workloads, monitoring critical metrics such as response time, latency, and resource utilization. Build Simulation Environments: Create and refine simulation environments for large-scale setups and configurations, especially in the AI/ML domain. Document and Visualize Insights: Develop comprehensive documentation and data visualizations to support analysis and insights, leveraging tools like Python and related libraries. Stay at the Forefront: Keep abreast of the latest developments in generative AI and hardware data analysis, and propose innovative approaches to enhance device tuning and interoperability performance. What We're Looking For PhD or Master's degree in computer science and engineering, electrical engineering, or related field HW/SW co-design experience with proven expertise with GPUs, DPUs, FPGAs, or custom hardware accelerators Processor micro-architectures (preferably ARM), scalar and vector processing pipelines, techniques to optimize memory bound applications Deep understanding of memory or storage subsystems, disaggregated memory for accelerators, cluster level shared memory approaches, NVMeoF Familiarity with coherent / non-coherent interconnects, like CXL, UAL, NVLink, and multi-GPU / multi-node communication mechanisms and optimization techniques like SHARP and NCCL Proficiency in performance benchmarking of AI data processing workloads, system profiling and analyzing end-to-end flows Experience with simulators & modeling, GPU/CPU cooperative accelerated computing optimizing / accelerating data-centric AI workloads Expected Base Pay Range (USD) 94,160 - 141,000, $ per annum The successful candidate’s starting base pay will be determined based on job-related skills, experience, qualifications, work location and market conditions. The expected base pay range for this role may be modified based on market conditions. Additional Compensation and Benefit Elements Marvell is committed to providing exceptional, comprehensive benefits that support our employees at every stage - from internship to retirement and through life’s most important moments. Our offerings are built around four key pillars: financial well-being, family support, mental and physical health, and recognition. Highlights include an employee stock purchase plan with a 2-year look back, family support programs to help balance work and home life, robust mental health resources to prioritize emotional well-being, and a recognition and service awards to celebrate contributions and milestones. We look forward to sharing more with you during the interview process. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, national origin, sexual orientation, gender identity, disability or protected veteran status. Any applicant who requires a reasonable accommodation during the selection process should contact Marvell HR Helpdesk at TAOps@marvell.com . Interview Integrity To support fair and authentic hiring practices, candidates are not permitted to use AI tools (such as transcription apps, real-time answer generators like ChatGPT or Copilot, or automated note-taking bots) during interviews. These tools must not be used to record, assist with, or enhance responses in any way. Our interviews are designed to evaluate your individual experience, thought process, and communication skills in real time. Use of AI tools without prior instruction from the interviewer will result in disqualification from the hiring process. This position may require access to technology and/or software subject to U.S. export control laws and regulations, including the Export Administration Regulations (EAR). As such, applicants must be eligible to access export-controlled information as defined under applicable law. Marvell may be required to obtain export licensing approval from the U.S. Department of Commerce and/or the U.S. Department of State. Except for U.S. citizens, lawful permanent residents, or protected individuals as defined by 8 U.S.C. 1324b(a)(3), all applicants may be subject to an export license review process prior to employment. #LI-SC1",
-      "requirements": "",
-      "application_url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/Accelerated-Computing-Solutions-Analyst---Early-Career_2601165-1",
-      "source_url": "https://marvell.wd1.myworkdayjobs.com/en-US/MarvellCareers/job/Santa-Clara-CA/Accelerated-Computing-Solutions-Analyst---Early-Career_2601165-1",
-      "source_type": "workday",
-      "date_posted": "2026-07-22",
-      "first_seen": "2026-07-12T09:09:27Z",
-      "last_seen": "2026-08-17T14:54:18Z",
-      "status": "closed",
-      "graduation_match": "unspecified",
-      "role_match_score": 75,
-      "sponsorship_classification": "unclear",
-      "sponsorship_evidence": "",
-      "international_student_risk_flags": [],
-      "overall_score": 65,
-      "matched_keywords": [
-        "ai",
-        "cloud",
-        "early career",
-        "python"
-      ],
-      "excluded_keywords": [],
-      "score_explanation": "role 26/35 (title matched filter terms; skills: python, cloud, ai) · graduation 12/20 (unspecified) · sponsorship 11/25 (unclear) · location 10/10 (Santa Clara, CA) · recency 6/10 (posted 26d ago) · graduation note: no graduation year stated; assumed open to upcoming grads",
-      "disqualified": false,
-      "disqualify_reason": "",
-      "consecutive_missing": 3,
-      "announced": false
     },
     {
       "job_id": "marvell-2601228",

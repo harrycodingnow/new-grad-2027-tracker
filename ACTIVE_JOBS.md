@@ -1,6 +1,6 @@
 # Active Job Matches
 
-_Last updated: **2026-12-23 09:03 UTC** (2026-12-23 17:03 Asia/Taipei) — auto-generated, do not edit._
+_Last updated: **2026-12-23 15:57 UTC** (2026-12-23 23:57 Asia/Taipei) — auto-generated, do not edit._
 
 > ⚠️ **Disclaimer:** sponsorship classification is an automated screening aid based on posting text. It is **not legal advice** and **not a guarantee of eligibility**. Always verify work-authorization requirements with the employer before applying.
 
@@ -37,6 +37,7 @@ _Last updated: **2026-12-23 09:03 UTC** (2026-12-23 17:03 Asia/Taipei) — auto-
 | [Apply](https://www.amazon.jobs/en/jobs/10632749/data-engineer-wwasft-fire-analytics) | Amazon | Data Engineer, WWASFT - FIRE Analytics | Jersey City, New Jersey, USA | ⚪ unclear | 2026-12-19 |
 | [Apply](https://www.amazon.jobs/en/jobs/10631604/software-development-engineer) | Amazon | Software Development Engineer | New York, New York, USA | ⚪ unclear | 2026-12-17 |
 | [Apply](https://www.amazon.jobs/en/jobs/10631606/software-development-engineer) | Amazon | Software Development Engineer | New York, New York, USA | ⚪ unclear | 2026-12-17 |
+| [Apply](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---ID1/AI-Engineer_JR108949) | Micron | New College Grad - AI Engineer | Boise, ID - ID1 | ⚪ unclear | 2026-12-17 |
 | [Apply](https://www.amazon.jobs/en/jobs/10630957/software-development-engineer-information-grounding-services) | Amazon | Software Development Engineer,  Information Grounding Services | Santa Barbara, California, USA | ⚪ unclear | 2026-12-16 |
 | [Apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/New-York---New-York/Software-Engineer-SMTS_JR365753) | Salesforce | Software Engineer SMTS | New York - New York | ⚪ unclear | 2026-12-16 |
 | [Apply](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/New-College-Grad---Software-Engineer_JR109692) | Micron | New College Grad - Software Engineer | Boise, ID - Main Site | ⚪ unclear | 2026-11-18 |
@@ -189,6 +190,7 @@ _Last updated: **2026-12-23 09:03 UTC** (2026-12-23 17:03 Asia/Taipei) — auto-
 
 | Apply | Company | Title | Location | Sponsorship | Posted |
 | --- | --- | --- | --- | --- | --- |
+| [Apply](https://marvell.wd1.myworkdayjobs.com/en-US/MarvellCareers/job/Santa-Clara-CA/Accelerated-Computing-Solutions-Analyst---Early-Career_2601165-1) | Marvell | Accelerated Computing Solutions Analyst - Early Career | Santa Clara, CA | ⚪ unclear | 2026-12-22 |
 | [Apply](https://www.amazon.jobs/en/jobs/10633686/jr-software-development-engineer-detroit-mi-jr-developer-program) | Amazon | Jr. Software Development Engineer - Detroit, MI, Jr. Developer Program | Detroit, Michigan, USA | ⚪ unclear | 2026-12-18 |
 | [Apply](https://www.amazon.jobs/en/jobs/10633691/jr-software-development-engineer-portland-or-jr-developer-program) | Amazon | Jr. Software Development Engineer - Portland, OR, Jr. Developer Program | Portland, Oregon, USA | ⚪ unclear | 2026-12-18 |
 | [Apply](https://www.amazon.jobs/en/jobs/10633694/jr-software-development-engineer-san-diego-ca-jr-developer-program) | Amazon | Jr. Software Development Engineer - San Diego, CA, Jr. Developer Program | San Diego, California, USA | ⚪ unclear | 2026-12-18 |
@@ -249,7 +251,6 @@ _Last updated: **2026-12-23 09:03 UTC** (2026-12-23 17:03 Asia/Taipei) — auto-
 | [Apply](https://www.janestreet.com/join-jane-street/position/8229056002/) | Jane Street | Campus Recruiter, Machine Learning and Quantitative Research | NYC | ⚪ unclear | — |
 | [Apply](https://careers.oracle.com/jobs/#en/sites/jobsearch/job/355173) | Oracle | Software Developer 3 | Austin, TX, United States | ⚪ unclear | 2026-12-22 |
 | [Apply](https://paypal.eightfold.ai/careers/job/274924214078) | PayPal | Data Scientist | Chicago, Illinois, United States of America | ⚪ unclear | 2026-12-22 |
-| [Apply](https://www.amazon.jobs/en/jobs/10633568/embedded-software-engineer-device-os) | Amazon | Embedded Software Engineer, Device OS | Sunnyvale, California, USA | ⚪ unclear | 2026-12-18 |
 | [Apply](https://paypal.eightfold.ai/careers/job/274923957943) | PayPal | Data Scientist | Chicago, Illinois, United States of America | ⚪ unclear | 2026-12-14 |
 | [Apply](https://www.amazon.jobs/en/jobs/10622807/software-development-engineer-leo-manufacturing-software-systems) | Amazon | Software Development Engineer, Leo Manufacturing Software Systems | Bellevue, Washington, USA | ⚪ unclear | 2026-12-08 |
 | [Apply](https://www.amazon.jobs/en/jobs/10621285/software-development-engineer-flex-offer-journey) | Amazon | Software Development Engineer, Flex Offer Journey | Austin, Texas, USA | ⚪ unclear | 2026-12-04 |
@@ -301,23 +302,22 @@ _Last updated: **2026-12-23 09:03 UTC** (2026-12-23 17:03 Asia/Taipei) — auto-
 
 ## Summary
 
-- **Active jobs tracked:** 329
-- **Recommended (not disqualified):** 280
-- **Companies checked successfully:** 21
-- **Failed sources:** 10
+- **Active jobs tracked:** 331
+- **Recommended (not disqualified):** 281
+- **Companies checked successfully:** 22
+- **Failed sources:** 9
 - **Unresolved/disabled sources:** 18
-- Matches — excellent: 6, strong: 165, possible: 109, low priority: 0
+- Matches — excellent: 6, strong: 166, possible: 109, low priority: 0
 
 ## Source problems
 
 | Company | Status | Category | Detail |
 | --- | --- | --- | --- |
+| NVIDIA | failed | network_error | request failed after 3 attempts: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs (HTTP 429 for https://n… |
 | Uber | failed | network_error | HTTP 404 for https://www.uber.com/api/loadSearchJobsResults?localeCode=en |
 | Adobe | failed | network_error | request failed after 3 attempts: https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/external_experienced/jobs (HTTP 429 for https://adobe.w… |
+| Workday | failed | network_error | request failed after 3 attempts: https://workday.wd5.myworkdayjobs.com/wday/cxs/workday/Workday/jobs (HTTP 429 for https://workday.wd5.mywo… |
 | Intel | failed | network_error | request failed after 3 attempts: https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/External/jobs (HTTP 429 for https://intel.wd1.myworkday… |
-| Broadcom | failed | network_error | request failed after 3 attempts: https://broadcom.wd1.myworkdayjobs.com/wday/cxs/broadcom/External_Career/jobs (HTTP 429 for https://broadc… |
-| Marvell | failed | network_error | request failed after 3 attempts: https://marvell.wd1.myworkdayjobs.com/wday/cxs/marvell/MarvellCareers/jobs (HTTP 429 for https://marvell.w… |
-| Micron | failed | network_error | request failed after 3 attempts: https://micron.wd1.myworkdayjobs.com/wday/cxs/micron/External/jobs (HTTP 429 for https://micron.wd1.mywork… |
 | Applied Materials | failed | network_error | request failed after 3 attempts: https://amat.wd1.myworkdayjobs.com/wday/cxs/amat/External/jobs (HTTP 429 for https://amat.wd1.myworkdayjob… |
 | KLA | failed | network_error | request failed after 3 attempts: https://kla.wd1.myworkdayjobs.com/wday/cxs/kla/Search/jobs (HTTP 429 for https://kla.wd1.myworkdayjobs.com… |
 | Cadence | failed | network_error | request failed after 3 attempts: https://cadence.wd1.myworkdayjobs.com/wday/cxs/cadence/External_Careers/jobs (HTTP 429 for https://cadence… |
