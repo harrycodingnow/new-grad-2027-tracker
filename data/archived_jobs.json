@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-24T15:51:40Z",
-  "count": 2326,
+  "generated_at": "2026-12-24T20:07:09Z",
+  "count": 2327,
   "jobs": [
     {
       "job_id": "adobe-R160133",
@@ -65359,6 +65359,42 @@
       "disqualify_reason": "",
       "consecutive_missing": 3,
       "announced": true
+    },
+    {
+      "job_id": "amazon-10633911",
+      "source_job_id": "10633911",
+      "company": "Amazon",
+      "title": "Software Development Engineer, AmazonAPI Infrastructure",
+      "location": "Seattle, Washington, USA",
+      "country": "United States",
+      "workplace_type": "",
+      "department": "Software Development",
+      "employment_type": "full-time",
+      "description": "Do you like building systems that process hundreds of billions of requests a day in a scalable, consistent way while delighting customers? Do you have a passion for making developers more productive? Then join AmazonAPI. AmazonAPI accelerates the Amazon.com shopping experience by making core shopping data accessible through a single, consistent REST endpoint. We own libraries that abstract away the low-level HTTP semantics, a caching layer to lower latency for our end customers, and a platform that retrieves data from 200+ integrated backend services, transforms it, and returns the data to 2,000+ client teams. We integrate with trusted backend services to ensure all customers see the same data, regardless of how they shop. We work with data owners across Amazon to standardize shopping data, allowing developers to build new shopping experiences without worrying about gathering data from multiple sources. You will work on the core platform to enhance the resilience, efficiency, availability, and performance of the platform that thousands of teams depend on to access shopping data at massive scale, serving billions of requests every day and sustaining sell events such as Prime Day and Black Friday Cyber Monday. You will partner with senior leaders across Amazon to solve multi-dimensional problems and drive a consistent platform experience across the AmazonAPI product suite. You will also be an advocate for partner teams as they integrate with and use our platform, and contribute to the design and development of the end-to-end developer experience to speed up partner onboarding. Key job responsibilities - Be a key contributor to our team strategy and roadmap. - Be responsible for developing a deep understanding of the needs and challenges facing the diverse set of data owners who build on the Amazon.com website today. - Work cross-functionally with many other engineering teams, and partner developers to design and implement solutions that delight our customers. About the team AmazonAPI's mission is to be the definitive data plane for the Amazon.com website. Our goal is to be the one stop shop for any team's store data needs at Amazon. This means we provide APIs for all different types of data such as product data, customer data, deals data, etc.. Our service's traffic has doubled every year and it processes millions of transactions every second. We work on problems like building strongly typed client libraries, improving the developer experience, networking, caching, data security and how to run our platform efficiently and effectively. - 3+ years of non-internship professional software development experience - 2+ years of non-internship design or architecture (design patterns, reliability and scaling) of new and existing systems experience - Bachelor's degree or foreign equivalent in Computer Science, Engineering, Mathematics, or a related field - Experience programming with at least one software programming language - 3+ years of full software development life cycle, including coding standards, code reviews, source control management, build processes, testing, and operations experience - Bachelor's degree in computer science or equivalent Amazon is an equal opportunity employer and does not discriminate on the basis of protected veteran status, disability, or other legally protected status. Our inclusive culture empowers Amazonians to deliver the best results for our customers. If you have a disability and need a workplace accommodation or adjustment during the application and hiring process, including support for the interview or onboarding process, please visit https://amazon.jobs/content/en/how-we-hire/accommodations for more information. If the country/region you’re applying in isn’t listed, please contact your Recruiting Partner. The base salary range for this position is listed below. Your Amazon package will include sign-on payments and restricted stock units (RSUs). Final compensation will be determined based on factors including experience, qualifications, and location. Amazon also offers comprehensive benefits including health insurance (medical, dental, vision, prescription, Basic Life & AD&D insurance and option for Supplemental life plans, EAP, Mental Health Support, Medical Advice Line, Flexible Spending Accounts, Adoption and Surrogacy Reimbursement coverage), 401(k) matching, paid time off, and parental leave. Learn more about our benefits at https://amazon.jobs/en/benefits . USA, WA, Seattle - 143,700.00 - 194,400.00 USD annually",
+      "requirements": "- 3+ years of non-internship professional software development experience - 2+ years of non-internship design or architecture (design patterns, reliability and scaling) of new and existing systems experience - Bachelor's degree or foreign equivalent in Computer Science, Engineering, Mathematics, or a related field - Experience programming with at least one software programming language",
+      "application_url": "https://www.amazon.jobs/en/jobs/10633911/software-development-engineer-amazonapi-infrastructure",
+      "source_url": "https://www.amazon.jobs/en/jobs/10633911/software-development-engineer-amazonapi-infrastructure",
+      "source_type": "json",
+      "date_posted": "2026-12-19",
+      "first_seen": "2026-12-19T08:14:34Z",
+      "last_seen": "2026-12-24T00:38:59Z",
+      "status": "closed",
+      "graduation_match": "unspecified",
+      "role_match_score": 65,
+      "sponsorship_classification": "unclear",
+      "sponsorship_evidence": "",
+      "international_student_risk_flags": [],
+      "overall_score": 62,
+      "matched_keywords": [
+        "backend",
+        "software development engineer"
+      ],
+      "excluded_keywords": [],
+      "score_explanation": "role 23/35 (title matched filter terms; skills: backend) · graduation 8/20 (unspecified) · sponsorship 11/25 (unclear) · location 10/10 (Seattle, Washington, USA) · recency 10/10 (posted 5d ago) · graduation note: no graduation year stated; assumed open to upcoming grads",
+      "disqualified": false,
+      "disqualify_reason": "",
+      "consecutive_missing": 3,
+      "announced": false
     },
     {
       "job_id": "applied-materials-R2519923",
