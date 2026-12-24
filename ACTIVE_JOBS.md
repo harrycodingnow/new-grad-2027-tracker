@@ -1,6 +1,6 @@
 # Active Job Matches
 
-_Last updated: **2026-12-24 09:06 UTC** (2026-12-24 17:06 Asia/Taipei) — auto-generated, do not edit._
+_Last updated: **2026-12-24 15:51 UTC** (2026-12-24 23:51 Asia/Taipei) — auto-generated, do not edit._
 
 > ⚠️ **Disclaimer:** sponsorship classification is an automated screening aid based on posting text. It is **not legal advice** and **not a guarantee of eligibility**. Always verify work-authorization requirements with the employer before applying.
 
@@ -61,7 +61,6 @@ _Last updated: **2026-12-24 09:06 UTC** (2026-12-24 17:06 Asia/Taipei) — auto-
 | [Apply](https://www.optiver.com/join-us/jobs/8451764002/?gh_jid=8451764002) | Optiver | Graduate Quantitative Researcher, PhD (2027 Start) | New York, New York | 🟡 possibly supported | 2026-09-23 |
 | [Apply](https://www.optiver.com/join-us/jobs/8451762002/?gh_jid=8451762002) | Optiver | Graduate Quantitative Researcher, PhD (2027 Start) | Chicago, Illinois, United States | 🟡 possibly supported | 2026-07-01 |
 | [Apply](https://www.optiver.com/join-us/jobs/8451763002/?gh_jid=8451763002) | Optiver | Graduate Quantitative Researcher, PhD (2027 Start) | Austin, Texas, United States | 🟡 possibly supported | 2026-07-01 |
-| [Apply](https://www.amazon.jobs/en/jobs/10632907/software-development-engineer-ec2-instance-networking) | Amazon | Software Development Engineer, EC2 Instance Networking | Seattle, Washington, USA | ⚪ unclear | 2026-12-21 |
 | [Apply](https://www.amazon.jobs/en/jobs/10631451/software-development-engineer-alexa-personal-agent) | Amazon | Software Development Engineer, Alexa Personal Agent | Irvine, California, USA | ⚪ unclear | 2026-12-17 |
 | [Apply](https://www.amazon.jobs/en/jobs/10631452/software-development-engineer-alexa-personal-agents) | Amazon | Software Development Engineer, Alexa Personal Agents | Irvine, California, USA | ⚪ unclear | 2026-12-17 |
 | [Apply](https://www.amazon.jobs/en/jobs/10631460/software-development-engineer-alexa-personal-agents) | Amazon | Software Development Engineer, Alexa Personal Agents | Seattle, Washington, USA | ⚪ unclear | 2026-12-17 |
@@ -176,7 +175,6 @@ _Last updated: **2026-12-24 09:06 UTC** (2026-12-24 17:06 Asia/Taipei) — auto-
 | [Apply](https://job-boards.greenhouse.io/drweng/jobs/8469580) | DRW | Platform Engineer | Chicago, London, New York City | ⚪ unclear | 2026-12-09 |
 | [Apply](https://www.amazon.jobs/en/jobs/10622229/software-development-engineer-fleet-telematics-and-traceability) | Amazon | Software Development Engineer, Fleet Telematics and Traceability | Bellevue, Washington, USA | ⚪ unclear | 2026-12-07 |
 | [Apply](https://job-boards.eu.greenhouse.io/imc/jobs/5058661101) | IMC | Data Engineer - Platform Architecture | Chicago, United States | ⚪ unclear | 2026-12-07 |
-| [Apply](https://www.amazon.jobs/en/jobs/10620651/software-development-engineer-measurement-ad-tech-and-data-science-mads) | Amazon | Software Development Engineer, Measurement, Ad Tech, and Data Science (MADS) | Austin, Texas, USA | ⚪ unclear | 2026-12-04 |
 
 ## 🤔 Possible matches (50–64)
 
@@ -242,9 +240,8 @@ _Last updated: **2026-12-24 09:06 UTC** (2026-12-24 17:06 Asia/Taipei) — auto-
 | [Apply](https://www.amazon.jobs/en/jobs/10621039/embedded-software-engineer-amazon-leo-government-alg-software) | Amazon | Embedded Software Engineer, Amazon Leo Government, ALG Software | Redmond, Washington, USA | ⚪ unclear | 2026-12-04 |
 | [Apply](https://www.amazon.jobs/en/jobs/10595951/data-engineer-advertising-demand-enablement-product-ops-depo) | Amazon | Data Engineer, Advertising Demand Enablement & Product Ops (DEPO) | New York, New York, USA | ⚪ unclear | 2026-11-03 |
 | [Apply](https://job-boards.eu.greenhouse.io/imc/jobs/4945646101) | IMC | Data Engineer - Infrastructure | Chicago, United States | ⚪ unclear | 2026-08-05 |
-| [Apply](https://careers.oracle.com/jobs/#en/sites/jobsearch/job/355374) | Oracle | Software Developer 3 | Kansas City, MO, United States | ⚪ unclear | 2026-12-23 |
+| [Apply](https://careers.oracle.com/jobs/#en/sites/jobsearch/job/355411) | Oracle | Software Developer 2 | Austin, TX, United States | ⚪ unclear | 2026-12-24 |
 | [Apply](https://paypal.eightfold.ai/careers/job/274924214078) | PayPal | Data Scientist | Chicago, Illinois, United States of America | ⚪ unclear | 2026-12-22 |
-| [Apply](https://www.amazon.jobs/en/jobs/10633568/embedded-software-engineer-device-os) | Amazon | Embedded Software Engineer, Device OS | Sunnyvale, California, USA | ⚪ unclear | 2026-12-18 |
 | [Apply](https://www.amazon.jobs/en/jobs/10622807/software-development-engineer-leo-manufacturing-software-systems) | Amazon | Software Development Engineer, Leo Manufacturing Software Systems | Bellevue, Washington, USA | ⚪ unclear | 2026-12-08 |
 | [Apply](https://www.amazon.jobs/en/jobs/10621285/software-development-engineer-flex-offer-journey) | Amazon | Software Development Engineer, Flex Offer Journey | Austin, Texas, USA | ⚪ unclear | 2026-12-04 |
 | [Apply](https://www.amazon.jobs/en/jobs/10610625/data-engineer-central-infraops-analytics-team) | Amazon | Data Engineer, Central InfraOps Analytics Team | Herndon, Virginia, USA | ⚪ unclear | 2026-11-20 |
@@ -297,12 +294,12 @@ _Last updated: **2026-12-24 09:06 UTC** (2026-12-24 17:06 Asia/Taipei) — auto-
 
 ## Summary
 
-- **Active jobs tracked:** 332
-- **Recommended (not disqualified):** 276
+- **Active jobs tracked:** 329
+- **Recommended (not disqualified):** 273
 - **Companies checked successfully:** 19
 - **Failed sources:** 12
 - **Unresolved/disabled sources:** 18
-- Matches — excellent: 6, strong: 158, possible: 112, low priority: 0
+- Matches — excellent: 6, strong: 156, possible: 111, low priority: 0
 
 ## Source problems
 
