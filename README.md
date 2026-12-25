@@ -1,6 +1,6 @@
 # Active Job Matches
 
-_Last updated: **2026-12-25 15:56 UTC** (2026-12-25 23:56 Asia/Taipei) — auto-generated, do not edit._
+_Last updated: **2026-12-25 20:01 UTC** (2026-12-26 04:01 Asia/Taipei) — auto-generated, do not edit._
 
 > ⚠️ **Disclaimer:** sponsorship classification is an automated screening aid based on posting text. It is **not legal advice** and **not a guarantee of eligibility**. Always verify work-authorization requirements with the employer before applying.
 
@@ -194,7 +194,6 @@ _Last updated: **2026-12-25 15:56 UTC** (2026-12-25 23:56 Asia/Taipei) — auto-
 | [Apply](https://www.amazon.jobs/en/jobs/10633914/software-development-engineer-amazonapi) | Amazon | Software Development Engineer, AmazonAPI | Seattle, Washington, USA | ⚪ unclear | 2026-12-19 |
 | [Apply](https://www.amazon.jobs/en/jobs/10633915/software-development-engineer-amazonapi) | Amazon | Software Development Engineer, AmazonAPI | Seattle, Washington, USA | ⚪ unclear | 2026-12-19 |
 | [Apply](https://www.amazon.jobs/en/jobs/10631489/software-development-engineer-amazon-knowledge-grap-weather-partner-integrations) | Amazon | Software Development Engineer, Amazon Knowledge Grap Weather & Partner Integrations | Sunnyvale, California, USA | ⚪ unclear | 2026-12-18 |
-| [Apply](https://www.amazon.jobs/en/jobs/10632155/robotics-data-engineer-frontier-ai-robotics-far) | Amazon | Robotics Data Engineer, Frontier AI & Robotics (FAR) | San Francisco, California, USA | ⚪ unclear | 2026-12-18 |
 | [Apply](https://www.amazon.jobs/en/jobs/10629546/jr-software-development-engineer-seattle-bellevue-wa-jr-developer-program) | Amazon | Jr. Software Development Engineer - Seattle/Bellevue, WA, Jr. Developer Program | Seattle, Washington, USA | ⚪ unclear | 2026-12-15 |
 | [Apply](https://www.amazon.jobs/en/jobs/10629594/jr-software-development-engineer-sunnyvale-ca-jr-developer-program) | Amazon | Jr. Software Development Engineer - Sunnyvale, CA, Jr. Developer Program | Sunnyvale, California, USA | ⚪ unclear | 2026-12-15 |
 | [Apply](https://www.amazon.jobs/en/jobs/10629606/jr-software-development-engineer-arlington-herndon-va-jr-developer-program) | Amazon | Jr. Software Development Engineer - Arlington/Herndon, VA, Jr. Developer Program | Arlington, Virginia, USA | ⚪ unclear | 2026-12-15 |
@@ -289,19 +288,21 @@ _Last updated: **2026-12-25 15:56 UTC** (2026-12-25 23:56 Asia/Taipei) — auto-
 ## Summary
 
 - **Active jobs tracked:** 323
-- **Recommended (not disqualified):** 267
-- **Companies checked successfully:** 21
-- **Failed sources:** 10
+- **Recommended (not disqualified):** 266
+- **Companies checked successfully:** 19
+- **Failed sources:** 12
 - **Unresolved/disabled sources:** 18
-- Matches — excellent: 6, strong: 154, possible: 107, low priority: 0
+- Matches — excellent: 6, strong: 154, possible: 106, low priority: 0
 
 ## Source problems
 
 | Company | Status | Category | Detail |
 | --- | --- | --- | --- |
+| NVIDIA | failed | network_error | request failed after 3 attempts: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs (HTTP 429 for https://n… |
 | Uber | failed | network_error | HTTP 404 for https://www.uber.com/api/loadSearchJobsResults?localeCode=en |
 | Adobe | failed | network_error | request failed after 3 attempts: https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/external_experienced/jobs (HTTP 429 for https://adobe.w… |
 | Workday | failed | network_error | request failed after 3 attempts: https://workday.wd5.myworkdayjobs.com/wday/cxs/workday/Workday/jobs (HTTP 429 for https://workday.wd5.mywo… |
+| Intel | failed | network_error | request failed after 3 attempts: https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/External/jobs (HTTP 429 for https://intel.wd1.myworkday… |
 | Broadcom | failed | network_error | request failed after 3 attempts: https://broadcom.wd1.myworkdayjobs.com/wday/cxs/broadcom/External_Career/jobs (HTTP 429 for https://broadc… |
 | Marvell | failed | network_error | request failed after 3 attempts: https://marvell.wd1.myworkdayjobs.com/wday/cxs/marvell/MarvellCareers/jobs (HTTP 429 for https://marvell.w… |
 | Micron | failed | network_error | request failed after 3 attempts: https://micron.wd1.myworkdayjobs.com/wday/cxs/micron/External/jobs (HTTP 429 for https://micron.wd1.mywork… |
