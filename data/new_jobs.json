@@ -1,51 +1,5 @@
 {
-  "generated_at": "2026-12-24T20:07:09Z",
-  "count": 1,
-  "jobs": [
-    {
-      "job_id": "amazon-10637561",
-      "source_job_id": "10637561",
-      "company": "Amazon",
-      "title": "Software Development Engineer, Machine Learning/Automated Reasoning, Early Career - 2027 (US)",
-      "location": "Seattle, Washington, USA",
-      "country": "United States",
-      "workplace_type": "",
-      "department": "Software Development",
-      "employment_type": "full-time",
-      "description": "There’s a universe of opportunity at Amazon. At Amazon, your career doesn’t follow a straight line. It accelerates, twists, and challenges you in ways you never expected. From the moment you join, you’re part of something big: building products or services that reach millions and shaping how people live, work, and connect every day. This is where your ideas turn into real impact. You’ll work with world class tools, global platforms, and systems built to operate at an extraordinary scale. You’ll move fast, experiment and launch solutions that matter. With endless opportunities to explore across teams and roles, you’ll learn quickly, apply what you know and discover skills you didn’t know existed. This is an environment designed for builders who want to see the impact of their work in the world. Ready to start your adventure? With teams across the Amazon universe, you don’t have to choose one path too early. You’ll take ownership, build new skills, and shape a career that evolves as you do. We're looking for curious minds who think big and want to define tomorrow's technology. Here, you'll grow into the high-impact engineer you know you can be, supported by a culture of learning and mentorship. Every day brings exciting new challenges and opportunities for personal growth. We will take your location preferences into consideration. Preferences are based on business availability and are not guaranteed. Applicants will be considered at all locations in the United States. During your application, you will have the opportunity to highlight your expertise in one or more specialized areas. While team placement is based on business needs, sharing your specific skills and interests helps us better align your experience with potential roles. Applications are reviewed on a rolling basis. For an update on your status or to confirm your application was submitted successfully, please login to your candidate portal at Amazon.jobs. Amazon works with a high volume of applicants so we appreciate your patience as we review applications. Key job responsibilities • Collaborate and communicate effectively with experienced cross-disciplinary Amazonians to design, build, and operate innovative products and services that delight our customers, while participating in technical discussions to drive solutions forward. • Break down complex, ambiguous problems into well-defined, solvable components before implementation. • Contribute to the design and development of scalable, reliable services, with distributed-systems scope varying by team. • Conduct code reviews as a core engineering practice, providing constructive feedback and validating correctness. • Contribute to clear and accurate technical documentation. • Use GenAI and AI-powered tools to enhance development productivity, and critically validate, verify, and integrate AI-generated code, exercising sound judgement about when to trust AI output. • Write clean, maintainable code following best practices and design patterns. • Work in an agile environment practicing CI/CD principles while participating in operational responsibilities including on-call duties. • Demonstrate operational excellence through monitoring, troubleshooting, and resolving production issues. - Are 18 years of age or older - Experience with at least one general-purpose programming language such as Java, Python, C++, C#, Go, Rust, or TypeScript - Experience with data structure implementation, basic algorithm development, and/or object-oriented design principles - Experience using AI-assisted development tools in academic or professional settings - Currently has, or is in the process of obtaining, a Bachelor's degree or above in Computer Science, Computer Engineering, Data Science, Information Systems, or related STEM fields - Experience from previous technical internship(s) or demonstrated project experience - Experience with one or more of the following: AI tools for development productivity, Cloud platforms (preferably AWS), Database systems (SQL and NoSQL), Contributing to open-source projects, Version control systems, Debugging and troubleshooting complex systems - Demonstrated ability to learn and adapt to new technologies quickly - Basic understanding of software development lifecycle (SDLC) - Strong problem-solving and analytical skills - Excellent written and verbal communication skills Amazon is an equal opportunity employer and does not discriminate on the basis of protected veteran status, disability, or other legally protected status. Los Angeles County applicants: Job duties for this position include: work safely and cooperatively with other employees, supervisors, and staff; adhere to standards of excellence despite stressful conditions; communicate effectively and respectfully with employees, supervisors, and staff to ensure exceptional customer service; and follow all federal, state, and local laws and Company policies. Criminal history may have a direct, adverse, and negative relationship with some of the material job duties of this position. These include the duties and responsibilities listed above, as well as the abilities to adhere to company policies, exercise sound judgment, effectively manage stress and work safely and respectfully with others, exhibit trustworthiness and professionalism, and safeguard business operations and the Company’s reputation. Pursuant to the Los Angeles County Fair Chance Ordinance, we will consider for employment qualified applicants with arrest and conviction records. Our inclusive culture empowers Amazonians to deliver the best results for our customers. If you have a disability and need a workplace accommodation or adjustment during the application and hiring process, including support for the interview or onboarding process, please visit https://amazon.jobs/content/en/how-we-hire/accommodations for more information. If the country/region you’re applying in isn’t listed, please contact your Recruiting Partner. The starting pay for this position is listed below. Starting Day 1 of employment, Amazon offers EAP, Mental Health Support, Medical Advice Line, 401(k) matching. Learn more about our benefits at https://hiring.amazon.com/why-amazon/benefits . Arlington, VA, USA - 129,000.00 USD Annually Bellevue, WA, USA - 129,000.00 USD Annually New York, NY, USA - 141,900.00 USD Annually Seattle, WA, USA - 129,000.00 USD Annually Sunnyvale, CA, USA - 148,400.00 USD Annually",
-      "requirements": "- Are 18 years of age or older - Experience with at least one general-purpose programming language such as Java, Python, C++, C#, Go, Rust, or TypeScript - Experience with data structure implementation, basic algorithm development, and/or object-oriented design principles - Experience using AI-assisted development tools in academic or professional settings - Currently has, or is in the process of obtaining, a Bachelor's degree or above in Computer Science, Computer Engineering, Data Science, Information Systems, or related STEM fields",
-      "application_url": "https://www.amazon.jobs/en/jobs/10637561/software-development-engineer-machine-learning-automated-reasoning-early-career-2027-us",
-      "source_url": "https://www.amazon.jobs/en/jobs/10637561/software-development-engineer-machine-learning-automated-reasoning-early-career-2027-us",
-      "source_type": "json",
-      "date_posted": "2026-12-24",
-      "first_seen": "2026-12-24T20:07:06Z",
-      "last_seen": "2026-12-24T20:07:06Z",
-      "status": "active",
-      "graduation_match": "compatible_2027",
-      "role_match_score": 100,
-      "sponsorship_classification": "unclear",
-      "sponsorship_evidence": "",
-      "international_student_risk_flags": [],
-      "overall_score": 86,
-      "matched_keywords": [
-        "2027",
-        "ai",
-        "aws",
-        "c#",
-        "cloud",
-        "early career",
-        "machine learning",
-        "python",
-        "software development engineer",
-        "sql",
-        "typescript"
-      ],
-      "excluded_keywords": [],
-      "score_explanation": "role 35/35 (title matched filter terms; skills: python, typescript, c#, sql, cloud, aws) · graduation 20/20 (compatible_2027) · sponsorship 11/25 (unclear) · location 10/10 (Seattle, Washington, USA) · recency 10/10 (posted 0d ago) · graduation note: posting targets 2027 grads — matches May 2027 graduation",
-      "disqualified": false,
-      "disqualify_reason": "",
-      "consecutive_missing": 0,
-      "announced": true
-    }
-  ]
+  "generated_at": "2026-12-25T00:32:40Z",
+  "count": 0,
+  "jobs": []
 }
