@@ -1,6 +1,6 @@
 # Active Job Matches
 
-_Last updated: **2026-12-26 08:55 UTC** (2026-12-26 16:55 Asia/Taipei) — auto-generated, do not edit._
+_Last updated: **2026-12-26 15:03 UTC** (2026-12-26 23:03 Asia/Taipei) — auto-generated, do not edit._
 
 > ⚠️ **Disclaimer:** sponsorship classification is an automated screening aid based on posting text. It is **not legal advice** and **not a guarantee of eligibility**. Always verify work-authorization requirements with the employer before applying.
 
@@ -157,6 +157,7 @@ _Last updated: **2026-12-26 08:55 UTC** (2026-12-26 16:55 Asia/Taipei) — auto-
 | [Apply](https://www.amazon.jobs/en/jobs/10629008/software-development-engineer-s3-repair) | Amazon | Software Development Engineer, S3 Repair | Seattle, Washington, USA | ⚪ unclear | 2026-12-15 |
 | [Apply](https://www.amazon.jobs/en/jobs/10628697/software-development-engineer-aws-neuron-annapurna-labs) | Amazon | Software Development Engineer, AWS Neuron, Annapurna Labs | Cupertino, California, USA | ⚪ unclear | 2026-12-14 |
 | [Apply](https://www.amazon.jobs/en/jobs/10628748/software-development-engineer-fauna) | Amazon | Software Development Engineer, Fauna | New York, New York, USA | ⚪ unclear | 2026-12-14 |
+| [Apply](https://www.amazon.jobs/en/jobs/10620496/software-development-engineer) | Amazon | Software Development Engineer | Seattle, Washington, USA | ⚪ unclear | 2026-12-03 |
 | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-MA-Westford/GPU-Verification-Engineer---New-College-Grad-2026_JR2022102) | NVIDIA | GPU Verification Engineer - New College Grad 2026 | US, MA, Westford | ⚪ unclear | 2026-11-25 |
 | [Apply](https://careers.qualcomm.com/careers/job/446722119778) | Qualcomm | #Software Engineer - Automotive Platform | San Diego, California, United States of America | 🟡 possibly supported | 2026-11-17 |
 | [Apply](https://morganstanley.eightfold.ai/careers/job/549798643526) | Morgan Stanley | AI Full Stack Engineer (Prime Brokerage Technology) | New York, New York, United States of America | ⚪ unclear | 2026-11-05 |
@@ -232,6 +233,7 @@ _Last updated: **2026-12-26 08:55 UTC** (2026-12-26 16:55 Asia/Taipei) — auto-
 | [Apply](https://job-boards.eu.greenhouse.io/imc/jobs/4945646101) | IMC | Data Engineer - Infrastructure | Chicago, United States | ⚪ unclear | 2026-08-05 |
 | [Apply](https://careers.oracle.com/jobs/#en/sites/jobsearch/job/355417) | Oracle | Software Developer 3 | Nashville, TN, United States | ⚪ unclear | 2026-12-24 |
 | [Apply](https://paypal.eightfold.ai/careers/job/274924214078) | PayPal | Data Scientist | Chicago, Illinois, United States of America | ⚪ unclear | 2026-12-22 |
+| [Apply](https://www.amazon.jobs/en/jobs/10627192/software-development-engineer-sponsored-tv-amazon-ads) | Amazon | Software Development Engineer, Sponsored TV @Amazon ads | Palo Alto, California, USA | ⚪ unclear | 2026-12-11 |
 | [Apply](https://www.amazon.jobs/en/jobs/10626522/software-development-engineer-measurement-ad-tech-and-data-science-mads) | Amazon | Software Development Engineer, Measurement, Ad Tech, and Data Science (MADS) | Austin, Texas, USA | ⚪ unclear | 2026-12-10 |
 | [Apply](https://www.amazon.jobs/en/jobs/10622807/software-development-engineer-leo-manufacturing-software-systems) | Amazon | Software Development Engineer, Leo Manufacturing Software Systems | Bellevue, Washington, USA | ⚪ unclear | 2026-12-08 |
 | [Apply](https://www.amazon.jobs/en/jobs/10621038/embedded-software-engineer-amazon-leo-government-alg-software) | Amazon | Embedded Software Engineer, Amazon Leo Government, ALG Software | Redmond, Washington, USA | ⚪ unclear | 2026-12-04 |
@@ -288,12 +290,12 @@ _Last updated: **2026-12-26 08:55 UTC** (2026-12-26 16:55 Asia/Taipei) — auto-
 
 ## Summary
 
-- **Active jobs tracked:** 325
-- **Recommended (not disqualified):** 267
+- **Active jobs tracked:** 327
+- **Recommended (not disqualified):** 269
 - **Companies checked successfully:** 19
 - **Failed sources:** 12
 - **Unresolved/disabled sources:** 18
-- Matches — excellent: 6, strong: 153, possible: 108, low priority: 0
+- Matches — excellent: 6, strong: 154, possible: 109, low priority: 0
 
 ## Source problems
 
