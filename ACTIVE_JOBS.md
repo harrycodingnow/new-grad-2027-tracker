@@ -1,6 +1,6 @@
 # Active Job Matches
 
-_Last updated: **2026-12-27 15:31 UTC** (2026-12-27 23:31 Asia/Taipei) — auto-generated, do not edit._
+_Last updated: **2026-12-27 19:01 UTC** (2026-12-28 03:01 Asia/Taipei) — auto-generated, do not edit._
 
 > ⚠️ **Disclaimer:** sponsorship classification is an automated screening aid based on posting text. It is **not legal advice** and **not a guarantee of eligibility**. Always verify work-authorization requirements with the employer before applying.
 
@@ -216,6 +216,7 @@ _Last updated: **2026-12-27 15:31 UTC** (2026-12-27 23:31 Asia/Taipei) — auto-
 | [Apply](https://www.amazon.jobs/en/jobs/10633912/software-development-engineer-amazonapi-infrastructure) | Amazon | Software Development Engineer, AmazonAPI Infrastructure | Seattle, Washington, USA | ⚪ unclear | 2026-12-19 |
 | [Apply](https://www.amazon.jobs/en/jobs/10628771/software-development-engineer-cloudtrail) | Amazon | Software Development Engineer, CloudTrail | Seattle, Washington, USA | ⚪ unclear | 2026-12-14 |
 | [Apply](https://www.amazon.jobs/en/jobs/10628810/software-development-engineer-quick) | Amazon | Software Development Engineer, Quick | Santa Clara, California, USA | ⚪ unclear | 2026-12-14 |
+| [Apply](https://www.amazon.jobs/en/jobs/10620584/robotics-software-engineer-velocity) | Amazon | Robotics Software Engineer, Velocity | Westborough, Massachusetts, USA | ⚪ unclear | 2026-12-03 |
 | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8829039002) | Databricks | Software Engineer, Infrastructure | Mountain View, California | ⚪ unclear | 2026-10-28 |
 | [Apply](https://stripe.com/jobs/search?gh_jid=8144196) | Stripe | AI Engineer | Chicago | ⚪ unclear | 2026-10-07 |
 | [Apply](https://www.hudsonrivertrading.com/careers/job/?gh_jid=8234195) | Hudson River Trading | Applied AI Engineer | London, United Kingdom; New York, NY, United States; Singap… | ⚪ unclear | 2026-09-25 |
@@ -289,12 +290,12 @@ _Last updated: **2026-12-27 15:31 UTC** (2026-12-27 23:31 Asia/Taipei) — auto-
 
 ## Summary
 
-- **Active jobs tracked:** 324
-- **Recommended (not disqualified):** 268
+- **Active jobs tracked:** 325
+- **Recommended (not disqualified):** 269
 - **Companies checked successfully:** 19
 - **Failed sources:** 12
 - **Unresolved/disabled sources:** 18
-- Matches — excellent: 6, strong: 150, possible: 112, low priority: 0
+- Matches — excellent: 6, strong: 150, possible: 113, low priority: 0
 
 ## Source problems
 
