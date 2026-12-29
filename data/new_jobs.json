@@ -1,46 +1,5 @@
 {
-  "generated_at": "2026-12-29T09:52:27Z",
-  "count": 1,
-  "jobs": [
-    {
-      "job_id": "amazon-10638334",
-      "source_job_id": "10638334",
-      "company": "Amazon",
-      "title": "Data Engineer I, Workplace Health and Safety (WHS)",
-      "location": "Bellevue, Washington, USA",
-      "country": "United States",
-      "workplace_type": "",
-      "department": "Business Intelligence",
-      "employment_type": "full-time",
-      "description": "At Amazon, the Leadership Principle “Strive to be Earth’s Best Employer” challenges us to create “a safer, more productive, higher performing, more diverse, and more just work environment,” and reinforces that nothing is more important than the safety and well-being of our teams. At Workplace Health and Safety (WHS) we strive to do just this. We work tirelessly to ensure we have the appropriate strategy, technology, and attitude to be successful. We also understand that people are at the center of safety and look to invest in talent that shares in our passion for making our employees and partners lives better. The WHS Data team is hiring a Data Engineer (DE). The Data team spans the Business Intelligence (BI) and Data Engineering (DE) functional areas, and is responsible for providing all reporting solutions required by the WHS Organization to drive workplace safety and regulatory compliance worldwide. This role drives the design and implementation of data solutions within the Workplace Health and Safety domain, leveraging advanced AWS technologies and big data platforms to deliver scalable data architecture components. The position focuses on solving complex data warehousing challenges through automated ETL processes, optimized model deployments, and robust analytics tools that enable self-service capabilities. Working directly with stakeholders and technical partners, this role translates business requirements into actionable solutions while maintaining high standards of data governance and system performance. The role also champions innovation by evaluating emerging technologies, implementing best practices, and continuously enhancing the data infrastructure to meet evolving business needs. Key job responsibilities - Design, implement, and maintain data pipelines that ingest, transform, and persist data from multiple sources, applying software engineering best practices and data management fundamentals. - Build and optimize physical data models and ETL workflows to support analytics and reporting needs, using query languages such as SQL and scripting languages such as Python or Scala. - Collaborate with business analysts, data scientists, and other internal partners to understand requirements and translate them into well-structured data solutions. - Monitor data pipelines for operational issues, troubleshoot root causes, and resolve defects to ensure data integrity, security, and reliability. - Document data solutions clearly to ensure ease of use and maintainability, and participate in code and design reviews to uphold quality standards across the team. A day in the life Your morning might start with a stand-up where you align with your team on pipeline deliverables and upcoming priorities. From there, you could spend time writing and testing ETL code, tuning query performance, or reviewing a teammate's data model design. In the afternoon, you might partner with a data scientist to refine a dataset schema or dig into a pipeline alert to identify and fix an upstream data issue. You will continuously learn new tools and techniques while contributing to solutions that teams across Amazon rely on every day. About the team Our team builds the data infrastructure that enables informed decision-making at Amazon. We are focused on creating scalable, reliable data solutions that serve a broad range of internal customers. We value collaboration, curiosity, and a commitment to quality. As we continue to grow, you will have the opportunity to shape how we approach data architecture and contribute to projects that expand the reach and impact of our work. - 1+ years of data engineering experience - Experience with data modeling, warehousing and building ETL pipelines - Experience with one or more query language (e.g., SQL, PL/SQL, DDL, MDX, HiveQL, SparkSQL, Scala) - Experience with one or more scripting language (e.g., Python, KornShell) - Bachelor’s degree in Computer Science, Computer Engineering, Information Management, Information Systems, or other related technology discipline - Experience with big data technologies such as: Hadoop, Hive, Spark, EMR - Experience with any ETL tool like, Informatica, ODI, SSIS, BODI, Datastage, etc. - Master's degree in Computer Science, Computer Engineering, Information Management, Information Systems, or other related discipline Amazon is an equal opportunity employer and does not discriminate on the basis of protected veteran status, disability, or other legally protected status. Our inclusive culture empowers Amazonians to deliver the best results for our customers. If you have a disability and need a workplace accommodation or adjustment during the application and hiring process, including support for the interview or onboarding process, please visit https://amazon.jobs/content/en/how-we-hire/accommodations for more information. If the country/region you’re applying in isn’t listed, please contact your Recruiting Partner. The base salary range for this position is listed below. Your Amazon package will include sign-on payments and restricted stock units (RSUs). Final compensation will be determined based on factors including experience, qualifications, and location. Amazon also offers comprehensive benefits including health insurance (medical, dental, vision, prescription, Basic Life & AD&D insurance and option for Supplemental life plans, EAP, Mental Health Support, Medical Advice Line, Flexible Spending Accounts, Adoption and Surrogacy Reimbursement coverage), 401(k) matching, paid time off, and parental leave. Learn more about our benefits at https://amazon.jobs/en/benefits . USA, TN, Nashville - 96,200.00 - 160,000.00 USD annually USA, VA, Arlington - 101,300.00 - 160,000.00 USD annually USA, WA, Bellevue - 101,300.00 - 160,000.00 USD annually",
-      "requirements": "- 1+ years of data engineering experience - Experience with data modeling, warehousing and building ETL pipelines - Experience with one or more query language (e.g., SQL, PL/SQL, DDL, MDX, HiveQL, SparkSQL, Scala) - Experience with one or more scripting language (e.g., Python, KornShell) - Bachelor’s degree in Computer Science, Computer Engineering, Information Management, Information Systems, or other related technology discipline",
-      "application_url": "https://www.amazon.jobs/en/jobs/10638334/data-engineer-i-workplace-health-and-safety-whs",
-      "source_url": "https://www.amazon.jobs/en/jobs/10638334/data-engineer-i-workplace-health-and-safety-whs",
-      "source_type": "json",
-      "date_posted": "2026-12-29",
-      "first_seen": "2026-12-29T09:52:25Z",
-      "last_seen": "2026-12-29T09:52:25Z",
-      "status": "active",
-      "graduation_match": "unspecified",
-      "role_match_score": 80,
-      "sponsorship_classification": "unclear",
-      "sponsorship_evidence": "",
-      "international_student_risk_flags": [],
-      "overall_score": 71,
-      "matched_keywords": [
-        "aws",
-        "data engineer",
-        "engineer i",
-        "etl",
-        "python",
-        "sql"
-      ],
-      "excluded_keywords": [],
-      "score_explanation": "role 28/35 (primary role match (Data Engineer); skills: python, sql, aws, etl) · graduation 12/20 (unspecified) · sponsorship 11/25 (unclear) · location 10/10 (Bellevue, Washington, USA) · recency 10/10 (posted 0d ago) · graduation note: no graduation year stated; assumed open to upcoming grads",
-      "disqualified": false,
-      "disqualify_reason": "",
-      "consecutive_missing": 0,
-      "announced": true
-    }
-  ]
+  "generated_at": "2026-12-29T16:43:39Z",
+  "count": 0,
+  "jobs": []
 }
