@@ -1,6 +1,6 @@
 # Active Job Matches
 
-_Last updated: **2026-12-30 09:42 UTC** (2026-12-30 17:42 Asia/Taipei) — auto-generated, do not edit._
+_Last updated: **2026-12-30 16:21 UTC** (2026-12-31 00:21 Asia/Taipei) — auto-generated, do not edit._
 
 > ⚠️ **Disclaimer:** sponsorship classification is an automated screening aid based on posting text. It is **not legal advice** and **not a guarantee of eligibility**. Always verify work-authorization requirements with the employer before applying.
 
@@ -89,6 +89,7 @@ _Last updated: **2026-12-30 09:42 UTC** (2026-12-30 17:42 Asia/Taipei) — auto-
 | [Apply](https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Research-Scientist-Engineer_R173575) | Adobe | 2027 University Graduate - Machine Learning Engineer | San Jose | ⚪ unclear | 2026-12-02 |
 | [Apply](https://job-boards.eu.greenhouse.io/imc/jobs/5036172101) | IMC | 2027 IMC PhD Fellowship | Amsterdam, Netherlands; Chicago, United States; Hong Kong,… | ⚪ unclear | 2026-11-30 |
 | [Apply](https://morganstanley.eightfold.ai/careers/job/549801076340) | Morgan Stanley | Platform & Cloud - Site Reliability Engineer (SRE) | Alpharetta, Georgia, United States of America | ⚪ unclear | 2026-11-30 |
+| [Apply](https://www.amazon.jobs/en/jobs/10639211/software-development-engineer-amazon-legal-technologies) | Amazon | Software Development Engineer, Amazon Legal Technologies | Seattle, Washington, USA | ⚪ unclear | 2026-12-30 |
 | [Apply](https://paypal.eightfold.ai/careers/job/274923558958) | PayPal | Software Engineer, iOS | New York City, New York, United States of America | 🟡 possibly supported | 2026-12-29 |
 | [Apply](https://www.amazon.jobs/en/jobs/10637849/software-development-engineer-fleet-telematics-and-traceability) | Amazon | Software Development Engineer, Fleet Telematics and Traceability | Bellevue, Washington, USA | ⚪ unclear | 2026-12-28 |
 | [Apply](https://www.amazon.jobs/en/jobs/10634487/software-development-engineer-afx-rai) | Amazon | Software Development Engineer, AFX RAI | Boston, Massachusetts, USA | ⚪ unclear | 2026-12-23 |
@@ -223,7 +224,7 @@ _Last updated: **2026-12-30 09:42 UTC** (2026-12-30 17:42 Asia/Taipei) — auto-
 | [Apply](https://careers.qualcomm.com/careers/job/446716320059) | Qualcomm | Video Research Engineer (Multiple Levels) | San Diego, California, United States of America | ⚪ unclear | 2026-12-01 |
 | [Apply](https://www.amazon.jobs/en/jobs/10610630/data-engineer-central-infraops-analytics-team) | Amazon | Data Engineer, Central InfraOps Analytics Team | Seattle, Washington, USA | ⚪ unclear | 2026-11-20 |
 | [Apply](https://job-boards.eu.greenhouse.io/imc/jobs/4945646101) | IMC | Data Engineer - Infrastructure | Chicago, United States | ⚪ unclear | 2026-08-05 |
-| [Apply](https://careers.oracle.com/jobs/#en/sites/jobsearch/job/355441) | Oracle | Software Developer 3 | Austin, TX, United States | ⚪ unclear | 2026-12-29 |
+| [Apply](https://careers.oracle.com/jobs/#en/sites/jobsearch/job/355446) | Oracle | Software Developer | Austin, TX, United States | ⚪ unclear | 2026-12-30 |
 | [Apply](https://paypal.eightfold.ai/careers/job/274924214078) | PayPal | Data Scientist | Chicago, Illinois, United States of America | ⚪ unclear | 2026-12-29 |
 | [Apply](https://www.amazon.jobs/en/jobs/10627192/software-development-engineer-sponsored-tv-amazon-ads) | Amazon | Software Development Engineer, Sponsored TV @Amazon ads | Palo Alto, California, USA | ⚪ unclear | 2026-12-11 |
 | [Apply](https://www.amazon.jobs/en/jobs/10626522/software-development-engineer-measurement-ad-tech-and-data-science-mads) | Amazon | Software Development Engineer, Measurement, Ad Tech, and Data Science (MADS) | Austin, Texas, USA | ⚪ unclear | 2026-12-10 |
@@ -286,12 +287,12 @@ _Last updated: **2026-12-30 09:42 UTC** (2026-12-30 17:42 Asia/Taipei) — auto-
 
 ## Summary
 
-- **Active jobs tracked:** 322
-- **Recommended (not disqualified):** 265
+- **Active jobs tracked:** 321
+- **Recommended (not disqualified):** 266
 - **Companies checked successfully:** 19
 - **Failed sources:** 12
 - **Unresolved/disabled sources:** 18
-- Matches — excellent: 5, strong: 146, possible: 114, low priority: 0
+- Matches — excellent: 5, strong: 147, possible: 114, low priority: 0
 
 ## Source problems
 
