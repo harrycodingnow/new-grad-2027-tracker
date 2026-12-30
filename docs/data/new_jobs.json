@@ -1,44 +1,5 @@
 {
-  "generated_at": "2026-12-30T01:31:59Z",
-  "count": 1,
-  "jobs": [
-    {
-      "job_id": "amazon-10638298",
-      "source_job_id": "10638298",
-      "company": "Amazon",
-      "title": "Software Development Engineer - Robotics Ground Truth and Data, Fauna",
-      "location": "New York, New York, USA",
-      "country": "United States",
-      "workplace_type": "",
-      "department": "Software Development",
-      "employment_type": "full-time",
-      "description": "We are seeking a Software Development Engineer to build the ground truth and data infrastructure that measures how well our intelligent robots understand where they are and what is around them. You will build the systems that record robot sensor data, align it with external reference measurements, and turn it into ground truth that our mapping, localization and scene understanding teams use to evaluate and improve their algorithms. The work spans motion capture based ground truth, precise time synchronization between sensors on and off the robot, multi-sensor calibration, and pseudo ground truth pipelines that combine high-accuracy 3D scans and other sensing modalities to produce reference trajectories and maps in real environments. This is a hands-on role: you will work directly with robots, sensors and real-world data, and build pipelines reliable enough that the whole team depends on them. Key job responsibilities - Build and operate motion capture based ground truth for robot trajectories, including robot-to-capture calibration and reference frame alignment - Design time synchronization across on-robot and off-robot sensors so recordings from different devices line up to the precision evaluation needs - Build and maintain drivers and adapters that bring data from sensors on different platforms (robot, motion capture, 3D scanners) into a common format and time base - Develop pseudo ground truth pipelines that register robot data to high-accuracy 3D scans and other sensing to produce reference trajectories and maps where motion capture is not available - Build and maintain calibration tooling for cameras, IMUs, lidar and other sensors (intrinsic, extrinsic and temporal) - Interpret calibration results, monitor for calibration drift and performance deviations in the field, and drive corrective actions such as recalibration - Build data collection, storage and annotation pipelines that turn raw recordings into curated, versioned evaluation datasets - Integrate ground truth into automated evaluation and regression testing so algorithm changes are measured on every release - Partner with applied scientists in mapping, localization, scene understanding and navigation to define accuracy requirements and metrics - Write procedures and tools that let data collection scale beyond the team About the team Fauna Robotics, an Amazon company, is building capable, safe, and genuinely delightful robots for everyday life. Our goal is simple: make robots people actually want to live and interact with in everyday human spaces. We believe that future won’t arrive until building for robotics becomes far more accessible. Today, too much effort is spent reinventing the fundamentals. We’re changing that by developing tightly integrated hardware and software systems that make it faster, safer, and more intuitive to create real-world robotic products. Our work spans the full stack: mechanical design, control systems, dynamic modeling, and intelligent software. The focus is not just functionality, but experience. We’re building robots that feel responsive, expressive, and genuinely useful. At Fauna, you’ll work at the frontier of this space, helping define how robots move, manipulate, and interact with people in natural environments. It’s an opportunity to solve hard problems across hardware and software with a team focused on making robotics accessible and joyful to build. If you care about making robotics real for everyone and building systems that are as delightful as they are capable, we’re interested in hearing from you. - 3+ years of non-internship professional software development experience - 2+ years of non-internship design or architecture (design patterns, reliability and scaling) of new and existing systems experience - Bachelor's degree or foreign equivalent in Computer Science, Engineering, Mathematics, or a related field - Experience programming languages such as C/C++, Python, Java or Perl - Experience using Unix/Linux - Hands-on experience calibrating multi-sensor systems (cameras, IMUs, depth or lidar) - Experience with sensor time synchronization or real-time data acquisition - Experience building data pipelines for robotics, perception or autonomous systems - Familiarity with SLAM or visual-inertial odometry and their evaluation metrics (e.g. ATE, RPE) - Master's degree or equivalent - Experience with motion capture or other external tracking systems used for ground truth - Experience with 3D registration and point cloud processing - Experience building evaluation or CI systems for perception or SLAM - Experience with ROS/ROS2 and robot data logging - Experience with sensor drivers, hardware bring-up or embedded platforms Amazon is an equal opportunity employer and does not discriminate on the basis of protected veteran status, disability, or other legally protected status. Our inclusive culture empowers Amazonians to deliver the best results for our customers. If you have a disability and need a workplace accommodation or adjustment during the application and hiring process, including support for the interview or onboarding process, please visit https://amazon.jobs/content/en/how-we-hire/accommodations for more information. If the country/region you’re applying in isn’t listed, please contact your Recruiting Partner. The base salary range for this position is listed below. Your Amazon package will include sign-on payments and restricted stock units (RSUs). Final compensation will be determined based on factors including experience, qualifications, and location. Amazon also offers comprehensive benefits including health insurance (medical, dental, vision, prescription, Basic Life & AD&D insurance and option for Supplemental life plans, EAP, Mental Health Support, Medical Advice Line, Flexible Spending Accounts, Adoption and Surrogacy Reimbursement coverage), 401(k) matching, paid time off, and parental leave. Learn more about our benefits at https://amazon.jobs/en/benefits . USA, NY, New York - 158,100.00 - 213,800.00 USD annually",
-      "requirements": "- 3+ years of non-internship professional software development experience - 2+ years of non-internship design or architecture (design patterns, reliability and scaling) of new and existing systems experience - Bachelor's degree or foreign equivalent in Computer Science, Engineering, Mathematics, or a related field - Experience programming languages such as C/C++, Python, Java or Perl - Experience using Unix/Linux - Hands-on experience calibrating multi-sensor systems (cameras, IMUs, depth or lidar) - Experience with sensor time synchronization or real-time data acquisition - Experience building data pipelines for robotics, perception or autonomous systems - Familiarity with SLAM or visual-inertial odometry and their evaluation metrics (e.g. ATE, RPE)",
-      "application_url": "https://www.amazon.jobs/en/jobs/10638298/software-development-engineer-robotics-ground-truth-and-data-fauna",
-      "source_url": "https://www.amazon.jobs/en/jobs/10638298/software-development-engineer-robotics-ground-truth-and-data-fauna",
-      "source_type": "json",
-      "date_posted": "2026-12-29",
-      "first_seen": "2026-12-30T01:31:57Z",
-      "last_seen": "2026-12-30T01:31:57Z",
-      "status": "active",
-      "graduation_match": "unspecified",
-      "role_match_score": 75,
-      "sponsorship_classification": "unclear",
-      "sponsorship_evidence": "",
-      "international_student_risk_flags": [],
-      "overall_score": 65,
-      "matched_keywords": [
-        "cloud",
-        "evaluation",
-        "python",
-        "software development engineer"
-      ],
-      "excluded_keywords": [],
-      "score_explanation": "role 26/35 (title matched filter terms; skills: python, cloud, evaluation) · graduation 8/20 (unspecified) · sponsorship 11/25 (unclear) · location 10/10 (New York, New York, USA) · recency 10/10 (posted 1d ago) · graduation note: no graduation year stated; assumed open to upcoming grads",
-      "disqualified": false,
-      "disqualify_reason": "",
-      "consecutive_missing": 0,
-      "announced": true
-    }
-  ]
+  "generated_at": "2026-12-30T09:42:56Z",
+  "count": 0,
+  "jobs": []
 }
