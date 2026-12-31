@@ -1,44 +1,5 @@
 {
-  "generated_at": "2026-12-31T09:47:21Z",
-  "count": 1,
-  "jobs": [
-    {
-      "job_id": "nvidia-JR2032405",
-      "source_job_id": "JR2032405",
-      "company": "NVIDIA",
-      "title": "AI Research Scientist - New College Grad 2027",
-      "location": "US, CA, Santa Clara",
-      "country": "United States of America",
-      "workplace_type": "",
-      "department": "",
-      "employment_type": "Full time",
-      "description": "Our work at NVIDIA is dedicated towards a computing model focused on visual and AI computing. For two decades, NVIDIA has pioneered visual computing, the art and science of computer graphics, with our invention of the GPU. The GPU has also shown to be spectacularly effective at solving some of the most complex problems in computer science. Today, NVIDIA’s GPU simulates human intelligence, running deep learning algorithms and acting as the brain of computers, robots and self-driving cars that can perceive and understand the world. We are looking to grow our company and teams with the smartest people in the world and there has never been a more exciting time to join our team! What you'll be doing: Develop post-training, reinforcement learning, and proof-search methods for neural theorem provers and reasoning LLMs. Build auto-formalization pipelines that translate informal mathematical statements and proofs into formal representations (and vice versa). Integrate LLMs with LEAN theorem provers Create new benchmarks and datasets for AI assisted theorem proving scale verifiable RL environments Collaborate with mathematician and formal methods specialists to define rubrics, debug failed proof trajectories. What we need to see: Pursuing or recently completed a PhD in Deep Learning or Formal theorem proving or related field (or equivalent experience) Strong theoretical foundations in deep learning and formal verification. Hands-on experience with Lean-4 (Mathlib) proof assistant Practical ML engineering skills (Python, PyTorch, distributed training, evaluation harnesses, or agentic tooling). Ways to stand out from the crowd: Hands-on experience with verified code generation, program synthesis, or formal hardware/software specs. Track record contributing to Mathlib or maintaining reproducible formalization environments. Strong publication record NVIDIA is widely considered to be one of the technology world’s most desirable employers. We have some of the most forward-thinking and hardworking people in the world working for us. If you're creative and autonomous, we want to hear from you! Your base salary will be determined based on your location, experience, and other objective job-related factors. The expected base salary range for this position is 165,000 USD – 312,000 USD. You will also be eligible for equity and benefits . Applications for this job will be accepted at least until January 1, 2027. This posting is for an existing vacancy. NVIDIA uses AI tools in its recruiting processes. NVIDIA is committed to fostering an inclusive work environment and proud to be an equal opportunity employer. As we highly value diversity in our current and future employees, we do not discriminate (including in our hiring and promotion practices) on the basis of race, religion, color, national origin, gender, gender expression, sexual orientation, age, marital status, veteran status, disability status or any other characteristic protected by law.",
-      "requirements": "",
-      "application_url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/AI-Research-Scientist---New-College-Grad-2027_JR2032405",
-      "source_url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/AI-Research-Scientist---New-College-Grad-2027_JR2032405",
-      "source_type": "workday",
-      "date_posted": "2026-12-28",
-      "first_seen": "2026-12-31T09:47:19Z",
-      "last_seen": "2026-12-31T09:47:19Z",
-      "status": "active",
-      "graduation_match": "compatible_2027",
-      "role_match_score": 75,
-      "sponsorship_classification": "unclear",
-      "sponsorship_evidence": "",
-      "international_student_risk_flags": [],
-      "overall_score": 77,
-      "matched_keywords": [
-        "2027",
-        "ai",
-        "evaluation",
-        "python"
-      ],
-      "excluded_keywords": [],
-      "score_explanation": "role 26/35 (title matched filter terms; skills: python, ai, evaluation) · graduation 20/20 (compatible_2027) · sponsorship 11/25 (unclear) · location 10/10 (US, CA, Santa Clara) · recency 10/10 (posted 3d ago) · graduation note: posting targets 2027 grads — matches May 2027 graduation",
-      "disqualified": false,
-      "disqualify_reason": "",
-      "consecutive_missing": 0,
-      "announced": true
-    }
-  ]
+  "generated_at": "2026-12-31T16:36:03Z",
+  "count": 0,
+  "jobs": []
 }
