@@ -1,5 +1,83 @@
 {
-  "generated_at": "2027-01-01T01:35:24Z",
-  "count": 0,
-  "jobs": []
+  "generated_at": "2027-01-01T10:03:27Z",
+  "count": 2,
+  "jobs": [
+    {
+      "job_id": "amazon-10634491",
+      "source_job_id": "10634491",
+      "company": "Amazon",
+      "title": "Full Stack Software Engineer, AWS Data Center Engineering",
+      "location": "Seattle, Washington, USA",
+      "country": "United States",
+      "workplace_type": "",
+      "department": "Software Development",
+      "employment_type": "full-time",
+      "description": "At AWS, we're working to be the most customer centric company on earth. To get there, we need exceptionally talented, smart, and driven individual. The Data Center Availability team works with the hundreds of AWS data centers around the globe to deliver the highest quality and lowest cost physical security, availability, capacity, and scaling results for our customers. Our aim is to standardize operations globally by delivering tools, policy, processes and procedures to our internal teams. The Availability team is seeking a Full stack software engineer to design, develop, and implement software solutions for our Condition based maintenance, Asset management, Field engineering failure handling and Global Environmental Information Management Systems (EIMS). AWS Infrastructure Services owns the design, planning, delivery, and operation of all AWS global infrastructure. In other words, we’re the people who keep the cloud running. We support all AWS data centers and all of the servers, storage, networking, power, and cooling equipment that ensure our customers have continual access to the innovation they rely on. We work on the most challenging problems, with thousands of variables impacting the supply chain — and we’re looking for talented people who want to help. You’ll join a diverse team of software, hardware, and network engineers, supply chain specialists, security experts, operations managers, and other vital roles. You’ll collaborate with people across AWS to help us deliver the highest standards for safety and security while providing seemingly infinite capacity at the lowest possible cost for our customers. And you’ll experience an inclusive culture that welcomes bold ideas and empowers you to own them to completion. Key job responsibilities As a Full Stack software engineer, you will: • Design full stack software solutions to enable new features or improve software. * Work with business stakeholders to identify customer needs and convert them in to goals. * Suggest and implement best practices for coding, design and operational excellence. * Mentor engineers and develop them About the team Why AWS Amazon Web Services (AWS) is the world’s most comprehensive and broadly adopted cloud platform. We pioneered cloud computing and never stopped innovating — that’s why customers from the most successful startups to Global 500 companies trust our robust suite of products and services to power their businesses. Diverse Experiences AWS values diverse experiences. Even if you do not meet all of the preferred qualifications and skills listed in the job description, we encourage candidates to apply. If your career is just starting, hasn’t followed a traditional path, or includes alternative experiences, don’t let it stop you from applying. Work/Life Balance We value work-life harmony. Achieving success at work should never come at the expense of sacrifices at home, which is why we strive for flexibility as part of our working culture. When we feel supported in the workplace and at home, there’s nothing we can’t achieve. Inclusive Team Culture AWS values curiosity and connection. Our employee-led and company-sponsored affinity groups promote inclusion and empower our people to take pride in what makes us unique. Our inclusion events foster stronger, more collaborative teams. Our continual innovation is fueled by the bold ideas, fresh perspectives, and passionate voices our teams bring to everything we do. Mentorship and Career Growth We’re continuously raising our performance bar as we strive to become Earth’s Best Employer. That’s why you’ll find endless knowledge-sharing, mentorship and other career-advancing resources here to help you develop into a better-rounded professional. - 4+ years of non-internship professional software development experience - 4+ years of non-internship design or architecture (design patterns, reliability and scaling) of new and existing systems experience - 4+ years of non-internship professional experience in object oriented programming in Java or Python - Bachelor's degree in computer science or equivalent Amazon is an equal opportunity employer and does not discriminate on the basis of protected veteran status, disability, or other legally protected status. Our inclusive culture empowers Amazonians to deliver the best results for our customers. If you have a disability and need a workplace accommodation or adjustment during the application and hiring process, including support for the interview or onboarding process, please visit https://amazon.jobs/content/en/how-we-hire/accommodations for more information. If the country/region you’re applying in isn’t listed, please contact your Recruiting Partner. The base salary range for this position is listed below. Your Amazon package will include sign-on payments and restricted stock units (RSUs). Final compensation will be determined based on factors including experience, qualifications, and location. Amazon also offers comprehensive benefits including health insurance (medical, dental, vision, prescription, Basic Life & AD&D insurance and option for Supplemental life plans, EAP, Mental Health Support, Medical Advice Line, Flexible Spending Accounts, Adoption and Surrogacy Reimbursement coverage), 401(k) matching, paid time off, and parental leave. Learn more about our benefits at https://amazon.jobs/en/benefits . USA, WA, Seattle - 143,700.00 - 194,400.00 USD annually",
+      "requirements": "- 4+ years of non-internship professional software development experience - 4+ years of non-internship design or architecture (design patterns, reliability and scaling) of new and existing systems experience - 4+ years of non-internship professional experience in object oriented programming in Java or Python",
+      "application_url": "https://www.amazon.jobs/en/jobs/10634491/full-stack-software-engineer-aws-data-center-engineering",
+      "source_url": "https://www.amazon.jobs/en/jobs/10634491/full-stack-software-engineer-aws-data-center-engineering",
+      "source_type": "json",
+      "date_posted": "2026-12-21",
+      "first_seen": "2027-01-01T10:03:27Z",
+      "last_seen": "2027-01-01T10:03:27Z",
+      "status": "active",
+      "graduation_match": "unspecified",
+      "role_match_score": 75,
+      "sponsorship_classification": "unclear",
+      "sponsorship_evidence": "",
+      "international_student_risk_flags": [],
+      "overall_score": 64,
+      "matched_keywords": [
+        "aws",
+        "cloud",
+        "full stack",
+        "python",
+        "software engineer"
+      ],
+      "excluded_keywords": [],
+      "score_explanation": "role 26/35 (primary role match (Software Engineer); skills: python, cloud, aws) · graduation 8/20 (unspecified) · sponsorship 11/25 (unclear) · location 10/10 (Seattle, Washington, USA) · recency 9/10 (posted 11d ago) · graduation note: no graduation year stated; assumed open to upcoming grads",
+      "disqualified": false,
+      "disqualify_reason": "",
+      "consecutive_missing": 0,
+      "announced": false
+    },
+    {
+      "job_id": "applied-materials-R2636201",
+      "source_job_id": "R2636201",
+      "company": "Applied Materials",
+      "title": "New College Grad - Process Engineer - MS/PhD (Spring 2027)",
+      "location": "Santa Clara,CA",
+      "country": "United States of America",
+      "workplace_type": "",
+      "department": "",
+      "employment_type": "Full time",
+      "description": "Who We Are Applied Materials is the global leader in materials science and engineering solutions that are at the foundation of virtually every new semiconductor chip and advanced display in the world. The equipment that we create and service is essential to advancing AI and accelerating the commercialization of next-generation semiconductor chips. Join us and push the boundaries of materials science and engineering in a company at the foundation of the electronics industry. The work we do together advances the world’s technology. What We Offer Salary: $124,000.00 - $171,000.00 Location: Santa Clara,CA You’ll benefit from a supportive work culture that encourages you to learn, develop, and grow your career as you take on challenges and drive innovative solutions for our customers. We empower our team to push the boundaries of what is possible—while learning every day in a supportive leading global company. Visit our Careers website to learn more. At Applied Materials, we care about the health and wellbeing of our employees. We’re committed to providing programs and support that encourage personal and professional growth and care for you at work, at home, or wherever you may go. Learn more about our benefits . As a Process Engineer, you'll play a crucial role in designing and optimizing manufacturing processes for display and semiconductor manufacturing technologies. You will collect and analyze data, perform hardware characterization, and troubleshoot engineering issues. You'll also measure film properties, generate technical documentation, and engage with customers to resolve concerns. Process Engineers collaborate with vendors and suppliers, and become familiar with implementing new technologies and products. You will experiment, learn, and collaborate with some of the brightest minds in the semiconductor and display industries, partnering with our globally recognized R&D teams on state-of-the-art research and development projects. What You’ll Do As a Process Engineer, you'll play a critical role in solving our customers’ biggest challenges by designing and optimizing semiconductor manufacturing processes. You will work on some of the most advanced and challenging technologies in the world, shaping the way process engineering evolves for our business and the semiconductor industry. Process Engineers at Applied enjoy a diverse and exciting work experience—no two days are the same and the challenges are complex and interesting. You will experiment, learn, and collaborate with some of the brightest minds in the semiconductor and display industries, partnering with our globally recognized R&D teams on state-of-the-art research and development projects. Applications will be reviewed on a rolling basis. Please apply by January 22nd, 2027. Note: This position may close early based on application volume or candidate selection. Role Responsibilities: Collect data, analyze, and compile reports on basic process engineering experiments Perform hardware characterization on basic systems Troubleshoot problems, perform Root Cause Analysis, and resolve basic process engineering issues Measure film properties and organize data/reports for review Generate internal documentation for products, presentations, and technical reports Communicate and engage with customers to resolve basic process engineering issues or concerns, under direct supervision Work with vendor and suppliers, under direct supervision Become familiar with the process of implementing new technology, products, and analytical instrumentation Minimum Qualifications: MS or Doctorate degree in Materials Science, Chemical Engineering, or a related field Must be able to start the position full time from February 2027 - April 2027 Preferred Qualifications: Doctorate degree is preferred Experience in semiconductor fab or equipment industry Experience in one or more semiconductor processes (CVD, ALD, PVD, etch, epi), material characterization (e.g. FTIR, XPS, XRD etc) Additional Information Time Type: Full time Employee Type: New College Grad Travel: Yes, 10% of the Time Relocation Eligible: Yes The salary offered to a selected candidate will be based on multiple factors including location, hire grade, job-related knowledge, skills, experience, and with consideration of internal equity of our current team members. In addition to a comprehensive benefits package, candidates may be eligible for other forms of compensation such as participation in a bonus and a stock award program, as applicable. For all sales roles, the posted salary range is the Target Total Cash (TTC) range for the role, which is the sum of base salary and target bonus amount at 100% goal achievement. Applied Materials is an Equal Opportunity Employer. Qualified applicants will receive consideration for employment without regard to race, color, national origin, citizenship, ancestry, religion, creed, sex, sexual orientation, gender identity, age, disability, veteran or military status, or any other basis prohibited by law. In addition, Applied endeavors to make our careers site accessible to all users. If you would like to contact us regarding accessibility of our website or need assistance completing the application process, please contact us via e-mail at Accommodations_Program@amat.com, or by calling our HR Direct Help Line at 877-612-7547, option 1, and following the prompts to speak to an HR Advisor. This contact is for accommodation requests only and cannot be used to inquire about the status of applications.",
+      "requirements": "",
+      "application_url": "https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/New-College-Grad---Process-Engineer---MS-PhD--Winter-2026-_R2636201",
+      "source_url": "https://amat.wd1.myworkdayjobs.com/en-US/External/job/Santa-ClaraCA/New-College-Grad---Process-Engineer---MS-PhD--Winter-2026-_R2636201",
+      "source_type": "workday",
+      "date_posted": "2026-12-17",
+      "first_seen": "2027-01-01T10:03:27Z",
+      "last_seen": "2027-01-01T10:03:27Z",
+      "status": "active",
+      "graduation_match": "compatible_2027",
+      "role_match_score": 65,
+      "sponsorship_classification": "ineligible",
+      "sponsorship_evidence": "Qualified applicants will receive consideration for employment without regard to race, color, national origin, citizenship, ancestry, religion, creed, sex, sexual orientation, gender identity, age, disability, veteran or military status, or any other basis prohibited by law.",
+      "international_student_risk_flags": [
+        "itar"
+      ],
+      "overall_score": 61,
+      "matched_keywords": [
+        "2027",
+        "ai"
+      ],
+      "excluded_keywords": [],
+      "score_explanation": "role 23/35 (title matched filter terms; skills: ai) · graduation 20/20 (compatible_2027) · sponsorship 0/25 (ineligible) · location 10/10 (Santa Clara,CA) · recency 8/10 (posted 15d ago) · graduation note: posting targets 2027 grads — matches May 2027 graduation",
+      "disqualified": true,
+      "disqualify_reason": "sponsorship classification 'ineligible': Qualified applicants will receive consideration for employment without regard to race, color, national origin, citizenship, ancestry, religion, creed, sex, sexu",
+      "consecutive_missing": 0,
+      "announced": false
+    }
+  ]
 }
